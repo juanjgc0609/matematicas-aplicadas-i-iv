@@ -62,7 +62,7 @@ Límites de sucesiones, sumas parciales, series geométricas y criterios de conv
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 3. Cuaderno 3; Entrega 1.
+**Trabajo académico.** Cuaderno 3; Entrega 1.
 :::::
 
 
@@ -341,7 +341,7 @@ Particiones, cotas inferiores y superiores; criterio de Darboux.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 15. Cuaderno 15.
+**Trabajo académico.** Cuaderno 15.
 :::::
 
 
@@ -434,7 +434,7 @@ Romberg, cuadratura adaptativa y comparación de costo y precisión.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 18. Cuaderno 18.
+**Trabajo académico.** Cuaderno 18.
 :::::
 
 
