@@ -5,7 +5,7 @@ import re
 
 ROOT = Path(__file__).resolve().parents[2]
 COURSES = ("I", "II", "III", "IV")
-BASE = "https://juanjgc0609.github.io/videos-matematicos-aplicadas"
+BASE = "https://juanjgc0609.github.io/matematicas-aplicadas-i-iv"
 
 
 def read(path):

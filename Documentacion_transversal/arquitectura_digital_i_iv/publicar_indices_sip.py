@@ -8,7 +8,7 @@ import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-SITE = "https://juanjgc0609.github.io/videos-matematicos-aplicadas"
+SITE = "https://juanjgc0609.github.io/matematicas-aplicadas-i-iv"
 LINK = re.compile(r"\[([^\]\n]+)\]\((?:(?:\.\./){4}simuladores/SIP/simulador_(\w+)\.html|" + re.escape(SITE) + r"/Matematicas_Aplicadas_(?:I|II|III|IV)/simuladores/SIP/(\w+)/index\.html)\)")
 
 

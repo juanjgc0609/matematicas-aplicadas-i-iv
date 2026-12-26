@@ -43,7 +43,7 @@ def verificar(base, ejecutable=None):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--base", default="https://juanjgc0609.github.io/videos-matematicos-aplicadas")
+    parser.add_argument("--base", default="https://juanjgc0609.github.io/matematicas-aplicadas-i-iv")
     parser.add_argument("--ejecutable")
     args = parser.parse_args()
     verificar(args.base, args.ejecutable)

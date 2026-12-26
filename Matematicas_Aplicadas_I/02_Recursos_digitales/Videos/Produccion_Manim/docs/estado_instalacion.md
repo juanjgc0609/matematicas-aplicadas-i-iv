@@ -24,7 +24,7 @@ Actualizado: 2026-12-09
 - El máster se normalizó a aproximadamente −16 LUFS integrados; la medición da un pico verdadero de −2.63 dBTP.
 - Las duraciones de video y audio difieren en 0.10 s; los cambios de escena y la narración por párrafos usan el mismo mapa temporal de Andrés. Se inspeccionaron las escenas del relé, los 931 MW, la gráfica semanal y el cierre en el máster.
 - El paquete de medios fuente `V000_audio_fuente_Andres.zip` contiene los 36 MP3 originales, los WAV sincronizados y `timing.json`.
-- Código y documentación subidos a [videos-matematicos-aplicadas](https://github.com/juanjgc0609/videos-matematicos-aplicadas), repositorio privado en la rama `master`.
+- Código y documentación subidos a [matematicas-aplicadas-i-iv](https://github.com/juanjgc0609/matematicas-aplicadas-i-iv), repositorio privado en la rama `master`.
 - Publicación privada `v000-final` creada con el máster 1080p30 y el ZIP de audio fuente; ambos archivos se descargaron desde GitHub y sus SHA-256 coinciden con los locales.
 - Inkscape, Blender, Motion Canvas y `manim-voiceover`: no instalados; esperar a que una escena concreta los justifique.
 

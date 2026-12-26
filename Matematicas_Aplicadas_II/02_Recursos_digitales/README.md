@@ -2,5 +2,5 @@
 
 Explora los modelos en los simuladores y consulta los videos conceptuales del curso.
 
-- [Ir a los simuladores interactivos](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_II/simuladores/SIP/index.html)
-- [Ir a los videos](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_II/videos/index.html)
+- [Ir a los simuladores interactivos](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/index.html)
+- [Ir a los videos](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/videos/index.html)

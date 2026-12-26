@@ -33,7 +33,7 @@ for number, filename, title in (
     notebook = json.loads(path.read_text(encoding="utf-8"))
     block = (
         f"## Video de apoyo: {title}\n\n"
-        f":::\u007biframe\u007d https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/videos/{filename}\n"
+        f":::\u007biframe\u007d https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_I/videos/{filename}\n"
         f":width: 100%\n:title: Reproductor de video: {title}\n\n:::\n"
     )
     video_cell = next((cell for cell in notebook["cells"] if cell.get("cell_type") == "markdown" and "Video de apoyo" in "".join(cell.get("source", []))), None)
