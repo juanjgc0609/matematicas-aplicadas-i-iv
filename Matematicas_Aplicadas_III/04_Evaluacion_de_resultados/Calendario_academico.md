@@ -532,3 +532,37 @@ La evaluación conserva la ponderación oficial del syllabus. Las entregas se re
 
 **Cuadernos.** 9–12
 ::::
+
+## Entregas por unidad
+
+::::{div}
+:class: academic-card
+
+### Unidad 1. Sistemas lineales, subespacios y ortogonalidad
+
+- Entrega 1. Sistemas lineales, rango y condicionamiento
+
+- Entrega 2. Subespacios, independencia y bases
+
+- Entrega 3. Ortogonalidad, proyecciones y QR
+::::
+
+::::{div}
+:class: academic-card
+
+### Unidad 2. Mínimos cuadrados y análisis espectral
+
+- Entrega 4. Mínimos cuadrados, ajuste y validación
+
+- Entrega 5. Valores propios, diagonalización y SVD
+::::
+
+::::{div}
+:class: academic-card
+
+### Unidad 3. Problemas inversos, datos y cálculo vectorial
+
+- Entrega 6. Problemas inversos, regularización y ajuste no lineal
+
+- Entrega 7. PCA, análisis de datos y cálculo vectorial aplicado
+::::

@@ -1,8 +1,8 @@
-# Bibliografía y mapa de lecturas — Matemáticas Aplicadas III
+# Bibliografía y mapa de lecturas
 
 Las lecturas se organizan según los doce cuadernos activos del curso. La documentación de NumPy y SciPy acompaña la implementación computacional; las obras matemáticas sustentan las definiciones, métodos y resultados.
 
-## Obras principales
+## Referencias principales
 
 **Lax, Peter D., & Maria Shea Terrell (2017).** *Multivariable Calculus with Applications*. Springer, Undergraduate Texts in Mathematics. Print ISBN 978-3-319-74072-0; eBook ISBN 978-3-319-74073-7. DOI https://doi.org/10.1007/978-3-319-74073-7. Capítulo 7, “Integration”, pp. 205–278: integración múltiple y cambios de variable; capítulo 8, “Line and Surface Integrals”, pp. 279–332; capítulo 9, “Divergence and Stokes’ Theorems and Conservation Laws”, pp. 333–385.
 
@@ -22,12 +22,12 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 
 **Jolliffe, Ian T., & Jorge Cadima (2016).** “Principal component analysis: A review and recent developments.” *Philosophical Transactions of the Royal Society A*, 374(2065), 20150202. DOI https://doi.org/10.1098/rsta.2015.0202. Revisión para fundamentos, interpretación y desarrollos de PCA.
 
-## Mapa de lecturas por cuaderno
+## Lecturas por cuaderno
 
 ::::{div}
 :class: academic-card
 
-**1. Sistemas lineales y matrices**
+**Cuaderno 1. Sistemas lineales y matrices**
 
 **Lectura principal.** Salgado y Wise, caps. 3–4
 
@@ -37,7 +37,7 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 ::::{div}
 :class: academic-card
 
-**2. Independencia lineal y subespacios fundamentales**
+**Cuaderno 2. Independencia lineal y subespacios fundamentales**
 
 **Lectura principal.** Boyd y Vandenberghe, cap. 5
 
@@ -47,7 +47,7 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 ::::{div}
 :class: academic-card
 
-**3. Ortogonalidad, proyecciones y factorización QR**
+**Cuaderno 3. Ortogonalidad, proyecciones y factorización QR**
 
 **Lectura principal.** Trefethen y Bau, caps. 2, 6–10
 
@@ -57,7 +57,7 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 ::::{div}
 :class: academic-card
 
-**4. Mínimos cuadrados y proyecciones**
+**Cuaderno 4. Mínimos cuadrados y proyecciones**
 
 **Lectura principal.** Boyd y Vandenberghe, cap. 12
 
@@ -67,7 +67,7 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 ::::{div}
 :class: academic-card
 
-**5. Ajuste de datos y validación**
+**Cuaderno 5. Ajuste de datos y validación**
 
 **Lectura principal.** Boyd y Vandenberghe, cap. 13
 
@@ -77,7 +77,7 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 ::::{div}
 :class: academic-card
 
-**6. Valores propios y diagonalización**
+**Cuaderno 6. Valores propios y diagonalización**
 
 **Lectura principal.** Salgado y Wise, cap. 8
 
@@ -87,7 +87,7 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 ::::{div}
 :class: academic-card
 
-**7. Diagonalización ortogonal y SVD**
+**Cuaderno 7. Diagonalización ortogonal y descomposición SVD**
 
 **Lectura principal.** Salgado y Wise, cap. 2
 
@@ -97,7 +97,7 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 ::::{div}
 :class: academic-card
 
-**8. Métodos numéricos espectrales y discos de Gershgorin**
+**Cuaderno 8. Métodos numéricos espectrales y discos de Gershgorin**
 
 **Lectura principal.** Salgado y Wise, cap. 8
 
@@ -107,7 +107,7 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 ::::{div}
 :class: academic-card
 
-**9. Problemas inversos y regularización**
+**Cuaderno 9. Problemas inversos y regularización**
 
 **Lectura principal.** Hansen, caps. 1–7
 
@@ -117,7 +117,7 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 ::::{div}
 :class: academic-card
 
-**10. Mínimos cuadrados no lineales**
+**Cuaderno 10. Mínimos cuadrados no lineales: Gauss–Newton y Levenberg–Marquardt**
 
 **Lectura principal.** Nocedal y Wright, cap. 10
 
@@ -127,7 +127,7 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 ::::{div}
 :class: academic-card
 
-**11. PCA, covarianza y validación**
+**Cuaderno 11. PCA, covarianza y validación**
 
 **Lectura principal.** Jolliffe y Cadima (2016)
 
@@ -137,7 +137,7 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 ::::{div}
 :class: academic-card
 
-**12. Campos vectoriales e integrales de línea y superficie**
+**Cuaderno 12. Campos vectoriales e integrales de línea y superficie**
 
 **Lectura principal.** Marsden y Tromba, caps. 4, 7–8
 

@@ -1,8 +1,8 @@
-# Bibliografía y mapa de lecturas — Matemáticas Aplicadas IV
+# Bibliografía y mapa de lecturas
 
 La bibliografía distingue los textos recomendados por el syllabus institucional, los textos de profundización y la documentación de software. Cada lectura se vincula con los temas que efectivamente aparecen en los cuadernos, las evaluaciones y el proyecto. Las referencias curriculares universitarias se identifican como referentes de alcance, no como libros de texto.
 
-## Textos recomendados por el syllabus institucional
+## Referencias principales
 
 1. **Blanchard, P., Devaney, R. L., & Hall, G. R. (2012). _Differential Equations_ (4th ed.). Cengage Learning. ISBN 978-1-133-10903-7.** Lecturas dirigidas: capítulo 1, §§1.1–1.9 (modelación, separación, campos de direcciones, Euler, existencia y unicidad, equilibrios, bifurcaciones y ecuaciones lineales); capítulo 2 (sistemas de primer orden); capítulo 3 (sistemas lineales y retratos de fase); capítulo 4 (forzamiento y resonancia); capítulo 5, §§5.1–5.4 (equilibrios, análisis cualitativo, sistemas hamiltonianos y disipativos); capítulo 7 (métodos numéricos). Esta obra coincide con el texto señalado por el syllabus oficial.
 
@@ -34,12 +34,12 @@ La bibliografía distingue los textos recomendados por el syllabus institucional
 
 13. **Khalil, H. K. (2002). _Nonlinear Systems_ (3rd ed.). Prentice Hall.** Lectura dirigida: capítulo 4, §§4.1–4.3 (estabilidad de sistemas autónomos, principio de invariancia y estabilidad de sistemas lineales/linealización). Es una referencia matemática más especializada para las afirmaciones de estabilidad de Lyapunov y LaSalle; complementa el tratamiento geométrico de Strogatz, pero no lo sustituye.
 
-## Correspondencia por cuaderno
+## Lecturas por cuaderno
 
 ::::{div}
 :class: academic-card
 
-**1. Introducción a las ecuaciones diferenciales ordinarias**
+**Cuaderno 1. Introducción a las ecuaciones diferenciales ordinarias**
 
 **Lectura principal.** Blanchard, cap. 1, §§1.1–1.6
 
@@ -49,7 +49,7 @@ La bibliografía distingue los textos recomendados por el syllabus institucional
 ::::{div}
 :class: academic-card
 
-**2. Modelos de EDO de primer orden y problemas de valor inicial**
+**Cuaderno 2. Modelos de EDO de primer orden y problemas de valor inicial**
 
 **Lectura principal.** Blanchard, cap. 1, §§1.1, 1.4–1.6
 
@@ -59,7 +59,7 @@ La bibliografía distingue los textos recomendados por el syllabus institucional
 ::::{div}
 :class: academic-card
 
-**3. Campos de direcciones**
+**Cuaderno 3. Campos de direcciones**
 
 **Lectura principal.** Blanchard, cap. 1, §§1.3, 1.6
 
@@ -69,7 +69,7 @@ La bibliografía distingue los textos recomendados por el syllabus institucional
 ::::{div}
 :class: academic-card
 
-**4. Ecuaciones diferenciales lineales de primer orden**
+**Cuaderno 4. Ecuaciones diferenciales lineales de primer orden**
 
 **Lectura principal.** Blanchard, cap. 1, §§1.8–1.9
 
@@ -79,7 +79,7 @@ La bibliografía distingue los textos recomendados por el syllabus institucional
 ::::{div}
 :class: academic-card
 
-**5. Aplicaciones de EDO y métodos de orden superior**
+**Cuaderno 5. Aplicaciones de EDO y métodos de orden superior**
 
 **Lectura principal.** Blanchard, cap. 7
 
@@ -89,7 +89,7 @@ La bibliografía distingue los textos recomendados por el syllabus institucional
 ::::{div}
 :class: academic-card
 
-**6. Sistemas de ecuaciones diferenciales de primer orden**
+**Cuaderno 6. Sistemas de ecuaciones diferenciales de primer orden**
 
 **Lectura principal.** Blanchard, cap. 2
 
@@ -99,7 +99,7 @@ La bibliografía distingue los textos recomendados por el syllabus institucional
 ::::{div}
 :class: academic-card
 
-**7. Sistemas lineales planos**
+**Cuaderno 7. Sistemas lineales planos**
 
 **Lectura principal.** Blanchard, cap. 3
 
@@ -109,7 +109,7 @@ La bibliografía distingue los textos recomendados por el syllabus institucional
 ::::{div}
 :class: academic-card
 
-**8. Método de Euler para sistemas de ecuaciones diferenciales**
+**Cuaderno 8. Método de Euler para sistemas de ecuaciones diferenciales**
 
 **Lectura principal.** Blanchard, cap. 7
 
@@ -119,7 +119,7 @@ La bibliografía distingue los textos recomendados por el syllabus institucional
 ::::{div}
 :class: academic-card
 
-**9. Estabilidad de sistemas lineales canónicos**
+**Cuaderno 9. Estabilidad de sistemas lineales canónicos**
 
 **Lectura principal.** Blanchard, cap. 3
 
@@ -129,7 +129,7 @@ La bibliografía distingue los textos recomendados por el syllabus institucional
 ::::{div}
 :class: academic-card
 
-**10. Sistemas masa–resorte**
+**Cuaderno 10. Sistemas masa–resorte**
 
 **Lectura principal.** Blanchard, cap. 4
 
@@ -139,7 +139,7 @@ La bibliografía distingue los textos recomendados por el syllabus institucional
 ::::{div}
 :class: academic-card
 
-**11. Estabilidad numérica, rigidez y métodos implícitos**
+**Cuaderno 11. Estabilidad numérica, rigidez y métodos implícitos**
 
 **Lectura principal.** Hairer y Wanner, vol. II, caps. IV–V
 
@@ -149,7 +149,7 @@ La bibliografía distingue los textos recomendados por el syllabus institucional
 ::::{div}
 :class: academic-card
 
-**12. Sistemas de ecuaciones diferenciales no lineales**
+**Cuaderno 12. Sistemas de ecuaciones diferenciales no lineales**
 
 **Lectura principal.** Blanchard, cap. 5
 
@@ -159,7 +159,7 @@ La bibliografía distingue los textos recomendados por el syllabus institucional
 ::::{div}
 :class: academic-card
 
-**13. Linealización de sistemas no lineales planos**
+**Cuaderno 13. Linealización de sistemas no lineales planos**
 
 **Lectura principal.** Blanchard, cap. 5, §§5.1–5.2
 
@@ -169,7 +169,7 @@ La bibliografía distingue los textos recomendados por el syllabus institucional
 ::::{div}
 :class: academic-card
 
-**14. Modelos poblacionales no lineales**
+**Cuaderno 14. Modelos poblacionales no lineales**
 
 **Lectura principal.** Blanchard, cap. 5
 
@@ -179,7 +179,7 @@ La bibliografía distingue los textos recomendados por el syllabus institucional
 ::::{div}
 :class: academic-card
 
-**15. Sistemas hamiltonianos, disipativos y funciones de Lyapunov**
+**Cuaderno 15. Sistemas hamiltonianos, disipativos y funciones de Lyapunov**
 
 **Lectura principal.** Blanchard, cap. 5, §§5.3–5.4
 
@@ -189,7 +189,7 @@ La bibliografía distingue los textos recomendados por el syllabus institucional
 ::::{div}
 :class: academic-card
 
-**16. Calibración y validación de modelos dinámicos**
+**Cuaderno 16. Calibración y validación de modelos dinámicos**
 
 **Lectura principal.** Brunton y Kutz, caps. 4 y 7
 

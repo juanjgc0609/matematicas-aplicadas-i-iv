@@ -118,3 +118,11 @@ Se generó un índice ejecutable por simulador y un catálogo por curso ordenado
 ## Actualización de SIP I–IV
 
 Se integraron I v14 y II–IV v6, incluidos sus recursos de guía. Los índices recuperan el diseño azul de los paquetes y muestran unidad, cuaderno y tema. La navegación MyST conserva una sola entrada de Recursos digitales, cuyo enlace abre el índice del curso. Se comprobaron los 54 índices y sus gráficas en Chromium.
+
+## Presentación de entregas y catálogo audiovisual
+
+En la copia local se agruparon las entregas por unidad, se armonizaron los títulos de las lecturas por cuaderno y se generaron catálogos audiovisuales independientes para los cuatro cursos. Cada catálogo distingue los videos disponibles de los que están en preparación. Recursos digitales enlaza directamente al catálogo.
+
+Una auditoría independiente revisó las 28 entregas y reconstruyó consignas incompletas con datos, desarrollo analítico, evidencia gráfica, cómputo e interpretación. Se conservaron los paquetes docentes existentes sin cambios. Se validó el JSON de las 28 entregas, se compilaron los cuatro sitios y se comprobó la presencia de siete entradas por catálogo.
+
+Esta tanda se incorpora al flujo de publicación del sitio estudiantil. Se conserva el nombre del repositorio actual. Los paquetes docentes no se modificaron.

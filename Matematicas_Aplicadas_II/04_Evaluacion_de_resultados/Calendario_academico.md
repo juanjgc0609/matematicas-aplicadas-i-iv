@@ -532,3 +532,37 @@ Las entregas se desarrollan después de los conceptos requeridos. Los ejercicios
 
 **Cuadernos.** 9–12
 ::::
+
+## Entregas por unidad
+
+::::{div}
+:class: academic-card
+
+### Unidad 1. Vectores, matrices, datos y funciones de varias variables
+
+- Entrega 1. Vectores, matrices y transformaciones
+
+- Entrega 2. Sistemas iterativos y cadenas de Markov
+
+- Entrega 3. Funciones de varias variables y geometría de nivel
+::::
+
+::::{div}
+:class: academic-card
+
+### Unidad 2. Operadores diferenciales y optimización multivariable
+
+- Entrega 4. Derivadas parciales y operadores diferenciales
+
+- Entrega 5. Optimización multivariable y método de Newton
+::::
+
+::::{div}
+:class: academic-card
+
+### Unidad 3. Integración en varias variables
+
+- Entrega 6. Integrales dobles y cambio de variables
+
+- Entrega 7. Integrales triples y métodos Monte Carlo
+::::

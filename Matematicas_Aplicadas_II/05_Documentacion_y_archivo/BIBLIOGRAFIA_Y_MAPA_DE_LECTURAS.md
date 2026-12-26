@@ -1,8 +1,8 @@
-# Bibliografía y mapa de lecturas del curso
+# Bibliografía y mapa de lecturas
 
 Las lecturas se asignan por tema y siguen la numeración vigente de los cuadernos de Matemáticas Aplicadas II.
 
-## Bibliografía
+## Referencias principales
 
 Boyd, S., & Vandenberghe, L. (2018). *Introduction to Applied Linear Algebra: Vectors, Matrices, and Least Squares*. Cambridge University Press.
 
@@ -20,12 +20,12 @@ Robert, C. P., & Casella, G. (2004). *Monte Carlo Statistical Methods* (2nd ed.)
 
 Niederreiter, H. (1992). *Random Number Generation and Quasi-Monte Carlo Methods*. Society for Industrial and Applied Mathematics. https://doi.org/10.1137/1.9781611970081
 
-## Mapa de lecturas
+## Lecturas por cuaderno
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 1**
+**Cuaderno 1. Vectores y operaciones**
 
 **Tema.** Vectores, operaciones, normas y distancias
 
@@ -35,7 +35,7 @@ Niederreiter, H. (1992). *Random Number Generation and Quasi-Monte Carlo Methods
 ::::{div}
 :class: academic-card
 
-**Cuaderno 2**
+**Cuaderno 2. Matrices, transformaciones lineales y determinantes**
 
 **Tema.** Matrices, transformaciones, determinantes e inversas
 
@@ -45,7 +45,7 @@ Niederreiter, H. (1992). *Random Number Generation and Quasi-Monte Carlo Methods
 ::::{div}
 :class: academic-card
 
-**Cuaderno 3**
+**Cuaderno 3. Datos, covarianza, sistemas lineales y cadenas de Markov**
 
 **Tema.** Covarianza, sistemas lineales, métodos iterativos y Markov
 
@@ -55,7 +55,7 @@ Niederreiter, H. (1992). *Random Number Generation and Quasi-Monte Carlo Methods
 ::::{div}
 :class: academic-card
 
-**Cuaderno 4**
+**Cuaderno 4. Funciones de varias variables: dominio, geometría, límites y continuidad**
 
 **Tema.** Funciones, dominios, curvas de nivel, límites y continuidad
 
@@ -65,7 +65,7 @@ Niederreiter, H. (1992). *Random Number Generation and Quasi-Monte Carlo Methods
 ::::{div}
 :class: academic-card
 
-**Cuaderno 5**
+**Cuaderno 5. Diferenciabilidad, derivadas parciales, gradiente y plano tangente**
 
 **Tema.** Derivadas parciales, diferenciabilidad y gradiente
 
@@ -75,7 +75,7 @@ Niederreiter, H. (1992). *Random Number Generation and Quasi-Monte Carlo Methods
 ::::{div}
 :class: academic-card
 
-**Cuaderno 6**
+**Cuaderno 6. Regla de la cadena, Jacobiano y derivadas de orden superior**
 
 **Tema.** Jacobiano, regla de la cadena, Hessiano y Taylor multivariable
 
@@ -85,7 +85,7 @@ Niederreiter, H. (1992). *Random Number Generation and Quasi-Monte Carlo Methods
 ::::{div}
 :class: academic-card
 
-**Cuaderno 7**
+**Cuaderno 7. Extremos y optimización de funciones de varias variables**
 
 **Tema.** Extremos, Hessiano y multiplicadores de Lagrange
 
@@ -95,7 +95,7 @@ Niederreiter, H. (1992). *Random Number Generation and Quasi-Monte Carlo Methods
 ::::{div}
 :class: academic-card
 
-**Cuaderno 8**
+**Cuaderno 8. Newton multivariable y optimización numérica**
 
 **Tema.** Newton para sistemas y optimización numérica
 
@@ -105,7 +105,7 @@ Niederreiter, H. (1992). *Random Number Generation and Quasi-Monte Carlo Methods
 ::::{div}
 :class: academic-card
 
-**Cuaderno 9**
+**Cuaderno 9. Introducción a las integrales dobles sobre rectángulos**
 
 **Tema.** Integrales dobles sobre rectángulos
 
@@ -115,7 +115,7 @@ Niederreiter, H. (1992). *Random Number Generation and Quasi-Monte Carlo Methods
 ::::{div}
 :class: academic-card
 
-**Cuaderno 10**
+**Cuaderno 10. Integrales dobles sobre regiones generales**
 
 **Tema.** Regiones generales, Fubini y cambio del orden
 
@@ -125,7 +125,7 @@ Niederreiter, H. (1992). *Random Number Generation and Quasi-Monte Carlo Methods
 ::::{div}
 :class: academic-card
 
-**Cuaderno 11**
+**Cuaderno 11. Integrales triples y mapeos geométricos**
 
 **Tema.** Integrales triples, coordenadas y Jacobianos
 
@@ -135,7 +135,7 @@ Niederreiter, H. (1992). *Random Number Generation and Quasi-Monte Carlo Methods
 ::::{div}
 :class: academic-card
 
-**Cuaderno 12**
+**Cuaderno 12. Monte Carlo y cuasi-Monte Carlo para integración múltiple**
 
 **Tema.** Monte Carlo y cuasi-Monte Carlo
 

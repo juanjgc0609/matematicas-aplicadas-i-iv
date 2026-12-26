@@ -541,77 +541,7 @@ Síntesis y evaluación de la Unidad 3.
 
 Las integrales se estudian en la Unidad 3 de Matemáticas Aplicadas I, de acuerdo con el rediseño curricular. El sitio presenta los cuadernos y las entregas en su orden de trabajo; las evaluaciones de cada unidad se realizan al cierre indicado en el calendario.
 
-## Entregas y evaluaciones
-
-::::{div}
-:class: academic-card
-
-**Entrega 1**
-
-**Unidad.** 1
-
-**Contenido.** Series, sumas parciales, convergencia y error.
-::::
-
-::::{div}
-:class: academic-card
-
-**Entrega 2**
-
-**Unidad.** 1
-
-**Contenido.** Bisección, secante, Brent e interpolación.
-::::
-
-::::{div}
-:class: academic-card
-
-**Entrega 3**
-
-**Unidad.** 2
-
-**Contenido.** Aproximaciones de primer orden, sucesiones iterativas y Newton.
-::::
-
-::::{div}
-:class: academic-card
-
-**Entrega 4**
-
-**Unidad.** 2
-
-**Contenido.** Diferenciación numérica, tamaño de paso, Richardson y optimización.
-::::
-
-::::{div}
-:class: academic-card
-
-**Entrega 5**
-
-**Unidad.** 2
-
-**Contenido.** Derivadas, aproximación local y optimización en una variable.
-::::
-
-::::{div}
-:class: academic-card
-
-**Entrega 6**
-
-**Unidad.** 3
-
-**Contenido.** Cuadratura, calibración y problemas de valor inicial.
-::::
-
-::::{div}
-:class: academic-card
-
-**Entrega 7**
-
-**Unidad.** 3
-
-**Contenido.** Integración, cuadratura y modelos con condición inicial.
-::::
+## Jornadas de evaluación
 
 ::::{div}
 :class: academic-card
@@ -643,5 +573,36 @@ Las integrales se estudian en la Unidad 3 de Matemáticas Aplicadas I, de acuerd
 **Contenido.** Evaluación de cierre de la Unidad 3.
 ::::
 
+## Entregas por unidad
 
-La ejecución de código se realiza en las actividades indicadas por cada cuaderno. Los resultados que requieren análisis se presentan con las unidades, gráficas y argumentos solicitados.
+::::{div}
+:class: academic-card
+
+### Unidad 1. Fundamentos, error, raíces e interpolación
+
+- Entrega 1. Sucesiones, series y convergencia de aproximaciones
+
+- Entrega 2. Resolución de raíces e interpolación
+::::
+
+::::{div}
+:class: academic-card
+
+### Unidad 2. Derivadas, aproximación y optimización
+
+- Entrega 3. Aproximaciones, sucesiones y raíces
+
+- Entrega 4. Diferenciación numérica y optimización en una variable
+
+- Entrega 5. Derivadas, aproximación y optimización
+::::
+
+::::{div}
+:class: academic-card
+
+### Unidad 3. Integración, cuadratura y modelos diferenciales
+
+- Entrega 6. Cuadratura, calibración y problemas de valor inicial
+
+- Entrega 7. Integración y modelos con condición inicial
+::::

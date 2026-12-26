@@ -21,7 +21,7 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 ::::{div}
 :class: academic-card
 
-**Cuaderno 1**
+**Cuaderno 1. Celdas de texto y Markdown**
 
 **Tema.** Entorno computacional, Markdown y notebooks
 
@@ -31,7 +31,7 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 ::::{div}
 :class: academic-card
 
-**Cuaderno 2**
+**Cuaderno 2. Celdas de código y primeros pasos con Python**
 
 **Tema.** Python y primeras representaciones
 
@@ -41,7 +41,7 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 ::::{div}
 :class: academic-card
 
-**Cuaderno 3**
+**Cuaderno 3. Sucesiones y límites de sucesiones**
 
 **Tema.** Sucesiones, límites y series
 
@@ -51,7 +51,7 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 ::::{div}
 :class: academic-card
 
-**Cuaderno 4**
+**Cuaderno 4. Funciones**
 
 **Tema.** Funciones, dominio y transformaciones
 
@@ -61,7 +61,7 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 ::::{div}
 :class: academic-card
 
-**Cuaderno 5**
+**Cuaderno 5. Límites y continuidad de funciones**
 
 **Tema.** Límites, continuidad y valor intermedio
 
@@ -71,7 +71,7 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 ::::{div}
 :class: academic-card
 
-**Cuaderno 6**
+**Cuaderno 6. Teoremas sobre límites**
 
 **Tema.** Propiedades de los límites
 
@@ -81,7 +81,7 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 ::::{div}
 :class: academic-card
 
-**Cuaderno 7**
+**Cuaderno 7. Error, convergencia y estabilidad numérica**
 
 **Tema.** Error, convergencia y estabilidad
 
@@ -91,7 +91,7 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 ::::{div}
 :class: academic-card
 
-**Cuaderno 8**
+**Cuaderno 8. Búsqueda de raíces e interpolación**
 
 **Tema.** Búsqueda de raíces e interpolación
 
@@ -101,7 +101,7 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 ::::{div}
 :class: academic-card
 
-**Cuaderno 9**
+**Cuaderno 9. La derivada**
 
 **Tema.** Derivada y tasa instantánea de cambio
 
@@ -111,7 +111,7 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 ::::{div}
 :class: academic-card
 
-**Cuaderno 10**
+**Cuaderno 10. Aproximaciones de primer orden y método de Newton**
 
 **Tema.** Aproximación afín y método de Newton
 
@@ -121,7 +121,7 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 ::::{div}
 :class: academic-card
 
-**Cuaderno 11**
+**Cuaderno 11. Derivación implícita**
 
 **Tema.** Derivación implícita
 
@@ -131,7 +131,7 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 ::::{div}
 :class: academic-card
 
-**Cuaderno 12**
+**Cuaderno 12. Diferenciación numérica y extrapolación de Richardson**
 
 **Tema.** Diferenciación numérica y Richardson
 
@@ -141,7 +141,7 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 ::::{div}
 :class: academic-card
 
-**Cuaderno 13**
+**Cuaderno 13. Optimización**
 
 **Tema.** Optimización en una variable
 
@@ -151,7 +151,7 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 ::::{div}
 :class: academic-card
 
-**Cuaderno 14**
+**Cuaderno 14. Optimización numérica en una variable**
 
 **Tema.** Optimización numérica unidimensional
 
@@ -161,7 +161,7 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 ::::{div}
 :class: academic-card
 
-**Cuaderno 15**
+**Cuaderno 15. La integral definida**
 
 **Tema.** Integral definida y cotas de Darboux
 
@@ -171,7 +171,7 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 ::::{div}
 :class: academic-card
 
-**Cuaderno 16**
+**Cuaderno 16. Sumas de Riemann**
 
 **Tema.** Sumas de Riemann
 
@@ -181,7 +181,7 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 ::::{div}
 :class: academic-card
 
-**Cuaderno 17**
+**Cuaderno 17. Aproximación numérica de integrales**
 
 **Tema.** Reglas de rectángulo, punto medio, trapecio y Simpson
 
@@ -191,7 +191,7 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 ::::{div}
 :class: academic-card
 
-**Cuaderno 18**
+**Cuaderno 18. Cuadratura gaussiana, Romberg y métodos adaptativos**
 
 **Tema.** Gauss–Legendre, Romberg y cuadratura adaptativa
 
@@ -201,7 +201,7 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 ::::{div}
 :class: academic-card
 
-**Cuaderno 19**
+**Cuaderno 19. Teorema fundamental del cálculo**
 
 **Tema.** Teorema Fundamental del Cálculo y acumulación
 
@@ -211,7 +211,7 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 ::::{div}
 :class: academic-card
 
-**Cuaderno 20**
+**Cuaderno 20. Calibración de modelos y ecuaciones diferenciales separables**
 
 **Tema.** Ecuaciones separables, calibración y Euler
 

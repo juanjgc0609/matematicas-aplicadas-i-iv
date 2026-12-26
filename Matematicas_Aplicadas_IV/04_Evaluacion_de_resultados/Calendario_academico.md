@@ -656,3 +656,37 @@ La evaluación conserva la ponderación oficial del syllabus. Las entregas se re
 
 **Cuadernos.** 12–16
 ::::
+
+## Entregas por unidad
+
+::::{div}
+:class: academic-card
+
+### Unidad 1. EDO de primer orden y problemas de valor inicial
+
+- Entrega 1. EDO lineales de primer orden y modelación
+
+- Entrega 2. Heun, RK4, error y convergencia
+::::
+
+::::{div}
+:class: academic-card
+
+### Unidad 2. Sistemas lineales y métodos numéricos
+
+- Entrega 3. Sistemas lineales, espectro y exponencial matricial
+
+- Entrega 4. Retratos de fase, Euler vectorial y eventos
+::::
+
+::::{div}
+:class: academic-card
+
+### Unidad 3. Sistemas no lineales y calibración dinámica
+
+- Entrega 5. Sistemas no lineales, poblaciones y energía
+
+- Entrega 6. Lyapunov, bifurcaciones y rigidez
+
+- Entrega 7. Calibración, validación e identificabilidad dinámica
+::::

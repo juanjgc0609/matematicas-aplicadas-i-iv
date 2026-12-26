@@ -112,10 +112,9 @@ def main():
         config = read(myst)
         config = re.sub(r"(?m)^    - file: (?:LICENCIA_Y_CREDITOS.md|01_Resultados_de_aprendizaje/README.md)\n", "", config)
         config = re.sub(r'logo_text: Matemáticas Aplicadas [IV]+', 'logo_text: Menú de cursos', config)
-        if "Videos_disponibles.md" not in config:
-            config = config.replace("    - file: 02_Recursos_digitales/README.md\n",
-                "    - file: 02_Recursos_digitales/README.md\n"
-                "      children:\n        - file: 02_Recursos_digitales/Videos_disponibles.md\n")
+        config = config.replace("    - file: 02_Recursos_digitales/README.md\n"
+            "      children:\n        - file: 02_Recursos_digitales/Videos_disponibles.md\n",
+            "    - file: 02_Recursos_digitales/README.md\n")
         write(myst, config)
 
         resource = course / "02_Recursos_digitales"
@@ -124,16 +123,8 @@ def main():
 Explora los modelos en los simuladores y consulta los videos conceptuales del curso.
 
 - [Ir a los simuladores interactivos]({BASE}/Matematicas_Aplicadas_{roman}/simuladores/SIP/index.html)
-- [Ir a los videos](Videos_disponibles.md)
+- [Ir a los videos]({BASE}/Matematicas_Aplicadas_{roman}/videos/index.html)
 """)
-        videos = "# Videos conceptuales\n\n"
-        if roman == "I":
-            videos += (f"- [V000. Derivadas y tasa de cambio]({BASE}/Matematicas_Aplicadas_I/videos/V000_reproductor.html)\n"
-                       f"- [V001. Integrales y acumulación]({BASE}/Matematicas_Aplicadas_I/videos/V001_reproductor.html)\n")
-        else:
-            videos += "Todavía no hay videos disponibles para este curso.\n"
-        write(resource / "Videos_disponibles.md", videos)
-
         cal = course / "04_Evaluacion_de_resultados/Calendario_academico.md"
         def fix_div_classes(text):
             return re.sub(r"(?m)^(:{3,5})\{div\} (calendar-week-card|calendar-classes|calendar-class|academic-card)$",
