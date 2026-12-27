@@ -37,6 +37,8 @@ En la nube se usó Manim Community 0.22.1, TeX Live con `dvisvgm` y la fuente La
 | V004 Interpolación | 10 | 6 min 46 s | animatic completo, revisado por cuadros |
 | V005 Optimización | 9 | 5 min 58 s | animatic completo, revisado por cuadros |
 | V006 EDO separables | 9 | 7 min 1 s | animatic completo, revisado por cuadros |
+| V007 Transformaciones lineales (II) | 10 | 5 min 44 s | animatic completo, revisado por cuadros |
+| V008 Covarianza y Markov (II) | 9 | 6 min 2 s | animatic completo, revisado por cuadros |
 
 ## Qué falta unir en el portátil
 
