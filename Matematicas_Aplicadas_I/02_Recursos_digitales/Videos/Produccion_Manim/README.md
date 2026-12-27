@@ -6,6 +6,8 @@ Este proyecto contiene fuentes y herramientas de producción de los pilotos audi
 
 - `videos/V000_piloto/`: escenas y documentación del episodio de derivadas.
 - `videos/V001_integrales/`: escenas, guion técnico, mapas de voz y storyboards del episodio de integrales.
+- `videos/V002_*` en adelante: animatics de los episodios siguientes, sincronizados con la narración del guion canónico; ver [`docs/animatics_nube.md`](docs/animatics_nube.md).
+- `src/estudio/`: estilo visual común y la clase `Narrada` para sincronizar escenas con la narración.
 - `tools/`: utilidades de preparación y ensamblaje.
 - `docs/`: instalación y uso en Windows.
 - `pyproject.toml` y `uv.lock`: entorno y dependencias del proyecto.
