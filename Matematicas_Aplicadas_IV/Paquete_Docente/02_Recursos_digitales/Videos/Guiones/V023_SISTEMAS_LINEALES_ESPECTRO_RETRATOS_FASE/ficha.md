@@ -1,17 +1,17 @@
 # Ficha de episodio — V023
 
 - **Título:** El movimiento completo está escondido en una matriz
-- **Curso/unidad:** Matemáticas Aplicadas IV · U2
+- **Curso y unidad:** Matemáticas Aplicadas IV, U2
 - **ID curricular:** `VID-MAIV-U2-01`
 - **Resultado de aprendizaje:** RA3
 - **Bloque conceptual:** Sistemas lineales de EDO: espectro, retratos de fase y estabilidad
-- **Cuadernos:** Cuadernos 6–10: sistemas vectoriales, sistemas lineales planos, autovalores, retratos de fase y masa–resorte
+- **Cuadernos:** Cuaderno 06 (sistemas vectoriales); Cuaderno 07 (sistemas lineales planos y autovalores); Cuaderno 08 (Euler vectorial); Cuaderno 09 (estabilidad de sistemas canónicos); Cuaderno 10 (masa–resorte libre y forzado)
 - **Laboratorio:** Laboratorio 2 — Sistemas lineales, estabilidad y rigidez
-- **Colabs:** Entrega 3 — Sistemas lineales y espectro; Entrega 4 — Retratos de fase y Euler vectorial
-- **Simuladores:** simulador_sistemas_lineales.html
+- **Entregas:** Entrega 3 — Sistemas lineales, espectro y exponencial matricial; Entrega 4 — Retratos de fase, Euler vectorial y eventos
+- **Simuladores:** `simulador_masa_resorte.html`; `simulador_retratos_fase_lineales.html`; `simulador_sistemas_lineales.html`
 - **Escenas:** 8
-- **Narración:** 539 palabras; 3.72 min de voz continua; aproximadamente 3.98 min incluyendo 7 % de pausas.
-- **Estado:** guion completo escrito; no producido.
+- **Locución estimada:** 611 palabras; 4,21 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+- **Estado:** guion en revisión de narración; sin voz, animación ni render.
 
 ## Pregunta central
 
@@ -23,4 +23,4 @@ Construir la representación matricial de sistemas lineales de EDO, interpretar 
 
 ## Restricción de alcance
 
-El video prepara el laboratorio y sintetiza un bloque conceptual; no reemplaza cuadernos, Colabs ni actividades. No se ha producido voz, animación, animatic o render.
+El video prepara el trabajo de los Cuadernos 06 a 10 y de las Entregas 3 y 4 y sintetiza un bloque conceptual; no reemplaza cuadernos, entregas ni actividades. No se ha producido voz, animación, animatic ni render.

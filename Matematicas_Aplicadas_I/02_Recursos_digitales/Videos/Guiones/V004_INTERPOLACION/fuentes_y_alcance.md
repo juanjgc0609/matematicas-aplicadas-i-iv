@@ -16,6 +16,6 @@ La tabla del cuaderno es un ejercicio académico sin unidades físicas para y. L
 
 ## Procedencia de datos
 
-Siete puntos de Cuaderno16; función de Runge sintética para experimento comparativo; ajuste lineal sintético de Lab1.
+Siete puntos del Cuaderno 08; función de Runge sintética para experimento comparativo; ajuste lineal sintético de Lab1.
 
 Los ejemplos numéricos se identifican en pantalla como procedentes del cuaderno, del laboratorio o como construcción sintética. No se introducirán cifras externas ni se presentarán modelos didácticos como evidencia empírica real.

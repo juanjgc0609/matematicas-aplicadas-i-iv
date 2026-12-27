@@ -1,17 +1,17 @@
 # Ficha de episodio — V027
 
 - **Título:** Ajustar parámetros no significa descubrir la verdad
-- **Curso/unidad:** Matemáticas Aplicadas IV · U3
+- **Curso y unidad:** Matemáticas Aplicadas IV, U3
 - **ID curricular:** `VID-MAIV-U3-03`
 - **Resultado de aprendizaje:** RA6
 - **Bloque conceptual:** Calibración de modelos dinámicos: parámetros, sensibilidad y validación
-- **Cuadernos:** Cuaderno 16: calibración, Jacobiano de residuos, identificabilidad, sensibilidad, incertidumbre y validación
+- **Cuadernos:** Cuaderno 16 (calibración de dos compartimentos, Jacobiano de residuos, identificabilidad, incertidumbre y validación)
 - **Laboratorio:** Laboratorio 3 — Equilibrios no lineales y calibración
-- **Colabs:** Entrega 5 — Calibración dinámica; Proyecto integrado
-- **Simuladores:** simulador_calibracion_dinamica.html
+- **Entregas:** Entrega 7 — Calibración, validación e identificabilidad dinámica; proyecto integrado del curso
+- **Simuladores:** `simulador_calibracion_dinamica.html`
 - **Escenas:** 8
-- **Narración:** 542 palabras; 3.74 min de voz continua; aproximadamente 4.00 min incluyendo 7 % de pausas.
-- **Estado:** guion completo escrito; no producido.
+- **Locución estimada:** 593 palabras; 4,09 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+- **Estado:** guion en revisión de narración; sin voz, animación ni render.
 
 ## Pregunta central
 
@@ -19,8 +19,8 @@ Si dos parámetros pueden producir trayectorias parecidas, ¿cómo sabemos si lo
 
 ## Propósito
 
-Construir la calibración dinámica como problema inverso, explicar residuos, mínimos cuadrados no lineales, Jacobiano de sensibilidad, identificabilidad, entrenamiento/validación e incertidumbre sin vender el optimizador como garantía de verdad.
+Construir la calibración dinámica como problema inverso y explicar residuos, mínimos cuadrados no lineales, Jacobiano de sensibilidad, identificabilidad, partición de entrenamiento y validación e incertidumbre, sin presentar el optimizador como garantía de verdad.
 
 ## Restricción de alcance
 
-El video prepara el laboratorio y sintetiza un bloque conceptual; no reemplaza cuadernos, Colabs ni actividades. No se ha producido voz, animación, animatic o render.
+El video prepara el trabajo del Cuaderno 16 y de la Entrega 7 y sintetiza un bloque conceptual; no reemplaza cuadernos, entregas ni actividades. No se ha producido voz, animación, animatic ni render.

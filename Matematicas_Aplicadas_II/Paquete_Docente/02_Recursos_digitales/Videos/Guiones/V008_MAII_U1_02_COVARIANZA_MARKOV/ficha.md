@@ -5,13 +5,14 @@
 - **Unidad:** Unidad 1
 - **Bloque:** Distinguir tres papeles de las matrices: organizar datos, representar balances lineales y actualizar distribuciones de probabilidad; interpretar covarianza, correlación, residuos y estados estacionarios.
 - **Pregunta narrativa:** ¿Cómo puede una misma notación matricial describir relaciones entre datos, resolver un balance y modelar la evolución probabilística de un sistema sin confundir esos significados?
-- **Cuadernos fuente:** Cuaderno 3 — Datos, covarianza, sistemas lineales y cadenas de Markov
-- **Laboratorio relacionado:** Laboratorio 1 — Transformaciones y Markov
-- **Simulador:** `simulador_markov.html`
+- **Cuadernos fuente:** Cuaderno 03 — Datos, covarianza, sistemas lineales y cadenas de Markov
+- **Laboratorio relacionado:** Laboratorio 1 — Estado operativo y mantenimiento preventivo (cadenas de Markov; convención por filas)
+- **Entrega relacionada:** Entrega 2 — Sistemas iterativos y cadenas de Markov
+- **Simuladores:** `simulador_markov.html`
 - **RA:** RA2
 - **Escenas:** 9
-- **Palabras de narración:** 825
-- **Tiempo de voz orientativo:** 5.7 min a 145 palabras/min, sin pausas ni diseño de edición.
+- **Palabras de narración:** 880
+- **Tiempo de voz orientativo:** 6,07 min a 145 palabras/min, sin pausas ni diseño de edición.
 
 ## Alcance
 

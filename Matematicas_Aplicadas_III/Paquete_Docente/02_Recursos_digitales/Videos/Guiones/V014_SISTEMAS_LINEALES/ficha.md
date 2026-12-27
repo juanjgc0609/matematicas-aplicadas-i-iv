@@ -1,16 +1,17 @@
 # Ficha de episodio — V014
 
 - **Título:** Cuando una solución no merece confianza
-- **Curso/unidad:** Matemáticas Aplicadas III · U1
+- **Curso y unidad:** Matemáticas Aplicadas III, U1
 - **ID curricular:** `VID-MAIII-U1-01`
+- **Resultado de aprendizaje:** RA1
+- **Cuadernos:** Cuaderno 01 (sistemas lineales y matrices)
+- **Laboratorio:** Laboratorio 1 — Condicionamiento y análisis de perturbaciones (plantilla en preparación; la narración no le atribuye actividades concretas)
+- **Entregas:** Entrega 1 — Sistemas lineales, rango y condicionamiento
+- **Simuladores:** `simulador_condicionamiento.html`
+- **Locución estimada:** 874 palabras; 6,03 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 - **Bloque conceptual:** Sistemas lineales, rango, solución, factorizaciones y sensibilidad
-- **Material principal:** Cuaderno 1
-- **Laboratorio de apoyo:** Laboratorio 1
-- **Entregas relacionadas:** Entrega 1
-- **Simulador:** simulador_condicionamiento.html
 - **Pregunta/gatillo narrativo:** Un residuo casi cero puede coexistir con un error hacia delante cercano al 13 % en un sistema de Hilbert de orden 12.
 - **Estructura:** 8 escenas.
-- **Locución estimada:** 847 palabras; 5.84 min a 145 palabras/min; aproximadamente 6.25 min con 7 % de pausas. Estimación de voz, no duración final del episodio. Retenciones y pausas visuales se decidirán en montaje.
 - **Estado:** guion escrito; no se ha grabado voz ni producido animación.
 
 ## Resultados que debe llevarse el estudiante

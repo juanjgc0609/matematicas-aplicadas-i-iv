@@ -2,11 +2,11 @@
 
 ## Materiales curriculares primarios consultados
 
-Notebooks/Cuaderno_03_datos_covarianza_sistemas_markov.ipynb; Entregas/Entrega_02_sistemas_iterativos_markov.ipynb; Laboratorios/Laboratorio_01_transformaciones_y_Markov.ipynb; 02_Recursos_digitales/Simuladores/simulador_markov.html
+`03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_03_datos_covarianza_sistemas_markov.ipynb`; `04_Evaluacion_de_resultados/Entregas/Entrega_02_sistemas_iterativos_markov.ipynb`; `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_01_transformaciones_y_Markov.ipynb`; `02_Recursos_digitales/Simuladores_y_herramientas/simulador_markov.html`
 
 ## Alcance de la correspondencia
 
-Cuaderno 3 organiza datos centrados, covarianza/correlación muestral, sistemas iterativos y cadenas de Markov. El conjunto de seis equipos es sintético. El ejemplo Markov del cuaderno tiene tres estados; el simulador disponible modela dos estados, por lo que no se presentan como el mismo sistema.
+El Cuaderno 3 organiza datos centrados, covarianza y correlación muestral, sistemas iterativos y cadenas de Markov. El conjunto de seis equipos es sintético. El ejemplo de Markov del cuaderno tiene tres estados (A, B, C) y usa la convención por columnas, igual que el simulador; el simulador también tiene tres estados, en otro orden (normal, mantenimiento, alerta) y con otras probabilidades. El Laboratorio 1 usa la convención por filas (las filas suman uno) y otra matriz de tres estados (operativo, en observación, fuera de servicio). Por eso el video no identifica esos sistemas con el ejemplo y avisa en pantalla del cambio de convención.
 
 ## Bibliografía de apoyo indicada en los materiales del curso
 

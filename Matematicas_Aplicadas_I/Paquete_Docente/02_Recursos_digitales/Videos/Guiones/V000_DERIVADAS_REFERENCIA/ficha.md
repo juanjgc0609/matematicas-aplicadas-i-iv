@@ -2,20 +2,23 @@
 
 - **Título de trabajo vigente:** Cuando la frecuencia cambia demasiado rápido.
 - **Código de producción:** V000.
-- **Curso / unidad operativa de catálogo:** Matemáticas Aplicadas I — Unidad 2.
+- **Curso / unidad:** Matemáticas Aplicadas I — U2.
 - **ID curricular:** `VID-MAI-U2-01`.
 - **Resultado de aprendizaje:** RA3.
 - **Bloque conceptual:** derivada como tasa instantánea de cambio, estimación mediante datos muestreados y compromiso entre resolución temporal y ruido.
 - **Pregunta central:** ¿cómo distinguimos el valor actual de una señal de la rapidez con que está cambiando?
-- **Material y conexión:** referencias de producción originales V000; Laboratorio 2 como transferencia del signo de la pendiente hacia la optimización de V005.
-- **Extensión y duración estimada:** 926 palabras habladas en 9 escenas; 6:23 de locución a 145 ppm y aproximadamente 6:54 con una reserva del 8 % para pausas. No son timestamps ni un plan de montaje.
+- **Cuadernos:** Cuaderno 09 — La derivada; Cuaderno 12 — Diferenciación numérica.
+- **Laboratorio:** Laboratorio 2 — Optimización de un parámetro operativo (transferencia en las escenas 8 y 9).
+- **Entregas:** Entrega 4 — Diferenciación numérica y optimización en una variable; Entrega 5 — Derivadas, aproximación y optimización.
+- **Simuladores:** `simulador_derivada.html`; `simulador_diferencias_finitas.html`.
+- **Duración estimada:** 992 palabras habladas en 9 escenas; 6:50 de locución a 145 ppm y aproximadamente 7:23 con una reserva editorial del 8 % para pausas. Es estimación de lectura, no timestamp ni duración de montaje.
 - **Escenas del guion:** 9.
 - **Casos utilizados:** perturbación eléctrica de Gran Bretaña del 9 de agosto de 2019; señal sintética de frecuencia con ruido para explicar muestreo. La antigua excursión de COVID-19 ya no forma parte del guion vigente.
 - **Requisitos previos:** funciones, pendiente de una recta, cociente de cambios y lectura de gráficas.
 - **Límites:** `Δf/Δt` es una aproximación didáctica a la tasa; no se presenta como algoritmo universal de los relés. Vector shift, RoCoF y LFDD son mecanismos distintos. No se afirma un intervalo óptimo de muestreo de 0.02 s.
 - **Tratamiento visual escrito:** una sola curva de frecuencia mantiene el hilo; secante a tangente; cronología de caída, frenado, meseta y segundo descenso; umbrales de RoCoF y LFDD separados; ventana corta/larga con ruido sintético; transferencia final a `J(q)` del Laboratorio 2.
 - **Voz de referencia registrada:** Andrés, según la biblia de voz vigente del repositorio Manim. La ficha histórica que menciona Kokoro `em_alex` se conserva como antecedente, no como selección vigente.
-- **Estado:** piloto con guion de trabajo revisado v1.5; no hay máster final V000 en el material recibido. No se ha grabado voz ni producido animación para esta revisión.
+- **Estado:** episodio de referencia; la matriz maestra registra el corte `V000_final_1080p30.mp4` (363.3 s). La narración de las escenas 1 a 7 se conserva; el cierre (escenas 8 y 9) se actualizó al Laboratorio 2 y requiere nueva voz y sincronía antes de un corte de revisión.
 
 ## Verificación matemática y factual
 
@@ -29,3 +32,10 @@
 ## Estado de producción
 
 Esta ficha describe exclusivamente el guion y sus límites. La voz, el animatic, los renders y el máster quedan fuera de esta etapa.
+
+## Metadatos de producción
+
+- **Resolución y cuadros por segundo:** 1920×1080, 30 fps.
+- **Principio visual:** La red eléctrica y una única curva de frecuencia son el hilo persistente. La diferencia entre valor y tasa se vuelve visible con secantes, tangentes y umbrales. Evitar montajes de aplicaciones ajenas.
+- **Duración:** se estima a partir del texto hablado (línea **Locución estimada** del guion); el máster registrado en la matriz maestra dura 363.3 s.
+- **Storyboard:** `storyboard.csv` (esquema común de 16 columnas, una fila por escena). La columna `provisional_start_145ppm` es provisional hasta disponer de marcas de tiempo por palabra de la locución real.

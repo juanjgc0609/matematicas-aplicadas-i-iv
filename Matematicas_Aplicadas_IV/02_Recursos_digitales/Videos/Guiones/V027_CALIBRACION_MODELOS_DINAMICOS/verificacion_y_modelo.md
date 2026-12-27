@@ -1,11 +1,26 @@
-# Verificación reproducible — V027
+# Verificación del modelo — V027
 
-Modelo del Cuaderno 16: `x1′=−k12 x1`, `x2′=k12 x1−k2 x2`, `X(0)=(1,0)`. Datos sintéticos generados con semilla 2026, 51 tiempos entre 0 y 10, parámetros verdaderos `(0.45,0.18)` y ruido normal `σ=0.008` en ambos estados. Validación: índices múltiplos de cinco (muestra intercalada; no es extrapolación futura).
+Reproducción en `verificacion_numerica/verificar_guiones_IV.py` (sección V027). Cifras de la celda `-014` de `03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_16_calibracion_modelos_dinamicos.ipynb`, re-ejecutada completa con SciPy 1.18.1 y NumPy 2.5.3.
 
-Reejecución con SciPy `solve_ivp` y `least_squares` en este entorno:
-- parámetros estimados `(0.49600697, 0.18401616)`;
-- RMSE entrenamiento `0.02042768`;
-- RMSE validación `0.01797227`;
-- valores singulares del Jacobiano `(8.810414,3.450828)`; condición local aproximada `2.55313`.
+## Modelo y datos
 
-Los valores cambian con versiones y tolerancias; los supuestos, semilla y partición deben mostrarse. Si solo se observa `x1`, el parámetro `k2` no aparece en su ecuación y es estructuralmente no identificable con esas observaciones.
+`x1′=−k12 x1`, `x2′=k12 x1−k2 x2`, `X(0)=(1,0)`; `θ_true=(0.45, 0.18)`; semilla 2026; 51 tiempos en `[0,10]`; ruido normal `σ=0.008` en ambos estados; validación: índices con `i mod 5 = 0` (11 tiempos, incluido `t=0`); entrenamiento: 40 tiempos, el primero en `t=0.2`. `simulate_two_comp` integra siempre desde `t=0` con `t_eval` en los tiempos pedidos, de modo que la condición inicial se impone en `t=0`.
+
+## Resultados
+
+- `θ̂=(0.45164904, 0.17906724)`.
+- RMSE de entrenamiento `0.0080249`; RMSE de validación `0.0087427`. Ambos son del orden de `σ=0.008` (con el ruido puro, sin error de modelo: `0.0081166` y `0.0085987`).
+- Valores singulares del Jacobiano de residuos `(8.97921, 3.93390)`; condición local `2.2825`.
+- Error estándar lineal `σ̂·sqrt(diag((JᵀJ)⁻¹))≈(0.00207, 0.00091)`, con `σ̂²=‖r‖²/(80−2)` y `σ̂≈0.00813`; `|θ̂−θ_true|=(0.00165, 0.00093)`, es decir, 0.80 y 1.03 errores estándar.
+
+## Identificabilidad estructural (Escena 5)
+
+`x1(t)=e^(−k12 t)` no depende de `k2`: `∂x1/∂k2≡0`. Con observaciones solo de `x1`, la columna de `k2` del Jacobiano es nula y `k2` no es identificable.
+
+## Corrección respecto de la versión anterior
+
+Antes, `simulate_two_comp` integraba desde `times[0]`; como `t=0` está en el conjunto de validación, el ajuste imponía `X(0.2)=(1,0)`. Con ese error: `θ̂=(0.49601, 0.18402)` (sesgo del 10 % en `k12`), RMSE `0.02043` y `0.01797`, unas 2.5 veces `σ`. La misma corrección está aplicada en la Entrega 7 docente.
+
+## Correspondencia con el simulador
+
+`simulador_calibracion_dinamica.html`: modelo logístico con `y(0)=10`, `r=0.65`, `K=100`, 8 datos y validación en `t=8` y `t=9` (extrapolación). No reproduce las cifras del episodio.

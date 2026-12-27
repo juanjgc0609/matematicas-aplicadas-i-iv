@@ -10,7 +10,7 @@ El episodio parte de siete datos aislados. Primero construye un polinomio único
 2. **Unicidad con una restricción:** mostrar varias curvas candidatas; después restringir a polinomios de grado ≤6 y dejar uno.
 3. **Lagrange:** activar una función base por vez; `L_i(x_j)=δ_ij`; sumar contribuciones.
 4. **Runge:** misma función sintética, 11 y luego 21 nodos equiespaciados. Mantener una escala y un panel separado para el error.
-5. **Mover nodos:** animar la transformación de puntos equiespaciados a Chebyshev-Lobatto. Contador de error para n=11 y 21; valores muestreados según `chebpts2`.
+5. **Mover nodos:** animar la transformación de puntos equiespaciados a Chebyshev-Lobatto. Contador de error para n=11 y 21 en escala logarítmica rotulada (59.8 frente a 0.0177 es un factor de unos 3 400); valores muestreados según `chebpts2`.
 6. **Splines y condiciones de borde:** construir polinomios cúbicos por tramos con continuidad C²; contrastar not-a-knot del cuaderno con natural. En x=2.5 mostrar 5.04252 frente a 5.04865; Lagrange da 5.04033. Esto evidencia que la condición de borde cambia la curva entre nodos.
 7. **Diferencia de modelos no es error:** comparar Lagrange y not-a-knot en 4.5, sin presentar ninguno como verdad.
 8. **Extrapolar:** viajar fuera de [0,6] hasta x=7.5 y −0.5 y revelar la separación de las tres curvas.

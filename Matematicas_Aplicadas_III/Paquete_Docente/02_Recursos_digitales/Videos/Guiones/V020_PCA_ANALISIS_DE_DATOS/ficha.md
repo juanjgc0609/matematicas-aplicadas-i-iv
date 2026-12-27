@@ -1,16 +1,17 @@
 # Ficha de episodio — V020
 
 - **Título:** Encontrar la dirección que organiza los datos
-- **Curso/unidad:** Matemáticas Aplicadas III · U3
+- **Curso y unidad:** Matemáticas Aplicadas III, U3
 - **ID curricular:** `VID-MAIII-U3-03`
+- **Resultado de aprendizaje:** RA5
+- **Cuadernos:** Cuaderno 11 (PCA, covarianza y validación)
+- **Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA (plantilla en preparación; la narración no le atribuye actividades concretas)
+- **Entregas:** Entrega 7 — PCA, análisis de datos y cálculo vectorial aplicado
+- **Simuladores:** `simulador_pca.html`
+- **Locución estimada:** 907 palabras; 6,26 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 - **Bloque conceptual:** Covarianza, correlación, PCA, SVD, varianza explicada, validación y Mahalanobis
-- **Material principal:** Cuaderno 11
-- **Laboratorio de apoyo:** Laboratorio 3
-- **Entregas relacionadas:** Entrega 7
-- **Simulador:** simulador_pca.html
 - **Pregunta/gatillo narrativo:** Una nube de datos tiene una dirección de máxima variabilidad; reducir dimensión exige decidir qué variación conservar y qué información perder.
-- **Estructura:** 8 escenas.
-- **Locución estimada:** 844 palabras; 5.82 min a 145 palabras/min; aproximadamente 6.23 min con 7 % de pausas. Estimación de voz, no duración final del episodio. Retenciones y pausas visuales se decidirán en montaje.
+- **Estructura:** 9 escenas.
 - **Estado:** guion escrito; no se ha grabado voz ni producido animación.
 
 ## Resultados que debe llevarse el estudiante

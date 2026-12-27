@@ -1,16 +1,17 @@
 # Ficha de episodio — V015
 
 - **Título:** Qué información sobrevive a una transformación
-- **Curso/unidad:** Matemáticas Aplicadas III · U1
+- **Curso y unidad:** Matemáticas Aplicadas III, U1
 - **ID curricular:** `VID-MAIII-U1-02`
+- **Resultado de aprendizaje:** RA1; RA2
+- **Cuadernos:** Cuaderno 02 (independencia y subespacios fundamentales); Cuaderno 03 (ortogonalidad, proyecciones y QR)
+- **Laboratorio:** Laboratorio 2 — Proyecciones, ajuste y validación (plantilla en preparación; la narración no le atribuye actividades concretas)
+- **Entregas:** Entrega 2 — Subespacios, independencia y bases; Entrega 3 — Ortogonalidad, proyecciones y QR
+- **Simuladores:** `simulador_subespacios.html`; `simulador_ortogonalizacion.html`
+- **Locución estimada:** 846 palabras; 5,83 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 - **Bloque conceptual:** Subespacios fundamentales, rango, bases, independencia, ortogonalidad, proyecciones, Gram–Schmidt y QR
-- **Material principal:** Cuadernos 2–3
-- **Laboratorio de apoyo:** Laboratorio 2
-- **Entregas relacionadas:** Entregas 2–3
-- **Simulador:** simulador_proyecciones_ajuste.html
 - **Pregunta/gatillo narrativo:** Una matriz de rango uno lleva tres dimensiones de entrada a una sola dirección de salida; cuatro subespacios explican qué se conserva y qué se pierde.
 - **Estructura:** 8 escenas.
-- **Locución estimada:** 822 palabras; 5.67 min a 145 palabras/min; aproximadamente 6.07 min con 7 % de pausas. Estimación de voz, no duración final del episodio. Retenciones y pausas visuales se decidirán en montaje.
 - **Estado:** guion escrito; no se ha grabado voz ni producido animación.
 
 ## Resultados que debe llevarse el estudiante

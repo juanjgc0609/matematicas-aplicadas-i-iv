@@ -2,11 +2,11 @@
 
 ## Materiales curriculares primarios consultados
 
-Notebooks/Cuaderno_04_funciones_varias_variables.ipynb; Entregas/Entrega_03_funciones_multivariables.ipynb; Laboratorios/Laboratorio_02_geometria_gradiente_optimizacion.ipynb; 02_Recursos_digitales/Simuladores/simulador_gradiente_superficies.html
+`03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_04_funciones_varias_variables.ipynb`; `04_Evaluacion_de_resultados/Entregas/Entrega_03_funciones_multivariables.ipynb`; `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_02_geometria_gradiente_optimizacion.ipynb`; `02_Recursos_digitales/Simuladores_y_herramientas/simulador_funciones_varias_variables.html`
 
 ## Alcance de la correspondencia
 
-Cuaderno 4 desarrolla dominio, funciones escalares/vectoriales, superficies, cortes, curvas de nivel, límites multivariables, dependencia de trayectoria y campos. No se adelanta el tratamiento formal del gradiente, reservado para V010.
+El Cuaderno 4 desarrolla dominio, funciones escalares y vectoriales, superficies, cortes, curvas de nivel, límites multivariables, dependencia de trayectoria y campos, y enlaza el simulador de funciones de varias variables. Del Laboratorio 2 solo se anticipa la lectura de su mapa de niveles de costo; su función de costo es fija. No se adelanta el tratamiento formal del gradiente, reservado para V010.
 
 ## Bibliografía de apoyo indicada en los materiales del curso
 
