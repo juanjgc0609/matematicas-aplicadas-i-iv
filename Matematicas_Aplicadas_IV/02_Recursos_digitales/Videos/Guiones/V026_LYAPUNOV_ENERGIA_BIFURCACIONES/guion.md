@@ -217,7 +217,7 @@ La conclusión de estabilidad debe indicar si es local o global, estable o asint
 
 **Fidelidad**
 
-La guía del Laboratorio 3 es una plantilla sin esta actividad; el cierre remite a la Entrega 6, que pide equilibrios, estabilidad y diagrama de la horquilla.
+El Laboratorio 3 no trata Lyapunov ni bifurcaciones; el cierre remite a la Entrega 6, que pide equilibrios, estabilidad y diagrama de la horquilla.
 
 ## Notas de fidelidad y límites
 
@@ -227,7 +227,7 @@ Guion de narración para revisión editorial. La comparación de energía usa h=
 
 ### Materiales y simuladores
 
-La guía del Laboratorio 3 es todavía una plantilla general; el cierre remite a la Entrega 6. El péndulo amortiguado procede de la Entrega 5 y de los Cuadernos 12 y 13; `simulador_linealizacion.html` lo reproduce con c entre 0 y 0.8. `simulador_lyapunov_bifurcaciones.html` implementa x′=μx−x³ y rotula el potencial como V; en el video se llama W para no confundirlo con la función V de la transcrítica.
+El Laboratorio 3 no trata Lyapunov ni bifurcaciones; el cierre remite a la Entrega 6. El péndulo amortiguado procede de la Entrega 5 y de los Cuadernos 12 y 13; `simulador_linealizacion.html` lo reproduce con c entre 0 y 0.8. `simulador_lyapunov_bifurcaciones.html` implementa x′=μx−x³ y rotula el potencial como V; en el video se llama W para no confundirlo con la función V de la transcrítica.
 
 ### Notas de locución
 

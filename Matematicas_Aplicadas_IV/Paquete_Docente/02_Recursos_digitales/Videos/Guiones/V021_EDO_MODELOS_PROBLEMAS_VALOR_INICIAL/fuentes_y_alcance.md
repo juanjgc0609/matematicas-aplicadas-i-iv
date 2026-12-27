@@ -6,7 +6,7 @@
 - `03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_02_modelos_de_edo_de_primer_orden_y_problemas_de_valor_inicial.ipynb` (enfriamiento de Newton, celda `-004`; existencia y unicidad, celda `-009`).
 - `03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_03_campos_de_direcciones.ipynb` (campo de direcciones, celda `-007`).
 - Puente: Cuaderno 05 y Cuaderno 06 (sistemas de primer orden).
-- `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_01_EDO_y_metodos_de_orden_superior.ipynb` (guía en plantilla; el video no le atribuye actividades concretas).
+- `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_01_EDO_y_metodos_de_orden_superior.ipynb` (paracaidista con apertura: Euler, Heun y RK4, eventos y Richardson; el video no le atribuye actividades concretas).
 - `04_Evaluacion_de_resultados/Evaluaciones/Entrega_01_modelacion_EDO_lineales.ipynb` (T(0)=85 °C, Ta=22 °C, k=0.08 min⁻¹).
 - `02_Recursos_digitales/Simuladores_y_herramientas/simulador_modelos_pvi.html` (modelo de Newton; T0 y Ta entre 5 y 50 °C, k entre 0.05 y 1.5 min⁻¹).
 - `02_Recursos_digitales/Simuladores_y_herramientas/simulador_edo_campos.html` (campo de direcciones de un modelo logístico, otro modelo).

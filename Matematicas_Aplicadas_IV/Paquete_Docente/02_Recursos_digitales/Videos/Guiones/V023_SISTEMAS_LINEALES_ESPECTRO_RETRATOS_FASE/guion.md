@@ -9,7 +9,7 @@
 **Entregas:** Entrega 3 — Sistemas lineales, espectro y exponencial matricial; Entrega 4 — Retratos de fase, Euler vectorial y eventos  
 **Simuladores:** `simulador_masa_resorte.html`; `simulador_retratos_fase_lineales.html`; `simulador_sistemas_lineales.html`  
 **Estado:** guion en revisión de narración; sin voz, animación ni render.  
-**Locución estimada:** 611 palabras; 4,21 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+**Locución estimada:** 628 palabras; 4,33 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 
 > Solo los párrafos bajo **Narración** se pronuncian. Todo lo demás son instrucciones de producción.
 
@@ -179,7 +179,7 @@ El forzamiento periódico solo está en la celda interactiva del Cuaderno 10; ni
 
 **Narración**
 
-En la Entrega tres, en el Cuaderno diez y en los simuladores de retratos de fase y de masa y resorte variarás matrices, condiciones iniciales y parámetros mecánicos. La predicción no debe empezar por adivinar la curva: primero se lee el espectro, después se construye el retrato de fase y finalmente se interpreta qué parte del movimiento representa el transitorio. La matriz convierte un conjunto de ecuaciones en una estructura que podemos analizar antes de simular.
+En la Entrega tres, en el Cuaderno diez y en los simuladores de retratos de fase y de masa y resorte variarás matrices, condiciones iniciales y parámetros mecánicos. En el Laboratorio dos elegirás el amortiguamiento de la suspensión de un automóvil leyendo sus valores propios. La predicción no debe empezar por adivinar la curva: primero se lee el espectro, después se construye el retrato de fase y finalmente se interpreta qué parte del movimiento representa el transitorio. La matriz convierte un conjunto de ecuaciones en una estructura que podemos analizar antes de simular.
 
 **Dirección visual**
 
@@ -195,7 +195,7 @@ El espectro guía la interpretación cualitativa y la elección de condiciones i
 
 **Fidelidad**
 
-La guía del Laboratorio 2 es una plantilla sin esta actividad; el cierre remite a la Entrega 3, al Cuaderno 10 y a los simuladores que sí la permiten. La matriz final se deja sin clasificar a propósito.
+El Laboratorio 2 elige el amortiguamiento de una suspensión de cuarto de vehículo con valores propios, sin forzamiento; el cierre remite a la Entrega 3, al Cuaderno 10 y a los simuladores que sí la permiten. La matriz final se deja sin clasificar a propósito.
 
 ## Notas de fidelidad y límites
 
@@ -205,7 +205,7 @@ Guion de narración para revisión editorial. Los parámetros mecánicos (m=1, k
 
 ### Materiales y simuladores
 
-La guía del Laboratorio 2 es todavía una plantilla general; el cierre remite a la Entrega 3, al Cuaderno 10 y a los simuladores. `simulador_masa_resorte.html` cubre el barrido de amortiguamiento (0 a 5) con rigidez 4, pero no tiene forzamiento; `simulador_retratos_fase_lineales.html` permite nodos, focos, centros y sillas mediante traza y determinante; `simulador_sistemas_lineales.html` solo admite A=[[a,−ω],[ω,a]] (focos y centros). El forzamiento F0 cos(Ωt) solo está en la celda interactiva del Cuaderno 10.
+El cierre remite a la Entrega 3, al Laboratorio 2 (suspensión de cuarto de vehículo), al Cuaderno 10 y a los simuladores. `simulador_masa_resorte.html` cubre el barrido de amortiguamiento (0 a 5) con rigidez 4, pero no tiene forzamiento; `simulador_retratos_fase_lineales.html` permite nodos, focos, centros y sillas mediante traza y determinante; `simulador_sistemas_lineales.html` solo admite A=[[a,−ω],[ω,a]] (focos y centros). El forzamiento F0 cos(Ωt) solo está en la celda interactiva del Cuaderno 10.
 
 ### Desglose de locución
 

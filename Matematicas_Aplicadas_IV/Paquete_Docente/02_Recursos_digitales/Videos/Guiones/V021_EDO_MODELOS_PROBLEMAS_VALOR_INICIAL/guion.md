@@ -205,7 +205,7 @@ Guion de narración para revisión editorial. Los datos del componente (85 °C, 
 
 ### Materiales y simuladores
 
-La Guía del Laboratorio 1 es todavía una plantilla general; el video no le atribuye actividades concretas. `simulador_modelos_pvi.html` implementa el modelo de Newton con T0 y Ta entre 5 y 50 °C, de modo que el caso de 85 °C no se reproduce tal cual: en el simulador se explora la misma estructura (equilibrio Ta y constante de tiempo 1/k). `simulador_edo_campos.html` muestra campos de direcciones de un modelo logístico, distinto del enfriamiento.
+El Laboratorio 1 modela la caída de un paracaidista y compara Euler, Heun y RK4; el video no le atribuye actividades concretas. `simulador_modelos_pvi.html` implementa el modelo de Newton con T0 y Ta entre 5 y 50 °C, de modo que el caso de 85 °C no se reproduce tal cual: en el simulador se explora la misma estructura (equilibrio Ta y constante de tiempo 1/k). `simulador_edo_campos.html` muestra campos de direcciones de un modelo logístico, distinto del enfriamiento.
 
 ### Notas de locución
 

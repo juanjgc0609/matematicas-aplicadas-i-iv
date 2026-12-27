@@ -5,7 +5,7 @@
 **ID curricular:** `VID-MAIII-U1-01`  
 **Resultado de aprendizaje:** RA1  
 **Cuadernos:** Cuaderno 01 (sistemas lineales y matrices)  
-**Laboratorio:** Laboratorio 1 — Condicionamiento y análisis de perturbaciones (plantilla en preparación; la narración no le atribuye actividades concretas)  
+**Laboratorio:** Laboratorio 1 — Condicionamiento y análisis de perturbaciones (absorbancia de tres colorantes: condicionamiento, perturbaciones y elección de longitudes de onda)  
 **Entregas:** Entrega 1 — Sistemas lineales, rango y condicionamiento  
 **Simuladores:** `simulador_condicionamiento.html`  
 **Estado:** guion en revisión de narración; sin voz, animatic ni render  
@@ -227,7 +227,7 @@ Que confiar en una solución exige declarar información, ajuste y sensibilidad.
 
 **Fidelidad**
 
-El Laboratorio 1 es una plantilla en preparación: la escena no muestra datos ni consignas que no existen en él.
+El Laboratorio 1 trabaja la absorbancia de tres colorantes; la escena no muestra sus datos y la narración solo anuncia que allí se justifica la confianza con evidencia.
 
 ## Notas de fidelidad y límites
 
@@ -237,7 +237,7 @@ El Laboratorio 1 es una plantilla en preparación: la escena no muestra datos ni
 - La matriz de Hilbert es un ejemplo de condicionamiento, no una aplicación física; el esquema de sensores de la apertura es una ilustración sin cifras.
 - Simulador de condicionamiento: `A=[[1,1],[1,1+ε]]`, `b=[2,2+δ]`; con δ = 0.02, ε = 0.1 da x = (1.8, 0.2) y κ₂ ≈ 42.08; ε = 0.01 da x = (0, 2) y κ₂ ≈ 402.0.
 - No afirmar que el número de ecuaciones determina la compatibilidad por sí solo.
-- El Laboratorio 1 es una plantilla en preparación; la narración remite al simulador para la exploración y al laboratorio solo para la justificación con evidencia.
+- El Laboratorio 1 (absorbancia de tres colorantes) mide número de condición y errores bajo perturbación; la narración remite al simulador para la exploración y al laboratorio para la justificación con evidencia.
 
 ### Duración orientativa
 

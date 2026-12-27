@@ -5,7 +5,7 @@
 **ID curricular:** `VID-MAIII-U3-02`  
 **Resultado de aprendizaje:** RA5  
 **Cuadernos:** Cuaderno 10 (mínimos cuadrados no lineales, Gauss–Newton y Levenberg–Marquardt)  
-**Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA (plantilla en preparación; actividad de ajuste por concretar)  
+**Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA (deconvolución regularizada y monitoreo con PCA; el ajuste no lineal del video se practica en la Entrega 6)  
 **Entregas:** Entrega 6 — Problemas inversos, regularización y ajuste no lineal  
 **Simuladores:** `simulador_gauss_newton.html`  
 **Estado:** guion en revisión de narración; sin voz, animatic ni render  
@@ -231,7 +231,7 @@ La extrapolación se presenta como advertencia, no como predicción validada.
 - El número de condición del Jacobiano es un diagnóstico local que depende de parametrización y escalas; no es una medida universal de identificabilidad.
 - En `scipy.optimize.least_squares`, `method='lm'` no admite cotas y solo acepta `loss='linear'`; `trf` y `dogbox` admiten pérdidas robustas como Huber y cotas. Levenberg–Marquardt también es un método de región de confianza.
 - `simulador_gauss_newton.html` (Cuaderno 10) ajusta `c+a·e^(−kt)` con GN y LM, con controles de dato atípico, pérdida L2 o Huber, duración observada e inicio; amortigua con `μ·diag(JᵀJ)` y usa datos propios. `simulador_pca.html` corresponde a V020.
-- Los datos son didácticos y sintéticos; el Laboratorio 3 es una plantilla en preparación.
+- Los datos son didácticos y sintéticos; el Laboratorio 3 trata regularización lineal y PCA, no ajuste no lineal, que se practica en la Entrega 6.
 
 ### Duración orientativa
 

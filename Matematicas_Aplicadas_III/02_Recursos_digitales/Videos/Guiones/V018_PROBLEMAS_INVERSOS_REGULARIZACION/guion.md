@@ -5,11 +5,11 @@
 **ID curricular:** `VID-MAIII-U3-01`  
 **Resultado de aprendizaje:** RA5  
 **Cuadernos:** Cuaderno 09 (problemas inversos y regularización)  
-**Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA (plantilla en preparación; la narración no le atribuye actividades concretas)  
+**Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA (deconvolución de un perfil térmico con TSVD, Tikhonov, curva L y discrepancia)  
 **Entregas:** Entrega 6 — Problemas inversos, regularización y ajuste no lineal  
 **Simuladores:** `simulador_regularizacion.html`  
 **Estado:** guion en revisión de narración; sin voz, animatic ni render  
-**Locución estimada:** 926 palabras; 6,39 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+**Locución estimada:** 943 palabras; 6,50 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 
 > Solo los párrafos bajo **Narración** se pronuncian. Todo lo demás son instrucciones de producción.
 
@@ -207,7 +207,7 @@ Extensión del Cuaderno 09; no es parte central de Tikhonov ni un método para c
 
 **Narración**
 
-En el Cuaderno nueve y en el simulador de regularización explorarás cómo una pequeña dirección singular puede volver inestable una reconstrucción y cómo la regularización cambia el compromiso entre ajuste y estabilidad.
+En el Cuaderno nueve y en el simulador de regularización explorarás cómo una pequeña dirección singular puede volver inestable una reconstrucción y cómo la regularización cambia el compromiso entre ajuste y estabilidad. En el Laboratorio tres reconstruirás un perfil de temperatura borroso y compararás varias reglas para elegir lambda.
 
 La solución regularizada no es simplemente la solución verdadera. Es la solución que equilibra los datos con una hipótesis explícita. Para confiar en ella debemos decir qué penalizamos, cómo elegimos lambda y qué evidencia permite evaluar el resultado.
 
@@ -227,7 +227,7 @@ Que una solución regularizada combina datos e hipótesis explícitas.
 
 **Fidelidad**
 
-El Laboratorio 3 es una plantilla en preparación; la exploración se remite al Cuaderno 09 y al simulador. Solo este ejemplo didáctico conoce x verdadero.
+La exploración se remite al Cuaderno 09, al simulador y al Laboratorio 3, que deconvoluciona un perfil térmico con TSVD y Tikhonov. Solo este ejemplo didáctico conoce x verdadero.
 
 ## Notas de fidelidad y límites
 
@@ -237,7 +237,7 @@ El Laboratorio 3 es una plantilla en preparación; la exploración se remite al 
 - Residuo y error frente a la solución verdadera se muestran solo porque este ejemplo didáctico conoce `x_true`.
 - Curva L editorial reproducible (no salida del Cuaderno 09): `λ=logspace(-4,0,9)`, datos en `05_Documentacion_y_archivo/_archivo/V2_2_guiones_y_verificacion/verificacion_numerica/curva_l.csv`, generados por `05_Documentacion_y_archivo/_archivo/V2_2_guiones_y_verificacion/verificacion_numerica/generar_curva_l.py`. Con este operador cuadrado e invertible no hay rama vertical: la curva es un escalón con máxima curvatura cerca de λ≈0.037.
 - Gradiente conjugado: extensión del Cuaderno 09 para matrices simétricas definidas positivas; `info`, tolerancia y residuo se muestran explícitamente.
-- El Laboratorio 3 es una plantilla en preparación; la narración no le atribuye actividades.
+- El Laboratorio 3 compara TSVD, Tikhonov, curva L y principio de discrepancia en una deconvolución; la narración solo lo anuncia en el cierre.
 
 ### Duración orientativa
 

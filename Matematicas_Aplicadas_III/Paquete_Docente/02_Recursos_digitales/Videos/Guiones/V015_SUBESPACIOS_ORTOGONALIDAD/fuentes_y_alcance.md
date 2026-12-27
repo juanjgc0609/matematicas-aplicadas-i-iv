@@ -2,7 +2,7 @@
 
 ## Fuentes primarias del curso
 - Cuadernos 2–3 (repositorio estudiantil Matemáticas Aplicadas III).
-- Laboratorio 2. Los laboratorios activos son plantillas con secciones `TODO`; no se les atribuye un conjunto experimental fijo.
+- Laboratorio 2 (demanda eléctrica horaria: regresión armónica con QR, validación temporal y residuos). El video no reproduce su caso.
 - Entregas 2–3.
 - Matriz RA `01_Resultados_de_aprendizaje/MATRIZ_RA_CONTENIDOS_RECURSOS.csv`.
 - Catálogo `02_Recursos_digitales/Videos/README.md`.

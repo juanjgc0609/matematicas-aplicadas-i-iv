@@ -2,7 +2,7 @@
 
 ## Fuentes primarias del curso
 - Cuaderno 11 (repositorio estudiantil Matemáticas Aplicadas III).
-- Laboratorio 3. Los laboratorios activos son plantillas con secciones `TODO`; no se les atribuye un conjunto experimental fijo.
+- Laboratorio 3 (monitoreo PCA de seis sensores con T², SPE y contribuciones). El video no reproduce su caso.
 - Entrega 7.
 - Matriz RA `01_Resultados_de_aprendizaje/MATRIZ_RA_CONTENIDOS_RECURSOS.csv`.
 - Catálogo `02_Recursos_digitales/Videos/README.md`.

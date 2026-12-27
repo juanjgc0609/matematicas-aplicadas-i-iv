@@ -9,7 +9,7 @@
 **Entregas:** Entrega 7 — Calibración, validación e identificabilidad dinámica; proyecto integrado del curso  
 **Simuladores:** `simulador_calibracion_dinamica.html`  
 **Estado:** guion en revisión de narración; sin voz, animación ni render.  
-**Locución estimada:** 593 palabras; 4,09 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+**Locución estimada:** 613 palabras; 4,23 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 
 > Solo los párrafos bajo **Narración** se pronuncian. Todo lo demás son instrucciones de producción.
 
@@ -179,7 +179,7 @@ Valores singulares y condición de la celda -014 del Cuaderno 16 re-ejecutada; d
 
 **Narración**
 
-En el Cuaderno dieciséis y en la Entrega siete calibrarás modelos dinámicos y reservarás datos para comprobarlos. La pregunta final no es solo qué parámetros minimizan el costo. Es si los datos permiten identificarlos, si los residuos respaldan el modelo y si la predicción se mantiene en observaciones que no participaron en el ajuste. Un optimizador encuentra una solución al problema que escribimos; no decide si escribimos el problema correcto.
+En el Cuaderno dieciséis y en la Entrega siete calibrarás modelos dinámicos y reservarás datos para comprobarlos. En el Laboratorio tres calibrarás un modelo epidémico con datos de casos y comprobarás cuándo sus parámetros se pueden identificar. La pregunta final no es solo qué parámetros minimizan el costo. Es si los datos permiten identificarlos, si los residuos respaldan el modelo y si la predicción se mantiene en observaciones que no participaron en el ajuste. Un optimizador encuentra una solución al problema que escribimos; no decide si escribimos el problema correcto.
 
 **Dirección visual**
 
@@ -195,7 +195,7 @@ La confianza en un modelo requiere estructura, identificabilidad, validación e 
 
 **Fidelidad**
 
-La guía del Laboratorio 3 es todavía una plantilla general; el cierre remite al Cuaderno 16 y a la Entrega 7. La Entrega 7 del estudiante trabaja y′=−ky con observación z=cAe^(−kt), no el modelo de dos compartimentos.
+El Laboratorio 3 calibra un modelo SIR con datos de casos y estudia la identificabilidad de β y γ; el cierre remite al Cuaderno 16, a la Entrega 7 y al laboratorio. La Entrega 7 del estudiante trabaja y′=−ky con observación z=cAe^(−kt), no el modelo de dos compartimentos.
 
 ## Notas de fidelidad y límites
 
@@ -205,7 +205,7 @@ Guion de narración para revisión editorial. Las cifras de ajuste corresponden 
 
 ### Materiales y simuladores
 
-La guía del Laboratorio 3 es todavía una plantilla general; el cierre remite al Cuaderno 16 y a la Entrega 7. `simulador_calibracion_dinamica.html` calibra un modelo logístico (r, K) y valida por extrapolación en t=8 y t=9; no contiene el modelo de dos compartimentos y se presenta como otro modelo.
+El Laboratorio 3 calibra un modelo SIR con datos de casos y estudia la identificabilidad de β y γ; el cierre remite al Cuaderno 16, a la Entrega 7 y al laboratorio. `simulador_calibracion_dinamica.html` calibra un modelo logístico (r, K) y valida por extrapolación en t=8 y t=9; no contiene el modelo de dos compartimentos y se presenta como otro modelo.
 
 ### Notas de locución
 

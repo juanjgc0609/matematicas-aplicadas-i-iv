@@ -10,7 +10,7 @@
 - **Entregas:** Entrega 6 — Lyapunov, bifurcaciones y rigidez
 - **Simuladores:** `simulador_rigidez.html`
 - **Escenas:** 8
-- **Locución estimada:** 656 palabras; 4,52 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+- **Locución estimada:** 672 palabras; 4,63 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 - **Estado:** guion en revisión de narración; sin voz, animación ni render.
 
 ## Pregunta central

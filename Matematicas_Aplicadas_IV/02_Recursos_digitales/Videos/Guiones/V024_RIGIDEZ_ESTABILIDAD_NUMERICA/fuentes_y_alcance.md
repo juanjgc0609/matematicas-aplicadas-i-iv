@@ -3,7 +3,7 @@
 ## Materiales primarios
 
 - `03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_11_estabilidad_rigidez_bdf_radau.ipynb` (comparación RK45, Radau y BDF, celdas `-006` y `-013`; método de líneas, celda `-010`).
-- `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_02_sistemas_lineales_estabilidad_rigidez.ipynb` (guía en plantilla; el video no le atribuye actividades concretas).
+- `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_02_sistemas_lineales_estabilidad_rigidez.ipynb` (límite de estabilidad de Euler y rigidez en el problema de Robertson; el video no reproduce su caso).
 - `04_Evaluacion_de_resultados/Evaluaciones/Entrega_06_lyapunov_bifurcaciones_rigidez.ipynb` (Euler explícito e implícito con pasos 0.01 y 0.001 en el mismo problema rígido).
 - `02_Recursos_digitales/Simuladores_y_herramientas/simulador_rigidez.html` (análogo de dos escalas u′=−u, v′=−λv con λ entre 3 y 80; Euler explícito e implícito).
 - Resultado de aprendizaje: RA3.

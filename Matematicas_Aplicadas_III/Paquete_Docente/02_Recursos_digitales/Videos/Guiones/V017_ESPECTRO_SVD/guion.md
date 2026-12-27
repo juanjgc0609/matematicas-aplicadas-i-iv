@@ -5,7 +5,7 @@
 **ID curricular:** `VID-MAIII-U2-02`  
 **Resultado de aprendizaje:** RA4  
 **Cuadernos:** Cuaderno 06 (valores y vectores propios, diagonalización); Cuaderno 07 (diagonalización ortogonal y SVD); Cuaderno 08 (métodos numéricos espectrales y Gershgorin)  
-**Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA, como apoyo transversal opcional sujeto a coordinación (plantilla en preparación)  
+**Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA, como apoyo transversal: usa la SVD en la deconvolución y en el monitoreo con PCA  
 **Entregas:** Entrega 5 — Valores propios, diagonalización y SVD  
 **Simuladores:** `simulador_espectro_iterativo.html`; `simulador_espectro_svd.html`; `simulador_iteraciones_espectrales.html`  
 **Estado:** guion en revisión de narración; sin voz, animatic ni render  

@@ -2,7 +2,7 @@
 
 ## Fuentes primarias del curso
 - Cuaderno 9 (repositorio estudiantil Matemáticas Aplicadas III).
-- Laboratorio 3. Los laboratorios activos son plantillas con secciones `TODO`; no se les atribuye un conjunto experimental fijo.
+- Laboratorio 3 (deconvolución de un perfil térmico con TSVD, Tikhonov, curva L y discrepancia). El video no reproduce su caso.
 - Entrega 6.
 - Matriz RA `01_Resultados_de_aprendizaje/MATRIZ_RA_CONTENIDOS_RECURSOS.csv`.
 - Catálogo `02_Recursos_digitales/Videos/README.md`.

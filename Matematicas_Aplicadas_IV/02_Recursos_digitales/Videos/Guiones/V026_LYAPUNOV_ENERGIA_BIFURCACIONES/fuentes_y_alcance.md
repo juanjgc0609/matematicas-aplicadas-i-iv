@@ -4,7 +4,7 @@
 
 - `03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_15_hamiltonianos_lyapunov_sindy.ipynb` (Lyapunov y LaSalle, celdas `-004` y `-009`; comparación RK4 y Störmer–Verlet con h=0.5 y T=1000, celda `-010`).
 - `03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_12_sistemas_de_ecuaciones_diferenciales_no_lineales.ipynb` y `03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_13_linealizacion_de_sistemas_no_lineales_planos.ipynb` (péndulo amortiguado).
-- `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_03_equilibrios_no_lineales_calibracion.ipynb` (guía en plantilla; el video no le atribuye actividades concretas).
+- `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_03_equilibrios_no_lineales_calibracion.ipynb` (modelo SIR; no trata Lyapunov ni bifurcaciones).
 - `04_Evaluacion_de_resultados/Evaluaciones/Entrega_05_no_linealidad_energia.ipynb` (péndulo con c=0 y c=0.25; energía H=ω²/2+1−cosθ).
 - `04_Evaluacion_de_resultados/Evaluaciones/Entrega_06_lyapunov_bifurcaciones_rigidez.ipynb` (bifurcación de horquilla x′=μx−x³ con μ=−1, 0, 1).
 - `Paquete_Docente/Evaluaciones/Entrega_06_lyapunov_bifurcaciones_rigidez.ipynb` (versión docente; incluye el laboratorio complementario de bifurcación transcrítica x′=rx−x²).

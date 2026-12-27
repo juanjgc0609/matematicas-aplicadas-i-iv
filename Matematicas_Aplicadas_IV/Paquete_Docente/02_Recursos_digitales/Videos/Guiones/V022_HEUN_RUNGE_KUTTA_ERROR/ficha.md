@@ -10,7 +10,7 @@
 - **Entregas:** Entrega 2 — Heun, RK4, error y convergencia; Entrega 4 — Retratos de fase, Euler vectorial y eventos (eventos); Entrega 1 — EDO lineales de primer orden y modelación (comparación Euler y RK4)
 - **Simuladores:** `simulador_heun_rk4.html`
 - **Escenas:** 8
-- **Locución estimada:** 640 palabras; 4,41 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+- **Locución estimada:** 668 palabras; 4,61 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 - **Estado:** guion en revisión de narración; sin voz, animación ni render.
 
 ## Pregunta central

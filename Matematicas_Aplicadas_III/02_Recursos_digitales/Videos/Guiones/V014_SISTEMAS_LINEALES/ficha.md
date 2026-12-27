@@ -5,7 +5,7 @@
 - **ID curricular:** `VID-MAIII-U1-01`
 - **Resultado de aprendizaje:** RA1
 - **Cuadernos:** Cuaderno 01 (sistemas lineales y matrices)
-- **Laboratorio:** Laboratorio 1 — Condicionamiento y análisis de perturbaciones (plantilla en preparación; la narración no le atribuye actividades concretas)
+- **Laboratorio:** Laboratorio 1 — Condicionamiento y análisis de perturbaciones (absorbancia de tres colorantes: condicionamiento, perturbaciones y elección de longitudes de onda)
 - **Entregas:** Entrega 1 — Sistemas lineales, rango y condicionamiento
 - **Simuladores:** `simulador_condicionamiento.html`
 - **Locución estimada:** 874 palabras; 6,03 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).

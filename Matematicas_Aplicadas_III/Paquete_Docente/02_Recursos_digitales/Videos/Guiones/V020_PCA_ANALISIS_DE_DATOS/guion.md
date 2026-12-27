@@ -5,7 +5,7 @@
 **ID curricular:** `VID-MAIII-U3-03`  
 **Resultado de aprendizaje:** RA5  
 **Cuadernos:** Cuaderno 11 (PCA, covarianza y validación)  
-**Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA (plantilla en preparación; la narración no le atribuye actividades concretas)  
+**Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA (monitoreo de seis sensores con PCA, estadísticos T² y SPE y contribuciones)  
 **Entregas:** Entrega 7 — PCA, análisis de datos y cálculo vectorial aplicado  
 **Simuladores:** `simulador_pca.html`  
 **Estado:** guion en revisión de narración; sin voz, animatic ni render  
@@ -250,7 +250,7 @@ Umbral χ² solo aproximado bajo normalidad multivariada y covarianza bien estim
 - La distancia de Mahalanobis requiere covarianza invertible o pseudoinversa/regularización; el umbral χ² es aproximado bajo normalidad multivariada.
 - `simulador_pca.html` usa 108 puntos, var(x)=1 y controles ρ y dispersión en y; no reproduce las muestras del cuaderno.
 - La escena 8 original se dividió en dos (escenas 8 y 9) para separar la validación del Conjunto 2 y la distancia de Mahalanobis del Conjunto 3; el episodio tiene nueve escenas.
-- El Laboratorio 3 es una plantilla en preparación; la narración no le atribuye actividades.
+- El Laboratorio 3 monitorea seis sensores con PCA (dos componentes, T² y SPE) y detecta una deriva; la narración no le atribuye actividades.
 
 ### Duración orientativa
 

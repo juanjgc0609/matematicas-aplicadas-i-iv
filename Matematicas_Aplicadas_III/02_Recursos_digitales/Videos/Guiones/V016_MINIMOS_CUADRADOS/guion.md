@@ -5,11 +5,11 @@
 **ID curricular:** `VID-MAIII-U2-01`  
 **Resultado de aprendizaje:** RA2; RA3  
 **Cuadernos:** Cuaderno 04 (mínimos cuadrados y proyecciones); Cuaderno 05 (ajuste de datos y validación)  
-**Laboratorio:** Laboratorio 2 — Proyecciones, ajuste y validación (plantilla en preparación; la narración no le atribuye actividades concretas)  
+**Laboratorio:** Laboratorio 2 — Proyecciones, ajuste y validación (demanda eléctrica horaria: regresión armónica con QR, validación temporal y residuos)  
 **Entregas:** Entrega 3 — Ortogonalidad, proyecciones y QR; Entrega 4 — Mínimos cuadrados, ajuste y validación  
 **Simuladores:** `simulador_proyeccion.html`; `simulador_proyecciones_ajuste.html`  
 **Estado:** guion en revisión de narración; sin voz, animatic ni render  
-**Locución estimada:** 999 palabras; 6,89 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+**Locución estimada:** 1020 palabras; 7,03 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 
 > Solo los párrafos bajo **Narración** se pronuncian. Todo lo demás son instrucciones de producción.
 
@@ -207,7 +207,7 @@ Resultado de una realización concreta, no una ley; las cifras de la tabla no se
 
 La geometría nos enseñó qué significa la mejor aproximación dentro de una familia lineal: proyectar el vector de datos sobre el espacio de predicciones posibles. La factorización QR nos dio una ruta numérica más estable para calcularla. Y la validación nos recordó que minimizar el error observado no garantiza predecir bien lo que todavía no hemos visto.
 
-En el simulador de proyección podrás mover el vector de datos y el plano, y explorar cómo se mueve la proyección. En las Entregas tres y cuatro se amplía el trabajo hacia la construcción y validación de modelos. La pregunta no es solo qué curva se ajusta mejor; es qué criterio minimiza, qué información conserva y qué evidencia permite confiar en ella.
+En el simulador de proyección podrás mover el vector de datos y el plano, y explorar cómo se mueve la proyección. En las Entregas tres y cuatro se amplía el trabajo hacia la construcción y validación de modelos. En el Laboratorio dos aplicarás estas ideas a la demanda eléctrica de un edificio y elegirás el modelo con validación temporal. La pregunta no es solo qué curva se ajusta mejor; es qué criterio minimiza, qué información conserva y qué evidencia permite confiar en ella.
 
 **Dirección visual**
 
@@ -223,7 +223,7 @@ Que la proyección define el ajuste y la validación informa la confianza.
 
 **Fidelidad**
 
-El Laboratorio 2 es una plantilla en preparación; la exploración se remite al simulador de proyección y a las Entregas 3 y 4.
+La exploración se remite al simulador de proyección, a las Entregas 3 y 4 y al Laboratorio 2 (demanda eléctrica con validación temporal).
 
 ## Notas de fidelidad y límites
 
@@ -233,7 +233,7 @@ El Laboratorio 2 es una plantilla en preparación; la exploración se remite al 
 - Experimento de validación del Cuaderno 05: semilla 77, 80 puntos, partición en dos pasos con `random_state=12` (48/16/16), tubería `PolynomialFeatures` + `StandardScaler` + `LinearRegression`. El grado 3 gana en validación en esta realización; no es una regla general.
 - Simuladores: `simulador_proyeccion.html` (Cuaderno 04: b, p y r en R³) para la proyección; `simulador_proyecciones_ajuste.html` (Cuaderno 05: ajuste de rectas con ruido) para la vista de datos de la escena 1.
 - Es el episodio más largo de la serie; si el montaje exige recortar, las candidatas son la segunda frase del segundo párrafo de la escena 1 y el último párrafo de la escena 7, sin eliminar ideas.
-- El Laboratorio 2 es una plantilla en preparación; la narración no le atribuye actividades.
+- El Laboratorio 2 compara ecuaciones normales y QR con monomios de grado alto y elige el número de armónicos con validación temporal; la narración solo lo anuncia en el cierre.
 
 ### Duración orientativa
 

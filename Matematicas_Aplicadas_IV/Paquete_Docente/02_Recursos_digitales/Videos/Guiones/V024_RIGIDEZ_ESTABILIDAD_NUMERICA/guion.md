@@ -9,7 +9,7 @@
 **Entregas:** Entrega 6 — Lyapunov, bifurcaciones y rigidez  
 **Simuladores:** `simulador_rigidez.html`  
 **Estado:** guion en revisión de narración; sin voz, animación ni render.  
-**Locución estimada:** 656 palabras; 4,52 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+**Locución estimada:** 672 palabras; 4,63 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 
 > Solo los párrafos bajo **Narración** se pronuncian. Todo lo demás son instrucciones de producción.
 
@@ -179,7 +179,7 @@ La cota h≤Δx²/2 es la de Euler explícito sobre el eje real; el Cuaderno 11 
 
 **Narración**
 
-En el Cuaderno once compararás un método explícito y dos métodos rígidos con tolerancias declaradas, y en la Entrega seis contrastarás Euler explícito e implícito con dos pasos distintos. El número de pasos no es el error; el número de evaluaciones no es la precisión; y una solución que parece suave puede ocultar una dinámica rápida. La decisión debe combinar estabilidad, error medido, tolerancias, costo y el horizonte físico de interés. Solo entonces tiene sentido cambiar de integrador.
+En el Cuaderno once compararás un método explícito y dos métodos rígidos con tolerancias declaradas, y en la Entrega seis contrastarás Euler explícito e implícito con dos pasos distintos. En el Laboratorio dos contarás pasos y evaluaciones de varios integradores en un problema químico rígido. El número de pasos no es el error; el número de evaluaciones no es la precisión; y una solución que parece suave puede ocultar una dinámica rápida. La decisión debe combinar estabilidad, error medido, tolerancias, costo y el horizonte físico de interés. Solo entonces tiene sentido cambiar de integrador.
 
 **Dirección visual**
 
@@ -195,7 +195,7 @@ La elección del integrador es una decisión basada en estabilidad, precisión, 
 
 **Fidelidad**
 
-La guía del Laboratorio 2 es una plantilla sin esta actividad; el cierre remite al Cuaderno 11 y a la Entrega 6. El simulador usa u′=−u, v′=−λv con λ entre 3 y 80 y solo Euler explícito e implícito: es un análogo, no el problema con λ=−1000.
+El Laboratorio 2 compara RK45, Radau, BDF y LSODA en el problema de Robertson, no en el del video; el cierre remite al Cuaderno 11, a la Entrega 6 y al laboratorio. El simulador usa u′=−u, v′=−λv con λ entre 3 y 80 y solo Euler explícito e implícito: es un análogo, no el problema con λ=−1000.
 
 ## Notas de fidelidad y límites
 
@@ -205,7 +205,7 @@ Guion de narración para revisión editorial. El problema rígido es el mismo de
 
 ### Materiales y simuladores
 
-La guía del Laboratorio 2 es todavía una plantilla general; el cierre remite al Cuaderno 11 y a la Entrega 6. `simulador_rigidez.html` es un análogo de dos escalas (u′=−u, v′=−λv, λ entre 3 y 80, h entre 0.005 y 0.25) con Euler explícito e implícito; no reproduce λ=−1000, el término cos t ni RK45, Radau o BDF.
+El cierre remite al Cuaderno 11, a la Entrega 6 y al Laboratorio 2 (rigidez en el problema de Robertson). `simulador_rigidez.html` es un análogo de dos escalas (u′=−u, v′=−λv, λ entre 3 y 80, h entre 0.005 y 0.25) con Euler explícito e implícito; no reproduce λ=−1000, el término cos t ni RK45, Radau o BDF.
 
 ### Notas de locución
 

@@ -2,7 +2,7 @@
 
 ## Fuentes primarias del curso
 - Cuadernos 6–8 (repositorio estudiantil Matemáticas Aplicadas III).
-- No existe un laboratorio explícito en la fila RA4 de la matriz. La trazabilidad primaria es RA4, Cuadernos 6–8 y Entrega 5; el enlace de laboratorio/catálogo debe armonizarse. Los laboratorios activos son plantillas con secciones `TODO`; no se les atribuye un conjunto experimental fijo.
+- No existe un laboratorio explícito en la fila RA4 de la matriz. La trazabilidad primaria es RA4, Cuadernos 6–8 y Entrega 5; el enlace de laboratorio/catálogo debe armonizarse. El Laboratorio 3 usa la SVD en la deconvolución (TSVD) y en el monitoreo con PCA; no reproduce los ejemplos del video.
 - Entrega 5.
 - Matriz RA `01_Resultados_de_aprendizaje/MATRIZ_RA_CONTENIDOS_RECURSOS.csv`.
 - Catálogo `02_Recursos_digitales/Videos/README.md`.

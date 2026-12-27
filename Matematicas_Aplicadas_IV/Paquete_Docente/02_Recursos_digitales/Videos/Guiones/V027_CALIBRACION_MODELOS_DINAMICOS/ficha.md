@@ -10,7 +10,7 @@
 - **Entregas:** Entrega 7 — Calibración, validación e identificabilidad dinámica; proyecto integrado del curso
 - **Simuladores:** `simulador_calibracion_dinamica.html`
 - **Escenas:** 8
-- **Locución estimada:** 593 palabras; 4,09 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+- **Locución estimada:** 613 palabras; 4,23 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 - **Estado:** guion en revisión de narración; sin voz, animación ni render.
 
 ## Pregunta central
