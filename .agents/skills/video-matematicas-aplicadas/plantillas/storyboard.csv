@@ -1,2 +1,2 @@
-scene_id,voice_text_id,spoken_anchor,visual_state_before,visible_action,meaning_proved,formula_or_data,position_and_safe_zone,entry_time_source,hold_or_read_time,exit_transition,verification_note
-S01,,,,,,,,,,,
+﻿scene_id,scene_title,narrative_function,spoken_anchor,voice_entry_anchor,provisional_start_145ppm,visual_state_before,visible_action_and_transform,camera_and_composition,mathematical_meaning,formula_or_data,position_and_safe_zone,hold_or_read_time,exit_transition,technique,fidelity_check
+S01,,,,,,,,,,,,,,,
