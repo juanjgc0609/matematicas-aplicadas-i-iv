@@ -6,7 +6,7 @@ Este documento registra qué se construyó fuera del portátil de producción y 
 
 - `src/estudio/estilo.py`: paleta, tipografía y piezas comunes (título en versalitas, ejes, notas, tarjetas, flechas) extraídas de las escenas de V000 y V001, para que todos los episodios compartan el mismo lenguaje visual.
 - `src/estudio/narrado.py`: clase `Narrada`. Cada escena declara `episodio` y `numero`; la narración se lee del guion canónico (`Guiones/<ID>_*/guion.md`, párrafos bajo **Narración** de la escena correspondiente). Las animaciones se sincronizan con `self.cue("frase de la narración")` y la escena termina con `self.cierre()`.
-- `videos/V0NN_*/escenas/*.py`: una clase `E##Nombre` por escena del guion, en el orden del guion. Los valores numéricos que aparecen en pantalla se calculan en el propio archivo o se copian de `verificacion_y_modelo.md` del guion.
+- `videos/V0NN_*/escenas/*.py` (los episodios de los cuatro cursos viven en este mismo proyecto, que comparte entorno y estilo): una clase `E##Nombre` por escena del guion, en el orden del guion. Los valores numéricos que aparecen en pantalla se calculan en el propio archivo o se copian de `verificacion_y_modelo.md` del guion.
 - `tools/render_animatic.py`: renderiza todas las escenas de un episodio y las concatena.
 
 ## Dos modos de tiempo
@@ -36,6 +36,7 @@ En la nube se usó Manim Community 0.22.1, TeX Live con `dvisvgm` y la fuente La
 | V003 Búsqueda de raíces | 9 | 6 min 36 s | animatic completo, revisado por cuadros |
 | V004 Interpolación | 10 | 6 min 46 s | animatic completo, revisado por cuadros |
 | V005 Optimización | 9 | 5 min 58 s | animatic completo, revisado por cuadros |
+| V006 EDO separables | 9 | 7 min 1 s | animatic completo, revisado por cuadros |
 
 ## Qué falta unir en el portátil
 
