@@ -34,6 +34,8 @@ En la nube se usó Manim Community 0.22.1, TeX Live con `dvisvgm` y la fuente La
 |---|---|---|---|
 | V002 Sucesiones y aproximaciones | 7 | 5 min 33 s | animatic completo, revisado por cuadros |
 | V003 Búsqueda de raíces | 9 | 6 min 36 s | animatic completo, revisado por cuadros |
+| V004 Interpolación | 10 | 6 min 46 s | animatic completo, revisado por cuadros |
+| V005 Optimización | 9 | 5 min 58 s | animatic completo, revisado por cuadros |
 
 ## Qué falta unir en el portátil
 
