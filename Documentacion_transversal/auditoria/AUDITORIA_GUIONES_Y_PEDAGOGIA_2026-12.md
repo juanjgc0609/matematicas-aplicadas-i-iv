@@ -85,4 +85,3 @@ La primera fase corrigió errores. La segunda atendió oportunidades de mejora c
 6. Los tiempos del storyboard son provisionales hasta grabar la voz. La escena de cierre de V000 y la escena 9 de V001 deben regrabarse.
 7. La rúbrica no cambió de pesos: la propuesta se valora dentro de argumentación y evidencia computacional. Si se quiere darle un peso propio, hay que ajustarlo en la distribución de evaluación de cada curso.
 8. Las propuestas sobre código no tienen soluciones de referencia; los retos de II, III y IV sí.
-9. El repositorio es público y el Paquete_Docente (soluciones y claves incluidas) se puede leer en GitHub, aunque no se publique en los sitios. Para que los estudiantes no vean las soluciones, ese material debería ir a un repositorio privado.
