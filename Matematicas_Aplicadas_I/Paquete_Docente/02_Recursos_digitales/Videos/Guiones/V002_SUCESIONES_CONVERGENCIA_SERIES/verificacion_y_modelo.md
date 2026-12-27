@@ -2,7 +2,7 @@
 
 ## Hilo narrativo y materiales
 
-El objeto persistente es la iteración de Herón para `√2`, tal como se desarrolla en el Cuaderno 3. La definición `ε–N` se aplica a esa misma sucesión; el ejemplo no se cambia a una sucesión racional aislada. La serie geométrica y la armónica aparecen como una transferencia breve desde sucesiones a sumas parciales. Los apartados amplios de condicionamiento y estabilidad se dejan fuera de la voz y permanecen en los cuadernos.
+El objeto persistente es la iteración de Herón para `√2`, adaptada del ejemplo de Herón para √3 del Cuaderno 03. La definición `ε–N` se aplica a esa misma sucesión; el ejemplo no se cambia a una sucesión racional aislada. La serie geométrica y la armónica aparecen como una transferencia breve desde sucesiones a sumas parciales. Los apartados amplios de condicionamiento y estabilidad se dejan fuera de la voz y permanecen en los cuadernos.
 
 ## Verificaciones
 
@@ -18,4 +18,4 @@ El objeto persistente es la iteración de Herón para `√2`, tal como se desarr
 - No leer fórmulas algebraicas largas en voz; los símbolos aparecen en pantalla y la narración explica su significado.
 - No confundir residuo, error verdadero y dispersión de mediciones.
 - La nube de calibración que aparece al final es una ilustración sintética separada de la iteración de `√2`.
-- Los valores de los ejemplos se recalculan en `verificacion_numerica/verificar_calculos.py`; esto verifica las expresiones y datos escritos, no la ejecución integral del notebook.
+- Los valores de los ejemplos se recalculan con el script `verificar_calculos.py`, que hoy se conserva dentro del paquete `05_Documentacion_y_archivo/_paquetes_fuente/Guiones_Matematicas_Aplicadas_I_BIBLIA_REVISION_PARES_V1_5.zip` (ruta interna `Guiones_Matematicas_Aplicadas_I_CORREGIDOS/verificacion_numerica/verificar_calculos.py`); esto verifica las expresiones y datos escritos, no la ejecución integral del notebook.

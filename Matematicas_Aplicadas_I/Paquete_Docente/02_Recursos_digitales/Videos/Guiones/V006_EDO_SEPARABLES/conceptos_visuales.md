@@ -14,7 +14,7 @@ La primera escena hace una predicción absurda al prolongar linealmente la pendi
 6. Euler como pasos sobre el mismo campo; barra del error absoluto frente al exceso final. El caso h=2 equivale a ≈95 % del exceso; h=.25 ≈18 %.
 7. Gráfico log-log y pendiente uno para el orden global de Euler; mostrar cocientes de errores al partir h por la mitad.
 8. Factor `1−hk` sobre el exceso: contracción monótona, alternancia amortiguada, amplificación. Separar los casos de laboratorio y diagnósticos.
-9. Datos sintéticos: cinco de ajuste y tres tiempos posteriores de validación; revelar T_a estimada frente a la generadora y residuos +.05, −.95, −2.10 °C.
+9. Datos sintéticos: cinco de ajuste y tres tiempos posteriores de validación; revelar T_a estimada frente a la generadora y residuos (predicción − observación) +0.05, −0.95, −2.10 °C.
 
 ## Controles de fidelidad
 

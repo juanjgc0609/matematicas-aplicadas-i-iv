@@ -4,7 +4,7 @@ Los episodios se organizan por bloques conceptuales y apoyan laboratorios. Los g
 
 | Producción | ID curricular | Unidad | Bloque conceptual | Laboratorio relacionado | Estado |
 |---|---|---|---|---|---|
-| `V007` | `VID-MAII-U1-01` | U1 | Vectores, matrices y transformaciones lineales | Lab1 | Guion y storyboard listos; revisión de narración pendiente |
+| `V007` | `VID-MAII-U1-01` | U1 | Vectores, matrices y transformaciones lineales | No aplica | Guion y storyboard listos; revisión de narración pendiente |
 | `V008` | `VID-MAII-U1-02` | U1 | Covarianza, correlación y cadenas de Markov | Lab1 | Guion y storyboard listos; revisión de narración pendiente |
 | `V009` | `VID-MAII-U1-03` | U1 | Funciones multivariables, superficies y curvas de nivel | Lab2 | Guion y storyboard listos; revisión de narración pendiente |
 | `V010` | `VID-MAII-U2-01` | U2 | Derivadas parciales, diferenciabilidad, gradiente, Jacobiano y Hessiano | Lab2 | Guion y storyboard listos; revisión de narración pendiente |

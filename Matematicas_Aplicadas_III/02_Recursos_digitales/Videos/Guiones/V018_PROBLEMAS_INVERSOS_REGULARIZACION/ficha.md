@@ -1,16 +1,17 @@
 # Ficha de episodio — V018
 
 - **Título:** Reconstruir lo que los datos ya no distinguen
-- **Curso/unidad:** Matemáticas Aplicadas III · U3
+- **Curso y unidad:** Matemáticas Aplicadas III, U3
 - **ID curricular:** `VID-MAIII-U3-01`
+- **Resultado de aprendizaje:** RA5
+- **Cuadernos:** Cuaderno 09 (problemas inversos y regularización)
+- **Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA (plantilla en preparación; la narración no le atribuye actividades concretas)
+- **Entregas:** Entrega 6 — Problemas inversos, regularización y ajuste no lineal
+- **Simuladores:** `simulador_regularizacion.html`
+- **Locución estimada:** 926 palabras; 6,39 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 - **Bloque conceptual:** Problemas inversos, valores singulares pequeños, ruido y regularización de Tikhonov
-- **Material principal:** Cuaderno 9
-- **Laboratorio de apoyo:** Laboratorio 3
-- **Entregas relacionadas:** Entrega 6
-- **Simulador:** simulador_regularizacion.html
 - **Pregunta/gatillo narrativo:** Un modo atenuado cien veces amplifica cien veces el ruido al invertir. La regularización cambia el significado de una solución aceptable.
 - **Estructura:** 8 escenas.
-- **Locución estimada:** 884 palabras; 6.10 min a 145 palabras/min; aproximadamente 6.52 min con 7 % de pausas. Estimación de voz, no duración final del episodio. Retenciones y pausas visuales se decidirán en montaje.
 - **Estado:** guion escrito; no se ha grabado voz ni producido animación.
 
 ## Resultados que debe llevarse el estudiante

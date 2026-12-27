@@ -2,11 +2,11 @@
 
 ## Materiales curriculares primarios consultados
 
-Notebooks/Cuaderno_07_extremos_optimizacion_multivariable.ipynb; Notebooks/Cuaderno_08_newton_optimizacion_numerica.ipynb; Entregas/Entrega_05_optimizacion_newton.ipynb; Laboratorios/Laboratorio_02_geometria_gradiente_optimizacion.ipynb; 02_Recursos_digitales/Simuladores/simulador_optimizacion_multivariable.html
+`03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_07_extremos_optimizacion_multivariable.ipynb`; `03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_08_newton_optimizacion_numerica.ipynb`; `04_Evaluacion_de_resultados/Entregas/Entrega_05_optimizacion_newton.ipynb`; `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_02_geometria_gradiente_optimizacion.ipynb`; `02_Recursos_digitales/Simuladores_y_herramientas/simulador_optimizacion_multivariable.html`; `02_Recursos_digitales/Simuladores_y_herramientas/simulador_newton_multivariable.html`
 
 ## Alcance de la correspondencia
 
-Cuaderno 7 cubre puntos críticos, Hessiano, restricciones, Lagrange, descenso de gradiente y exploración del paso. Cuaderno 8 cubre Newton para sistemas, Armijo, Newton para optimización, BFGS, KKT y SLSQP. El ejemplo Lagrange de círculos/recta se rotula como ejemplo explicativo; el ejemplo SLSQP coincide con el cuaderno.
+El Cuaderno 7 cubre puntos críticos, Hessiano, restricciones, Lagrange, descenso de gradiente y exploración del paso. El Cuaderno 8 cubre Newton para sistemas, Armijo, Newton para optimización, BFGS, KKT y SLSQP. El ejemplo de Lagrange de círculos y recta se rotula como ejemplo explicativo; el ejemplo SLSQP coincide con el cuaderno y se presenta como caso degenerado: la cota y≥0 queda activa con multiplicador nulo. El Laboratorio 2 da un modelo de costo fijo con rango operativo 0≤x≤6, 0≤y≤4 y no incluye restricciones de Lagrange ni KKT.
 
 ## Bibliografía de apoyo indicada en los materiales del curso
 

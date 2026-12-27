@@ -1,14 +1,18 @@
 # Ficha de producción — V001
 
-- **Extensión de la narración aprobada:** 824 palabras distribuidas en nueve bloques; el máster final dura 6:01. El conteo no sustituye la duración del máster.
+- **Cuadernos:** Cuaderno 15 — La integral definida; Cuaderno 16 — Sumas de Riemann; Cuaderno 17 — Aproximación numérica de integrales.
+- **Laboratorio:** Laboratorio 3 — Acumulación, cuadratura y simulación de un proceso de enfriamiento.
+- **Entregas:** Entrega 6 — Cuadratura, calibración y problemas de valor inicial; Entrega 7 — Integración y modelos con condición inicial.
+- **Simuladores:** `simulador_sumas_riemann.html`; `simulador_cuadratura_comparada.html`; `simulador_integral_definida.html`.
+- **Duración estimada:** 803 palabras habladas en 9 escenas; 5:32 de locución a 145 ppm y aproximadamente 5:59 con una reserva editorial del 8 % para pausas. Es estimación de lectura, no timestamp ni duración de montaje.
 
 - **Título:** La integral: sumar lo que cambia
-- **Curso:** Matemáticas Aplicadas I — Unidad 3
+- **Curso:** Matemáticas Aplicadas I — U3
 - **ID curricular:** `VID-MAI-U1-04` (identificador legado; se conserva hasta una migración coordinada de catálogos y enlaces)
 - **Pregunta guía:** Si solo medimos una tasa cambiante, ¿cómo reconstruimos el total y cómo sabemos si la aproximación basta?
-- **Duración:** máster final disponible; el audio aprobado se conserva. No regrabar por esta actualización documental.
+- **Estado audiovisual:** el cuerpo de ocho escenas se conserva; la escena final se actualizó para describir el Laboratorio 3 vigente. Regenerar y sincronizar el audio del cierre antes del corte de revisión.
 - **Máster:** `V001_final_1080p30.mp4`, 1920×1080, 30 fps, según README de producción del repositorio Manim.
-- **Voz:** Andrés; narración aprobada en `narracion_aprobada_por_escena.md` y `voz_textos_revision_original.json`.
+- **Voz:** Andrés (Fish Audio); narración aprobada en `narracion_aprobada_por_escena.md` y `voz_textos_revision_original.json` del paquete fuente.
 - **Dirección visual:** animación narrativa y matemática; ecuaciones MathTex ancladas al vehículo, medidor, tanque y curvas; sin subtítulos ni presentador.
 
 ## Arco didáctico
@@ -21,7 +25,7 @@
 6. Potencia y energía; reglas de cuadratura y elección de resolución.
 7. Caudal y volumen inicial.
 8. Población con tasa no monótona.
-9. Transferencia al Laboratorio 3/Colab 12.
+9. Transferencia al Laboratorio 3: cuadratura de energía y simulación del enfriamiento de Newton con Euler. El Cuaderno 16 (sumas de Riemann) es un recurso separado.
 
 ## Modelos y resultados documentados desde el código fuente Manim
 
@@ -58,7 +62,7 @@ Con seis intervalos, las sumas aproximadas del **incremento de volumen** son `L�
 
 La escena y storyboard usan el modelo sintético `r(t)=30t e^(−t/2)` entre 0 y 8 años. Su acumulación exacta es aproximadamente 109.011; los resultados de sumas izquierda/derecha se rotulan como aproximaciones del modelo. Mantener visible «modelo ilustrativo/sintético».
 
-### Colab 12
+### Cuaderno 16 (sumas de Riemann)
 
 Para `f(x)=x²+1` en `[-1,2]`, `n=6` y `Δx=0.5`: izquierda `5.375`, punto medio `5.9375`, exacto `6`, derecha `6.875`.
 
@@ -69,4 +73,11 @@ Para `f(x)=x²+1` en `[-1,2]`, `n=6` y `Δx=0.5`: izquierda `5.375`, punto medio
 - La frase sobre Simpson exacto es correcta para el modelo cuadrático de potencia definido arriba; el guion viejo no lo hacía visible, por eso se alinea la documentación y se conserva el borrador antiguo para historial.
 - Distinguir incremento de volumen de nivel final del tanque.
 - Los ejemplos de edificio, tanque y población son modelos ilustrativos; no presentarlos como mediciones reales de infraestructura.
-- La narración aprobada, el audio y el máster no se modifican en esta revisión.
+- Se conserva el cuerpo del video. La narración de la escena final se actualizó; su audio y sincronía anteriores ya no corresponden.
+
+## Metadatos de producción
+
+- **Resolución y cuadros por segundo:** 1920×1080 (revisión a 720p para legibilidad matemática), 30 fps.
+- **Principio visual:** Animación narrativa vectorial con ejemplos representativos de aplicación; MathTex anclado al fenómeno; encuadre despejado.
+- **Duración:** objetivo de unos 6 min, con una extensión breve aceptable para conservar pausas; el máster aprobado dura 6:01.
+- **Storyboard:** `storyboard.csv` (esquema común de 16 columnas, una fila por escena). La columna `provisional_start_145ppm` es provisional hasta disponer de marcas de tiempo por palabra de la locución real.

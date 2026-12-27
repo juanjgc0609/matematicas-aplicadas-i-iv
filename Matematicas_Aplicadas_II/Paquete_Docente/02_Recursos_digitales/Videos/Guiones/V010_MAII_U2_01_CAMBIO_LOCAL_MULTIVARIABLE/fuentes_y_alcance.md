@@ -2,11 +2,11 @@
 
 ## Materiales curriculares primarios consultados
 
-Notebooks/Cuaderno_05_derivadas_parciales_diferenciabilidad_gradiente.ipynb; Notebooks/Cuaderno_06_jacobiano_regla_cadena_hessiano.ipynb; Notebooks/Cuaderno_08_newton_optimizacion_numerica.ipynb; Entregas/Entrega_04_derivadas_parciales_operadores.ipynb; Laboratorios/Laboratorio_02_geometria_gradiente_optimizacion.ipynb
+`03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_05_derivadas_parciales_diferenciabilidad_gradiente.ipynb`; `03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_06_jacobiano_regla_cadena_hessiano.ipynb`; `03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_08_newton_optimizacion_numerica.ipynb`; `04_Evaluacion_de_resultados/Entregas/Entrega_04_derivadas_parciales_operadores.ipynb`; `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_02_geometria_gradiente_optimizacion.ipynb`; `02_Recursos_digitales/Simuladores_y_herramientas/simulador_gradiente_superficies.html`; `02_Recursos_digitales/Simuladores_y_herramientas/simulador_jacobiano_hessiano.html`; `02_Recursos_digitales/Simuladores_y_herramientas/simulador_newton_multivariable.html`
 
 ## Alcance de la correspondencia
 
-Cuadernos 4–5 cubren parciales, diferenciabilidad, plano tangente, gradiente, derivada direccional, Jacobiano, regla de la cadena, propagación lineal de incertidumbre y Hessiano/Taylor. Cuaderno 8 contiene Newton para sistemas no lineales; se incorpora como aplicación breve del Jacobiano y se diferencia de Newton para optimización de V011.
+Los Cuadernos 5 y 6 cubren parciales, diferenciabilidad, plano tangente, gradiente, derivada direccional, Jacobiano, regla de la cadena, propagación lineal de incertidumbre (ejemplo g(x)=(x₁+2x₂, x₁x₂) del Cuaderno 6) y Hessiano/Taylor. El Cuaderno 8 contiene Newton para sistemas no lineales; se incorpora como aplicación breve del Jacobiano y se diferencia de Newton para optimización de V011. El contraejemplo de diferenciabilidad f=xy/√(x²+y²) es propio del video.
 
 ## Bibliografía de apoyo indicada en los materiales del curso
 

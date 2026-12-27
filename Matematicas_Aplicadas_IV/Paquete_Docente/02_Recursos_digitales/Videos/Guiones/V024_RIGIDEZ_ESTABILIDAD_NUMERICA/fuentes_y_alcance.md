@@ -1,15 +1,16 @@
 # Fuentes y alcance — V024
 
 ## Materiales primarios
-- `Cuaderno 11: estabilidad absoluta, rigidez, A-estabilidad, L-estabilidad y método de líneas`.
-- `Laboratorio 2 — Sistemas lineales, estabilidad y rigidez`.
-- `Entrega 7 — Lyapunov, bifurcaciones y rigidez`.
-- `simulador_rigidez.html`.
+
+- `03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_11_estabilidad_rigidez_bdf_radau.ipynb` (comparación RK45, Radau y BDF, celdas `-006` y `-013`; método de líneas, celda `-010`).
+- `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_02_sistemas_lineales_estabilidad_rigidez.ipynb` (guía en plantilla; el video no le atribuye actividades concretas).
+- `04_Evaluacion_de_resultados/Evaluaciones/Entrega_06_lyapunov_bifurcaciones_rigidez.ipynb` (Euler explícito e implícito con pasos 0.01 y 0.001 en el mismo problema rígido).
+- `02_Recursos_digitales/Simuladores_y_herramientas/simulador_rigidez.html` (análogo de dos escalas u′=−u, v′=−λv con λ entre 3 y 80; Euler explícito e implícito).
 - Resultado de aprendizaje: RA3.
 - Catálogo oficial del curso: `02_Recursos_digitales/Videos/README.md`, ID `VID-MAIV-U2-02`.
-- Guía editorial: `GUIA_EDITORIAL_Y_REFERENCIAS.md`.
 
 ## Límites y fidelidad
-Explicar escalas temporales, estabilidad absoluta, región de Euler explícito, rigidez y criterios para elegir métodos implícitos Radau/BDF, separando estabilidad de precisión.
 
-Los ejemplos numéricos se identifican cuando proceden de una semilla, tolerancia, paso o conjunto sintético del notebook. Ningún resultado computacional particular se presenta como ley universal. El video no reemplaza los cálculos, preguntas ni conclusiones del laboratorio.
+Explicar escalas temporales, estabilidad absoluta, región de estabilidad de Euler explícito, rigidez y criterios para elegir métodos implícitos Radau o BDF, separando estabilidad de precisión.
+
+Los conteos de pasos y evaluaciones dependen de la versión de SciPy y de las tolerancias; se declaran con su versión y no se presentan como leyes generales. El video no reemplaza los cálculos, preguntas ni conclusiones del cuaderno y la entrega.

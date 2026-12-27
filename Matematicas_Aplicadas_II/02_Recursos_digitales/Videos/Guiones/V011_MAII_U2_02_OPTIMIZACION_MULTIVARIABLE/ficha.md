@@ -5,13 +5,14 @@
 - **Unidad:** Unidad 2
 - **Bloque:** Comprender cómo se formula y resuelve un problema de optimización multivariable: geometría de niveles, descenso de gradiente y selección de paso, Hessiano, Newton, BFGS y restricciones mediante Lagrange/KKT.
 - **Pregunta narrativa:** ¿Cómo pasamos de una función con muchas entradas a una decisión justificable, y cómo cambian las condiciones cuando la solución debe respetar restricciones?
-- **Cuadernos fuente:** Cuadernos 6–7 — Extremos, optimización multivariable, Newton, Armijo, BFGS, Lagrange, KKT y SLSQP
-- **Laboratorio relacionado:** Laboratorio 2 — Geometría, gradiente y optimización
-- **Simulador:** `simulador_optimizacion_multivariable.html`
+- **Cuadernos fuente:** Cuaderno 07 — Extremos y optimización de funciones de varias variables; Cuaderno 08 — Newton multivariable y optimización numérica
+- **Laboratorio relacionado:** Laboratorio 2 — Ajuste de caudal y temperatura de un proceso
+- **Entrega relacionada:** Entrega 5 — Optimización multivariable y método de Newton
+- **Simuladores:** `simulador_optimizacion_multivariable.html`; `simulador_newton_multivariable.html`
 - **RA:** RA4
 - **Escenas:** 10
-- **Palabras de narración:** 870
-- **Tiempo de voz orientativo:** 6.0 min a 145 palabras/min, sin pausas ni diseño de edición.
+- **Palabras de narración:** 976
+- **Tiempo de voz orientativo:** 6,73 min a 145 palabras/min, sin pausas ni diseño de edición.
 
 ## Alcance
 

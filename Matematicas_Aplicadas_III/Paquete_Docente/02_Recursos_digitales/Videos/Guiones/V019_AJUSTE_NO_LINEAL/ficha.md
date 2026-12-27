@@ -1,16 +1,17 @@
 # Ficha de episodio — V019
 
 - **Título:** Una curva puede ajustarse y aun así no contar toda la historia
-- **Curso/unidad:** Matemáticas Aplicadas III · U3
+- **Curso y unidad:** Matemáticas Aplicadas III, U3
 - **ID curricular:** `VID-MAIII-U3-02`
+- **Resultado de aprendizaje:** RA5
+- **Cuadernos:** Cuaderno 10 (mínimos cuadrados no lineales, Gauss–Newton y Levenberg–Marquardt)
+- **Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA (plantilla en preparación; actividad de ajuste por concretar)
+- **Entregas:** Entrega 6 — Problemas inversos, regularización y ajuste no lineal
+- **Simuladores:** `simulador_gauss_newton.html`
+- **Locución estimada:** 922 palabras; 6,36 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 - **Bloque conceptual:** Mínimos cuadrados no lineales, Jacobiano, Gauss–Newton, Levenberg–Marquardt e identificabilidad
-- **Material principal:** Cuaderno 10
-- **Laboratorio de apoyo:** Laboratorio 3 (actividad de ajuste por concretar en plantilla)
-- **Entregas relacionadas:** Entrega 6 (problemas inversos, regularización y ajuste no lineal)
-- **Simulador:** No se identifica un simulador específico para GN/LM e identificabilidad. El enlace PCA que aparecía en la celda inicial del Cuaderno 10 era cruzado e incorrecto; se corrige en la copia activa del cuaderno. No usar `simulador_pca.html` como recurso de V019.
 - **Pregunta/gatillo narrativo:** Un paso completo de Gauss–Newton puede elevar el costo de 4.59 a 52.92; además, un buen ajuste no implica que todos los parámetros estén determinados con la misma sensibilidad.
 - **Estructura:** 8 escenas.
-- **Locución estimada:** 913 palabras; 6.30 min a 145 palabras/min; aproximadamente 6.74 min con 7 % de pausas. Estimación de voz, no duración final del episodio. Retenciones y pausas visuales se decidirán en montaje.
 - **Estado:** guion escrito; no se ha grabado voz ni producido animación.
 
 ## Resultados que debe llevarse el estudiante

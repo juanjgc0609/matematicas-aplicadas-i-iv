@@ -5,13 +5,14 @@
 - **Unidad:** Unidad 3
 - **Bloque:** Interpretar integrales dobles y triples como acumulación sobre regiones y volúmenes; construir límites, cambiar el orden de integración y comprender el Jacobiano en coordenadas polares, cilíndricas y esféricas.
 - **Pregunta narrativa:** ¿Cómo acumulamos una cantidad distribuida sobre una región o un volumen, y cómo cambia la descripción cuando cambiamos de coordenadas?
-- **Cuadernos fuente:** Cuadernos 8–10 — Integrales dobles rectangulares, regiones generales, cambio de orden, integrales triples y mapeos geométricos
-- **Laboratorio relacionado:** Laboratorio 3 — Integración múltiple y Monte Carlo
-- **Simulador:** `simulador_integracion_multiple.html`
+- **Cuadernos fuente:** Cuaderno 09 — Integrales dobles sobre rectángulos; Cuaderno 10 — Integrales dobles sobre regiones generales; Cuaderno 11 — Integrales triples y mapeos geométricos
+- **Laboratorio relacionado:** Laboratorio 3 — Masa de un lote cilíndrico con densidad variable
+- **Entrega relacionada:** Entrega 6 — Integrales dobles y cambio de variables
+- **Simuladores:** `simulador_integracion_multiple.html`; `simulador_integrales_dobles_regiones.html`; `simulador_integrales_triples_cambio.html`
 - **RA:** RA5
 - **Escenas:** 9
-- **Palabras de narración:** 694
-- **Tiempo de voz orientativo:** 4.8 min a 145 palabras/min, sin pausas ni diseño de edición.
+- **Palabras de narración:** 732
+- **Tiempo de voz orientativo:** 5,05 min a 145 palabras/min, sin pausas ni diseño de edición.
 
 ## Alcance
 

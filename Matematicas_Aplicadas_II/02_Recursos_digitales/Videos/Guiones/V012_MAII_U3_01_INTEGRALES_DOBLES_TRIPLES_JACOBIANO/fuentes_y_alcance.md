@@ -2,11 +2,11 @@
 
 ## Materiales curriculares primarios consultados
 
-Notebooks/Cuaderno_09_integrales_dobles_rectangulos.ipynb; Notebooks/Cuaderno_10_integrales_dobles_regiones_generales.ipynb; Notebooks/Cuaderno_11_integrales_triples_mapeos_geometricos.ipynb; Entregas/Entrega_06_integrales_dobles_cambio_variables.ipynb; Laboratorios/Laboratorio_03_integracion_multiple_MonteCarlo.ipynb
+`03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_09_integrales_dobles_rectangulos.ipynb`; `03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_10_integrales_dobles_regiones_generales.ipynb`; `03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_11_integrales_triples_mapeos_geometricos.ipynb`; `04_Evaluacion_de_resultados/Entregas/Entrega_06_integrales_dobles_cambio_variables.ipynb`; `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_03_integracion_multiple_MonteCarlo.ipynb`; `02_Recursos_digitales/Simuladores_y_herramientas/simulador_integracion_multiple.html`; `02_Recursos_digitales/Simuladores_y_herramientas/simulador_integrales_dobles_regiones.html`; `02_Recursos_digitales/Simuladores_y_herramientas/simulador_integrales_triples_cambio.html`
 
 ## Alcance de la correspondencia
 
-Cuadernos 8–10 cubren sumas dobles, regiones rectangulares y generales, Fubini, cambio de orden, integrales triples, polares, cilíndricas, esféricas y Jacobianos. Se excluye del guion el ejemplo denominado tetraedro con plano y límites incompatibles, documentado en alertas.
+Los Cuadernos 9 a 11 cubren sumas dobles, regiones rectangulares y generales, Fubini, cambio de orden, integrales triples, polares, cilíndricas, esféricas y Jacobianos. Las sumas de punto medio de la escena 2 siguen el criterio del Cuaderno 9. El ejemplo de área del triángulo es propio del video; el Cuaderno 10 integra x³y+cos x sobre el mismo triángulo. Se excluye del guion el ejemplo denominado tetraedro con plano y límites incompatibles, documentado en alertas.
 
 ## Bibliografía de apoyo indicada en los materiales del curso
 

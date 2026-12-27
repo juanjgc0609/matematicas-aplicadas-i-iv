@@ -1,21 +1,27 @@
 # V005 — El mejor punto: encontrar un mínimo bajo restricciones
 
-**Curso:** Matemáticas Aplicadas I
-**Unidad:** 2
-**ID curricular:** `VID-MAI-U2-02`
-**Resultado de aprendizaje:** RA3
-**Material base:** Cuadernos 15, 10 y 18; Laboratorio 2.
-**Estado:** revisión de pares adicional adjudicada v1.5; pendiente de aprobación editorial.
+**Curso:** Matemáticas Aplicadas I  
+**Unidad:** U2  
+**ID curricular:** `VID-MAI-U2-02`  
+**Resultado de aprendizaje:** RA3  
+**Cuadernos:** Cuaderno 13 — Optimización; Cuaderno 14 — Optimización numérica en una variable  
+**Laboratorio:** Laboratorio 2 — Optimización de un parámetro operativo  
+**Entregas:** Entrega 4 — Diferenciación numérica y optimización en una variable; Entrega 5 — Derivadas, aproximación y optimización  
+**Simuladores:** `simulador_optimizacion_1d.html`; `simulador_seccion_dorada.html`  
+**Estado:** guion de trabajo v1.6; pendiente de aprobación editorial; sin voz ni animación producidas.  
+**Locución estimada:** 857 palabras; 5,91 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 
-> Solo los párrafos bajo **Narración** se pronuncian. El modelo de bomba es simplificado e ilustrativo; no representa una recomendación de operación para una planta real.
+> Solo los párrafos bajo **Narración** se pronuncian. Todo lo demás son instrucciones de producción.
 
-## Pregunta central e intención narrativa
+## Pregunta narrativa
 
 El Laboratorio 2 propone ajustar el caudal de una bomba para procesar un volumen fijo, equilibrando una penalización energética que crece con q y un costo temporal que disminuye con q. El episodio abre con valores concretos para que el espectador prediga dónde está el mínimo, muestra que los costos no se igualan en el óptimo, hace activa la restricción en un escenario diagnóstico y compara la solución analítica con los métodos numéricos del curso.
 
-## Guion por escenas
+## Propósito didáctico
 
-### Escena 1 — Los extremos no son la respuesta
+Que el estudiante formule una función objetivo en una variable, justifique su mínimo con la condición de primer orden y la convexidad, reconozca cuándo una restricción cambia la decisión y distinga la búsqueda acotada del Laboratorio 2 de la sección áurea manual y del descenso por gradiente del Cuaderno 14.
+
+## Escena 1 — Los extremos no son la respuesta
 
 **Narración**
 
@@ -27,9 +33,15 @@ Pero probemos el punto medio del intervalo: cinco coma cinco. El costo cae hasta
 
 Mostrar un eje de caudal de 1 a 10. Colocar los valores de costo en q=1, q=5.5 y q=10, pero mantener oculta la curva continua. El punto medio aparece como sorpresa intermedia, no como respuesta final. Pausa visual antes de la pregunta.
 
-**Fidelidad**: valores del modelo `J(q)=0.4q²+50/q`: `J(1)=50.4`, `J(5.5)=21.190909…`, `J(10)=45`. Modelo ilustrativo del Laboratorio 2, no mediciones de una instalación real.
+**Formulación y datos en pantalla**
 
-### Escena 2 — Dos efectos que compiten
+`J(q)=0.4q²+50/q`: `J(1)=50.4`, `J(5.5)≈21.19`, `J(10)=45`, con la curva todavía oculta.
+
+**Fidelidad**
+
+Valores del modelo `J(q)=0.4q²+50/q`: `J(1)=50.4`, `J(5.5)=21.190909…`, `J(10)=45`. Modelo ilustrativo del Laboratorio 2, no mediciones de una instalación real.
+
+## Escena 2 — Dos efectos que compiten
 
 **Narración**
 
@@ -41,9 +53,15 @@ El problema no consiste en elegir el caudal más grande ni el más pequeño. Con
 
 Un esquema 2D claro: una bomba abstracta alimenta un volumen fijo. Un control q gobierna dos indicadores acoplados: penalización creciente de consumo y penalización decreciente de tiempo. No usar una instalación 3D decorativa ni sugerir datos medidos.
 
-**Fidelidad**: el Laboratorio 2 describe explícitamente el volumen fijo, la bomba y los dos componentes de costo. El modelo es simplificado y requiere calibración antes de usarse en una planta real.
+**Formulación y datos en pantalla**
 
-### Escena 3 — La función reúne los dos costos
+Volumen fijo; un control `q` gobierna dos indicadores: penalización energética creciente y penalización de tiempo decreciente. Rótulo «modelo idealizado del Laboratorio 2».
+
+**Fidelidad**
+
+El Laboratorio 2 describe explícitamente el volumen fijo, la bomba y los dos componentes de costo. El modelo es simplificado y requiere calibración antes de usarse en una planta real.
+
+## Escena 3 — La función reúne los dos costos
 
 **Narración**
 
@@ -55,9 +73,15 @@ Al sumar ambas curvas aparece un valle. El valor mínimo no se obtiene igualando
 
 Construir por separado `a q²` y `b/q`, luego sumar punto a punto. Mantener las dos curvas componentes y la suma en la misma composición con leyendas claras; no interpretar los términos como unidades físicas distintas no especificadas.
 
-**Fidelidad**: `J(q;a,b)=a q²+b/q`, `a,b>0`, `q∈[1,10]`. Caso base `a=.4`, `b=50`. Las unidades de q y J no están declaradas y no deben inventarse.
+**Formulación y datos en pantalla**
 
-### Escena 4 — En el mínimo se equilibran las pendientes
+`J(q;a,b)=a q²+b/q`, `a,b>0`, `q∈[1,10]`; caso base `a=0.4`, `b=50`. Curvas `a q²`, `b/q` y su suma con leyendas.
+
+**Fidelidad**
+
+`J(q;a,b)=a q²+b/q`, `a,b>0`, `q∈[1,10]`. Caso base `a=.4`, `b=50`. Las unidades de q y J no están declaradas y no deben inventarse.
+
+## Escena 4 — En el mínimo se equilibran las pendientes
 
 **Narración**
 
@@ -69,9 +93,19 @@ En el punto óptimo, esas pendientes se compensan. Eso no significa que los dos 
 
 Mostrar las tangentes de las dos componentes: una positiva y otra negativa. En `q*`, sus pendientes se cancelan en la suma. Después, mostrar los valores de las dos componentes con una proporción visual 1:2, dejando claro que la igualdad ocurre en las pendientes, no en las alturas.
 
-**Fidelidad**: `J'(q)=2aq−b/q²`; en `q*=(b/(2a))^(1/3)`, `2aq=b/q²`. Con `a=.4`, `b=50`: `a q*²≈6.2996` y `b/q*≈12.5992`. No usar «los dos costos se igualan».
+Contraste verificado: en `q=5` los dos componentes valen lo mismo (`0.4·25=10` y `50/5=10`), pero `J(5)=20>J(q*)≈18.90`; igualar costos no da el mínimo.
 
-### Escena 5 — ¿Cómo sabemos que es el mínimo global?
+**Formulación y datos en pantalla**
+
+`J'(q)=2aq−b/q²`; en `q*`, `2aq*=b/q*²`. Componentes en `q*`: `a q*²≈6.30` y `b/q*≈12.60` (proporción 1:2). Contraste: `J(5)=20` con componentes iguales.
+
+**Fidelidad**
+
+`J'(q)=2aq−b/q²`; en `q*=(b/(2a))^(1/3)`, `2aq=b/q²`. Con `a=.4`, `b=50`: `a q*²≈6.2996` y `b/q*≈12.5992`. No usar «los dos costos se igualan».
+
+En `q=5`, componentes iguales (10 y 10) y `J(5)=20>18.8988`: la igualdad de costos no localiza el mínimo.
+
+## Escena 5 — ¿Cómo sabemos que es el mínimo global?
 
 **Narración**
 
@@ -83,9 +117,15 @@ La segunda derivada es dos a más dos b dividido entre q al cubo. Como los pará
 
 Una línea tangente cambia de inclinación de negativa a cero y después positiva. La curvatura se mantiene positiva en el intervalo. Mostrar el candidato interior y los dos extremos, sin afirmar que la convexidad elimina la necesidad de comprobar la restricción.
 
-**Fidelidad**: `J''(q)=2a+2b/q³>0` para q>0. La convexidad estricta justifica unicidad del mínimo interior. La solución restringida también debe considerar los extremos si el punto libre cae fuera del intervalo.
+**Formulación y datos en pantalla**
 
-### Escena 6 — Cuando la restricción sí cambia la decisión
+`q*=(b/(2a))^(1/3)`; `J''(q)=2a+2b/q³>0` para `q>0`; `q*≈3.9685`, `J(q*)≈18.8988`; extremos `J(1)=50.4`, `J(10)=45`.
+
+**Fidelidad**
+
+`J''(q)=2a+2b/q³>0` para q>0. La convexidad estricta justifica unicidad del mínimo interior. La solución restringida también debe considerar los extremos si el punto libre cae fuera del intervalo.
+
+## Escena 6 — Cuando la restricción sí cambia la decisión
 
 **Narración**
 
@@ -99,37 +139,55 @@ La restricción no es una línea decorativa en la gráfica. Puede cambiar cuál 
 
 Mantener fijo el intervalo `[1,10]` y aumentar b. La curva se desplaza hasta que su mínimo libre cruza el borde q=10; el marcador restringido queda anclado en ese extremo. Etiqueta persistente «escenario diagnóstico; b=900 fuera del caso base». Mostrar `q*_libre≈10.4004` y `q*_restr=10`.
 
-**Fidelidad**: con `a=.4`, `b=900`, `q*_libre=(900/.8)^(1/3)≈10.4004`; el mínimo en `[1,10]` se encuentra en q=10 y `J(10)=130`. Este escenario amplía deliberadamente el parámetro fuera del caso base del laboratorio para demostrar la función de la restricción; no presentarlo como dato real ni como rango del control interactivo.
+**Formulación y datos en pantalla**
 
-### Escena 7 — La búsqueda numérica y sus hipótesis
+`b=900` (escenario diagnóstico): `q*_libre=(900/0.8)^(1/3)≈10.4004` fuera de `[1,10]`; mínimo restringido en `q=10`, `J(10)=130`.
+
+**Fidelidad**
+
+Con `a=.4`, `b=900`, `q*_libre=(900/.8)^(1/3)≈10.4004`; el mínimo en `[1,10]` se encuentra en q=10 y `J(10)=130`. Este escenario amplía deliberadamente el parámetro fuera del caso base del laboratorio para demostrar la función de la restricción; no presentarlo como dato real ni como rango del control interactivo.
+
+## Escena 7 — La búsqueda numérica y sus hipótesis
 
 **Narración**
 
-En el caso base, la solución analítica da un caudal cercano a tres coma nueve seis ocho cinco y un costo mínimo de dieciocho coma ocho nueve ocho ocho. Una búsqueda numérica acotada obtiene prácticamente el mismo resultado. La rutina `bounded` de SciPy conserva un intervalo de búsqueda y combina pasos de sección áurea con interpolación parabólica cuando esta es segura. No es el código manual de sección áurea que construye el cuaderno: comparte la reducción del intervalo, pero añade propuestas parabólicas.
+En el caso base, la solución analítica da un caudal cercano a tres coma nueve seis ocho cinco y un costo mínimo de dieciocho coma ocho nueve ocho ocho. Una búsqueda numérica acotada obtiene prácticamente el mismo resultado. La rutina acotada de SciPy, la biblioteca de cálculo científico de Python, conserva un intervalo de búsqueda y combina pasos de sección áurea con interpolación parabólica cuando esta es segura. No es el código manual de sección áurea que construye el cuaderno: comparte la reducción del intervalo, pero añade propuestas parabólicas.
 
-El Cuaderno dieciocho también estudia sección áurea de forma explícita y descenso por gradiente, que utiliza la pendiente y necesita un tamaño de paso apropiado. Son estrategias distintas, útiles bajo hipótesis diferentes.
+El Cuaderno catorce también estudia sección áurea de forma explícita y descenso por gradiente, que utiliza la pendiente y necesita un tamaño de paso apropiado. Son estrategias distintas, útiles bajo hipótesis diferentes.
 
 **Dirección visual**
 
 Comparar tres piezas claramente separadas: candidato analítico; método acotado del laboratorio; métodos conceptuales del cuaderno (sección áurea y descenso por gradiente). En descenso por gradiente, mostrar el tamaño de paso: demasiado pequeño avanza lentamente; demasiado grande puede oscilar o divergir. No llamar sección áurea al solver `bounded`.
 
-**Fidelidad**: `q*=3.9685026299`, `J(q*)≈18.8988157484`, `J(1)=50.4`, `J(10)=45`. El Laboratorio 2 usa `minimize_scalar(..., method="bounded")`. En SciPy 1.17.0, la implementación acotada combina pasos de sección áurea con interpolación parabólica. El Cuaderno 14 presenta además una implementación didáctica manual de sección áurea y descenso por gradiente en una cuadrática. No identificar las dos implementaciones como si fueran el mismo código.
+**Formulación y datos en pantalla**
 
-### Escena 8 — Un tamaño de paso también es una decisión
+`q*=3.9685026299`, `J(q*)≈18.8988157484`. Laboratorio 2: `minimize_scalar(..., method="bounded")`. Cuaderno 14: sección áurea manual y descenso por gradiente.
+
+**Fidelidad**
+
+`q*=3.9685026299`, `J(q*)≈18.8988157484`, `J(1)=50.4`, `J(10)=45`. El Laboratorio 2 usa `minimize_scalar(..., method="bounded")`. En SciPy 1.17.0, la implementación acotada combina pasos de sección áurea con interpolación parabólica. El Cuaderno 14 presenta además una implementación didáctica manual de sección áurea y descenso por gradiente en una cuadrática. No identificar las dos implementaciones como si fueran el mismo código.
+
+## Escena 8 — Un tamaño de paso también es una decisión
 
 **Narración**
 
 El descenso por gradiente repite una regla: avanzar en dirección opuesta a la pendiente y multiplicar esa dirección por un tamaño de paso. Si el paso es pequeño, cada movimiento puede ser seguro pero lento. Si es demasiado grande, la iteración puede saltar al otro lado del mínimo y alejarse.
 
-En una función cuadrática sencilla, el comportamiento se puede describir con un factor de multiplicación. El Cuaderno dieciocho muestra precisamente que el mismo método puede converger, oscilar o divergir según el tamaño de paso. El algoritmo no funciona separado de sus parámetros.
+En una función cuadrática sencilla, el comportamiento se puede describir con un factor de multiplicación. El Cuaderno catorce muestra precisamente que el mismo método puede converger, oscilar o divergir según el tamaño de paso. El algoritmo no funciona separado de sus parámetros.
 
 **Dirección visual**
 
 Usar el ejemplo cuadrático del Cuaderno 14, con coeficiente `c` —no `a`, para no confundirlo con el parámetro del costo— y mostrar tres trayectorias: paso pequeño, paso cercano al límite estable y paso excesivo. Fórmula visible `x_(k+1)=(1−αc)x_k`.
 
-**Fidelidad**: en `F(x)=0.5 c x²`, `c>0`, descenso por gradiente converge a 0 si `0<α<2/c`; cerca del límite superior las iteraciones pueden oscilar y fuera de la región estable pueden divergir. Es el ejemplo cuadrático del cuaderno, no el solver utilizado en Lab2.
+**Formulación y datos en pantalla**
 
-### Escena 9 — El óptimo es una respuesta condicionada por el modelo
+`F(x)=0.5 c x²`, `x_(k+1)=(1−αc)x_k`. Tres trayectorias: `α` pequeño (monótona), `α` cercano a `2/c` pero estable (alterna y decrece) y `α>2/c` (diverge).
+
+**Fidelidad**
+
+En `F(x)=0.5 c x²`, `c>0`, el factor es `1−αc`: converge monótonamente si `0<α<1/c`, en un paso si `α=1/c` y alternando de signo con amplitud decreciente si `1/c<α<2/c`; oscila sin converger si `α=2/c` y diverge si `α>2/c` (con `x₀≠0`). Es el ejemplo cuadrático del cuaderno, no el solver utilizado en Lab2.
+
+## Escena 9 — El óptimo es una respuesta condicionada por el modelo
 
 **Narración**
 
@@ -141,8 +199,24 @@ En el episodio de derivadas vimos que la pendiente permite saber hacia dónde ca
 
 Reunir modelo, derivada, curvatura y frontera en una composición limpia. La curva de costo se transforma brevemente en la señal de pendiente de V000 y regresa al mínimo de q. Terminar con la pregunta «¿qué representa realmente cada parámetro?» para abrir la transferencia al laboratorio.
 
-**Fidelidad**: no convertir el óptimo del modelo en recomendación industrial. Mantener visible «modelo ilustrativo; requiere calibración».
+**Formulación y datos en pantalla**
 
-## Cierre editorial
+Modelo, derivada, curvatura y frontera en una composición; rótulo «modelo ilustrativo; requiere calibración»; pregunta «¿qué representa realmente cada parámetro?».
+
+**Fidelidad**
+
+No convertir el óptimo del modelo en recomendación industrial. Mantener visible «modelo ilustrativo; requiere calibración».
+
+## Notas de fidelidad y límites
+
+### Cierre editorial
 
 El bombeo de volumen fijo sí está planteado en el Laboratorio 2. El escenario `b=900` se introduce exclusivamente como prueba diagnóstica de restricción y se rotula como externo al caso base. No hay animación ni producción audiovisual en esta fase.
+
+### Guía de pronunciación
+
+SciPy: «sai-pai». La narración la glosa como la biblioteca de cálculo científico de Python.
+
+### Tiempos provisionales
+
+La columna `provisional_start_145ppm` de `storyboard.csv` acumula las palabras de narración a 145 palabras/min. Es provisional hasta disponer de marcas de tiempo por palabra de la locución real; las retenciones de `hold_or_read_time` se suman en el montaje.

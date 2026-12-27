@@ -2,7 +2,7 @@
 
 ## Fuentes curriculares primarias
 
-- Cuadernos 5, 15 y 16; Laboratorio 1.
+- Cuaderno 05 (teorema del valor intermedio), Cuaderno 08 (x³−x−1, bisección, Brent y secante con `xtol=1e-10`) y Cuaderno 10 (rutina `newton_raphson`, adelanto de la Unidad 2); Laboratorio 1.
 - Laboratorio 1 — calibración y comprobación numérica de la raíz.
 - Catálogo de videos y matriz de resultados de aprendizaje del repositorio de Matemáticas Aplicadas I.
 
@@ -16,6 +16,6 @@ La calibración de laboratorio es lineal y se puede invertir directamente; el ej
 
 ## Procedencia de datos
 
-Calibración sintética de Lab1; ecuación x³−x−1 y métodos del Cuaderno 08.
+Calibración sintética de Lab1; ecuación x³−x−1 y métodos del Cuaderno 08; Newton con la rutina del Cuaderno 10; punto fijo con el script de verificación.
 
 Los ejemplos numéricos se identifican en pantalla como procedentes del cuaderno, del laboratorio o como construcción sintética. No se introducirán cifras externas ni se presentarán modelos didácticos como evidencia empírica real.

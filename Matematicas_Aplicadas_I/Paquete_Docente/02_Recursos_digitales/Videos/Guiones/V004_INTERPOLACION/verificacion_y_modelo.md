@@ -17,7 +17,7 @@ Para `f(x)=1/(1+25x²)` en `[-1,1]`, los errores máximos son muestreados sobre 
 | 11 | 1.91566 | 0.13220 |
 | 21 | 59.82231 | 0.01774 |
 
-Son máximos muestreados, no cotas analíticas ni máximos continuos exactos. El Cuaderno 08 utiliza `numpy.polynomial.chebyshev.chebpts2`; no sustituir estas cifras por resultados de otra convención de nodos. El término nodal `ω(x)=∏(x−x_i)` ayuda a explicar por qué los equiespaciados pueden amplificar oscilaciones cerca de los extremos.
+Son máximos muestreados, no cotas analíticas ni máximos continuos exactos. El Cuaderno 08 utiliza `numpy.polynomial.chebyshev.chebpts2`; no sustituir estas cifras por resultados de otra convención de nodos. Con N nodos, el resto de interpolación es `f^(N)(ξ)/N!·ω(x)`, con `ω(x)=∏_{i=1}^{N}(x−x_i)`; el término nodal ayuda a explicar por qué los equiespaciados pueden amplificar oscilaciones cerca de los extremos.
 
 ## Interpolación y extrapolación
 

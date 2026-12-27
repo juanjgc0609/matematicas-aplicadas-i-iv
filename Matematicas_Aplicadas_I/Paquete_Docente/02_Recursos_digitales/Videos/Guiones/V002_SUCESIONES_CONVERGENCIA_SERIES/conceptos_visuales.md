@@ -30,7 +30,7 @@ La iteración de Herón para √2 es el objeto persistente. Cada escena debe res
 - **Operación:** separar residuo de error verdadero.
 - **Acción:** panel A `x²−2` con `x=√(2+10⁻⁹)`; panel B `(x−1)³` con `x=1.001`. Ambos rótulos muestran `|f(x)|=10⁻⁹`; las distancias reales se muestran en escalas separadas.
 - **Técnica:** Manim con dos encuadres y escalas explícitas.
-- **Control:** errores ≈3.5355×10⁻¹⁰ y 10⁻³; el segundo es ≈2.83 millones de veces mayor. No presentar el residuo como inútil: la relación depende del comportamiento local.
+- **Control:** errores ≈3.5355×10⁻¹⁰ y 10⁻³; el segundo es ≈2.83 millones de veces mayor (razón 2 828 427). No presentar el residuo como inútil: la relación depende del comportamiento local.
 
 ### Escena 5 — Serie geométrica y resto
 - **Operación:** visualizar acumulación infinita con una cola cuantificable.
@@ -40,7 +40,7 @@ La iteración de Herón para √2 es el objeto persistente. Cada escena debe res
 
 ### Escena 6 — Convergencia cuadrática
 - **Operación:** volver a Herón y hacer visible su rapidez local.
-- **Acción:** gráfica del error en escala logarítmica; mostrar la recurrencia de Herón para aproximar `√2`.
+- **Acción:** gráfica del error en escala logarítmica; conectar la recurrencia de Herón con Newton para `x²−2`.
 - **Técnica:** Manim + tipografía.
 - **Control:** el orden cuadrático es local y específico de esta iteración; no universalizar.
 

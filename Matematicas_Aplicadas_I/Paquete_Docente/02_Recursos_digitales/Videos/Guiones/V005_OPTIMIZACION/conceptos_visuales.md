@@ -13,7 +13,7 @@ Abrir con tres evaluaciones de la función sin mostrar la curva. La sorpresa del
 5. Mostrar convexidad, punto crítico y extremos; diferenciar candidato libre de mínimo restringido.
 6. Aumentar b hasta 900 como escenario diagnóstico externo al caso base: q* libre≈10.4004; el marcador restringido se pega a q=10.
 7. Comparar solución analítica y `minimize_scalar(method='bounded')`; explicar que SciPy combina sección áurea e interpolación parabólica, distinto de la sección áurea manual del Cuaderno 14.
-8. Descenso por gradiente sobre el ejemplo cuadrático separado `F(x)=0.5 c x²`: pasos pequeño, crítico y excesivo.
+8. Descenso por gradiente sobre el ejemplo cuadrático separado `F(x)=0.5 c x²`: pasos pequeño, cercano a 2/c pero todavía estable, y excesivo.
 9. Transformar brevemente la pendiente de costo hacia V000 y terminar con la interpretación de los parámetros.
 
 ## Controles

@@ -8,4 +8,4 @@
 - `N(Aᵀ)=span{(-3,1)}` en R².
 Las dimensiones cumplen rango-nulidad y los productos de los vectores de núcleo con la matriz son cero.
 
-**Alcance:** los ejemplos y aserciones se reproducen en `verificacion_numerica/verificar_calculos.py`. Esto no equivale a ejecutar cada notebook completo ni a validar experimentalmente datos reales.
+**Alcance:** los ejemplos y aserciones se reproducen en `05_Documentacion_y_archivo/_archivo/V2_2_guiones_y_verificacion/verificacion_numerica/verificar_calculos.py` y `05_Documentacion_y_archivo/_archivo/V2_2_guiones_y_verificacion/verificacion_numerica/verificar_cifras_V014_V020.py` (rutas relativas a la carpeta del curso). Esto no equivale a ejecutar cada notebook completo ni a validar experimentalmente datos reales.
