@@ -10,7 +10,7 @@
 - **Entregas:** Entrega 3 — Sistemas lineales, espectro y exponencial matricial; Entrega 4 — Retratos de fase, Euler vectorial y eventos
 - **Simuladores:** `simulador_masa_resorte.html`; `simulador_retratos_fase_lineales.html`; `simulador_sistemas_lineales.html`
 - **Escenas:** 8
-- **Locución estimada:** 611 palabras; 4,21 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+- **Locución estimada:** 628 palabras; 4,33 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 - **Estado:** guion en revisión de narración; sin voz, animación ni render.
 
 ## Pregunta central

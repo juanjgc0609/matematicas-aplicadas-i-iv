@@ -9,7 +9,7 @@
 **Entregas:** Entrega 2 — Heun, RK4, error y convergencia; Entrega 4 — Retratos de fase, Euler vectorial y eventos (eventos); Entrega 1 — EDO lineales de primer orden y modelación (comparación Euler y RK4)  
 **Simuladores:** `simulador_heun_rk4.html`  
 **Estado:** guion en revisión de narración; sin voz, animación ni render.  
-**Locución estimada:** 640 palabras; 4,41 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+**Locución estimada:** 668 palabras; 4,61 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 
 > Solo los párrafos bajo **Narración** se pronuncian. Todo lo demás son instrucciones de producción.
 
@@ -179,7 +179,7 @@ El evento y las tolerancias provienen del Cuaderno 05; la Entrega 2 no usa solve
 
 **Narración**
 
-En el Cuaderno cinco y en la Entrega dos compararás métodos con una misma ecuación y observarás cómo cambia el error al refinar el paso. La decisión no se reduce a escoger el método con más etapas: importa la precisión requerida, el costo de evaluar la función, la suavidad de la solución y si el proceso tiene eventos o escalas rápidas. La gráfica de convergencia convierte esa elección en evidencia.
+En el Cuaderno cinco y en la Entrega dos compararás métodos con una misma ecuación y observarás cómo cambia el error al refinar el paso. En el Laboratorio uno medirás el orden de cada método en la caída de un paracaidista y verás qué ocurre cuando un paso cruza la apertura del paracaídas. La decisión no se reduce a escoger el método con más etapas: importa la precisión requerida, el costo de evaluar la función, la suavidad de la solución y si el proceso tiene eventos o escalas rápidas. La gráfica de convergencia convierte esa elección en evidencia.
 
 **Dirección visual**
 
@@ -195,7 +195,7 @@ La selección del integrador debe justificarse por error, costo y característic
 
 **Fidelidad**
 
-La guía del Laboratorio 1 es una plantilla sin esta actividad; la comparación se hace en el Cuaderno 05 y en la Entrega 2, cuyo problema es y′=t−y, no el del video. El simulador resuelve y′=−ky en [0,3].
+El Laboratorio 1 mide órdenes observados en el paracaidista (Euler 1.00, Heun 2.05, RK4 4.05), no en el problema del video; la comparación se hace en el Cuaderno 05 y en la Entrega 2, cuyo problema es y′=t−y, no el del video. El simulador resuelve y′=−ky en [0,3].
 
 ## Notas de fidelidad y límites
 
@@ -205,7 +205,7 @@ Guion de narración para revisión editorial. Todas las cifras del problema y′
 
 ### Materiales y simuladores
 
-La guía del Laboratorio 1 es todavía una plantilla general; el cierre remite al Cuaderno 05 y a la Entrega 2. `simulador_heun_rk4.html` resuelve y′=−ky, y(0)=1 en [0,3] con k entre 0.2 y 4 y n entre 1 y 120; no admite el intervalo [0,0.5] ni k=10. El caso equivalente del video (z=hk=1 por paso) se obtiene con k=2 y n=6.
+El cierre remite al Cuaderno 05, a la Entrega 2 y al Laboratorio 1 (paracaidista con apertura, órdenes observados y eventos). `simulador_heun_rk4.html` resuelve y′=−ky, y(0)=1 en [0,3] con k entre 0.2 y 4 y n entre 1 y 120; no admite el intervalo [0,0.5] ni k=10. El caso equivalente del video (z=hk=1 por paso) se obtiene con k=2 y n=6.
 
 ### Notas de locución
 

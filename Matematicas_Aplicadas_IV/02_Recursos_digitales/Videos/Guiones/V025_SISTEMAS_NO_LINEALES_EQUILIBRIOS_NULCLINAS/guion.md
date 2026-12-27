@@ -9,7 +9,7 @@
 **Entregas:** Entrega 4 — Retratos de fase, Euler vectorial y eventos (depredador–presa con Jacobiana); Entrega 5 — Sistemas no lineales, poblaciones y energía (equilibrios y linealización del péndulo)  
 **Simuladores:** `simulador_no_lineal.html`; `simulador_modelos_poblacionales.html`  
 **Estado:** guion en revisión de narración; sin voz, animación ni render.  
-**Locución estimada:** 558 palabras; 3,85 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+**Locución estimada:** 573 palabras; 3,95 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 
 > Solo los párrafos bajo **Narración** se pronuncian. Todo lo demás son instrucciones de producción.
 
@@ -179,7 +179,7 @@ En Lotka–Volterra las trayectorias no salen del primer cuadrante; las separatr
 
 **Narración**
 
-En el simulador de sistemas no lineales y en el Cuaderno catorce podrás cambiar condiciones iniciales y parámetros y observar cómo se mueven las nulclinas, los equilibrios y las trayectorias. El simulador usa otros parámetros y otra escala, pero la misma estructura de nulclinas y equilibrios. La gráfica temporal responde cómo cambia una población; el retrato de fase muestra cómo evoluciona el estado conjunto. Ninguna vista basta por sí sola. La interpretación debe conectar ambas con el modelo, sus hipótesis y el alcance local o global del argumento.
+En el simulador de sistemas no lineales y en el Cuaderno catorce podrás cambiar condiciones iniciales y parámetros y observar cómo se mueven las nulclinas, los equilibrios y las trayectorias. En el Laboratorio tres estudiarás los equilibrios y una cantidad conservada de un modelo epidémico. El simulador usa otros parámetros y otra escala, pero la misma estructura de nulclinas y equilibrios. La gráfica temporal responde cómo cambia una población; el retrato de fase muestra cómo evoluciona el estado conjunto. Ninguna vista basta por sí sola. La interpretación debe conectar ambas con el modelo, sus hipótesis y el alcance local o global del argumento.
 
 **Dirección visual**
 
@@ -195,7 +195,7 @@ La exploración útil combina modelo, nulclinas, retrato de fase, condiciones in
 
 **Fidelidad**
 
-La guía del Laboratorio 3 es una plantilla sin esta actividad. El simulador no alcanza β=0.00002 (mínimo 0.02) y no reproduce el equilibrio (400,5000); se declara como otra escala de la misma estructura.
+El Laboratorio 3 trabaja equilibrios, Jacobiano y una cantidad conservada en un modelo SIR, no el modelo presa–depredador del video. El simulador no alcanza β=0.00002 (mínimo 0.02) y no reproduce el equilibrio (400,5000); se declara como otra escala de la misma estructura.
 
 ## Notas de fidelidad y límites
 
@@ -205,7 +205,7 @@ Guion de narración para revisión editorial. El ejemplo de Lotka–Volterra es 
 
 ### Materiales y simuladores
 
-La guía del Laboratorio 3 es todavía una plantilla general; el cierre remite al Cuaderno 14 y a los simuladores. `simulador_no_lineal.html` usa variables x e y, valores por defecto α=1, β=0.1, δ=0.075 y γ=1.5 (equilibrio (20,10)) y β mínimo 0.02, por lo que no reproduce (400,5000). `simulador_modelos_poblacionales.html` también usa otra escala.
+El cierre remite al Cuaderno 14, a los simuladores y al Laboratorio 3 (equilibrios de un modelo SIR). `simulador_no_lineal.html` usa variables x e y, valores por defecto α=1, β=0.1, δ=0.075 y γ=1.5 (equilibrio (20,10)) y β mínimo 0.02, por lo que no reproduce (400,5000). `simulador_modelos_poblacionales.html` también usa otra escala.
 
 ### Notación
 

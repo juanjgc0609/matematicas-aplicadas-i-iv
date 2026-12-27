@@ -5,10 +5,10 @@
 - **ID curricular:** `VID-MAIII-U3-01`
 - **Resultado de aprendizaje:** RA5
 - **Cuadernos:** Cuaderno 09 (problemas inversos y regularización)
-- **Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA (plantilla en preparación; la narración no le atribuye actividades concretas)
+- **Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA (deconvolución de un perfil térmico con TSVD, Tikhonov, curva L y discrepancia)
 - **Entregas:** Entrega 6 — Problemas inversos, regularización y ajuste no lineal
 - **Simuladores:** `simulador_regularizacion.html`
-- **Locución estimada:** 926 palabras; 6,39 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+- **Locución estimada:** 943 palabras; 6,50 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 - **Bloque conceptual:** Problemas inversos, valores singulares pequeños, ruido y regularización de Tikhonov
 - **Pregunta/gatillo narrativo:** Un modo atenuado cien veces amplifica cien veces el ruido al invertir. La regularización cambia el significado de una solución aceptable.
 - **Estructura:** 8 escenas.

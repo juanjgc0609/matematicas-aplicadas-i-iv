@@ -5,7 +5,7 @@
 - **ID curricular:** `VID-MAIII-U3-03`
 - **Resultado de aprendizaje:** RA5
 - **Cuadernos:** Cuaderno 11 (PCA, covarianza y validación)
-- **Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA (plantilla en preparación; la narración no le atribuye actividades concretas)
+- **Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA (monitoreo de seis sensores con PCA, estadísticos T² y SPE y contribuciones)
 - **Entregas:** Entrega 7 — PCA, análisis de datos y cálculo vectorial aplicado
 - **Simuladores:** `simulador_pca.html`
 - **Locución estimada:** 907 palabras; 6,26 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).

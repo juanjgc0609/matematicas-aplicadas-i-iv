@@ -5,7 +5,7 @@
 - `03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_16_calibracion_modelos_dinamicos.ipynb` (modelo de dos compartimentos, semilla 2026, 51 tiempos en [0,10], σ=0.008, validación con índice mod 5 = 0; integración desde t=0; celda de calibración `-014`).
 - `04_Evaluacion_de_resultados/Evaluaciones/Entrega_07_calibracion_dinamica.ipynb` (versión de estudiante: calibración de y′=−ky con observación z=cAe^(−kt) e identificabilidad del producto cA).
 - `Paquete_Docente/Evaluaciones/Entrega_07_calibracion_dinamica.ipynb` (versión docente; incluye el modelo de dos compartimentos con la misma corrección de la condición inicial).
-- `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_03_equilibrios_no_lineales_calibracion.ipynb` (guía en plantilla; el video no le atribuye actividades concretas).
+- `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_03_equilibrios_no_lineales_calibracion.ipynb` (calibración de un modelo SIR con datos de casos e identificabilidad; el video no reproduce su caso).
 - `02_Recursos_digitales/Simuladores_y_herramientas/simulador_calibracion_dinamica.html` (calibración de un modelo logístico con parámetros r y K y validación por extrapolación en t=8 y t=9; otro modelo).
 - Resultado de aprendizaje: RA6.
 - Catálogo oficial del curso: `02_Recursos_digitales/Videos/README.md`, ID `VID-MAIV-U3-03`.

@@ -2,7 +2,7 @@
 
 ## Fuentes primarias del curso
 - Cuaderno 10 (repositorio estudiantil Matemáticas Aplicadas III).
-- Laboratorio 3 (actividad de ajuste por concretar en plantilla). Es una plantilla con secciones `TODO`; no se le atribuye el experimento sintético de 35 puntos.
+- Laboratorio 3 (regularización lineal y PCA). No contiene ajuste no lineal ni el experimento sintético de 35 puntos, que pertenece al cuaderno.
 - Entrega 6 activa (problemas inversos, regularización y ajuste no lineal). La Entrega 7 activa corresponde a PCA y se asocia a V020.
 - Matriz RA `01_Resultados_de_aprendizaje/MATRIZ_RA_CONTENIDOS_RECURSOS.csv`.
 - Catálogo `02_Recursos_digitales/Videos/README.md`.

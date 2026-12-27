@@ -5,11 +5,11 @@
 **ID curricular:** `VID-MAIII-U1-02`  
 **Resultado de aprendizaje:** RA1; RA2  
 **Cuadernos:** Cuaderno 02 (independencia y subespacios fundamentales); Cuaderno 03 (ortogonalidad, proyecciones y QR)  
-**Laboratorio:** Laboratorio 2 — Proyecciones, ajuste y validación (plantilla en preparación; la narración no le atribuye actividades concretas)  
+**Laboratorio:** Laboratorio 2 — Proyecciones, ajuste y validación (demanda eléctrica horaria: regresión armónica con QR, validación temporal y residuos)  
 **Entregas:** Entrega 2 — Subespacios, independencia y bases; Entrega 3 — Ortogonalidad, proyecciones y QR  
 **Simuladores:** `simulador_subespacios.html`; `simulador_ortogonalizacion.html`  
 **Estado:** guion en revisión de narración; sin voz, animatic ni render  
-**Locución estimada:** 846 palabras; 5,83 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+**Locución estimada:** 863 palabras; 5,95 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 
 > Solo los párrafos bajo **Narración** se pronuncian. Todo lo demás son instrucciones de producción.
 
@@ -205,7 +205,7 @@ No se desarrollan todavía las ecuaciones normales.
 
 **Narración**
 
-En los simuladores de subespacios y de ortogonalización, y en las Entregas dos y tres, vas a explorar bases, proyecciones, ortogonalidad y QR. Antes de mover un control, predice qué debería ocurrir si las columnas se acercan a depender unas de otras.
+En los simuladores de subespacios y de ortogonalización, y en las Entregas dos y tres, vas a explorar bases, proyecciones, ortogonalidad y QR. En el Laboratorio dos verás estas proyecciones en un problema de regresión con datos de demanda eléctrica. Antes de mover un control, predice qué debería ocurrir si las columnas se acercan a depender unas de otras.
 
 Después compara la predicción con el residuo, la ortogonalidad y la estabilidad de la base. La pregunta no es solo si una factorización funciona, sino qué información conserva y qué tan confiable es la representación que construimos.
 
@@ -223,7 +223,7 @@ Que predecir antes de manipular es parte del método.
 
 **Fidelidad**
 
-El Laboratorio 2 es una plantilla en preparación; la exploración se remite a los simuladores y a las Entregas 2 y 3.
+La exploración se remite a los simuladores, a las Entregas 2 y 3 y al Laboratorio 2, que aplica proyecciones y QR a la demanda eléctrica horaria.
 
 ## Notas de fidelidad y límites
 
@@ -233,7 +233,7 @@ El Laboratorio 2 es una plantilla en preparación; la exploración se remite a l
 - Gram–Schmidt clásico puede perder ortogonalidad en aritmética finita para vectores casi dependientes; no se afirma que siempre falle. Con la matriz de Läuchli (ε = 10⁻⁸): ‖QᵀQ−I‖₂ = 0.50 (clásico), 8.2×10⁻⁹ (modificado), 3.7×10⁻¹⁷ (clásico con segunda pasada), 2.5×10⁻¹⁶ (Householder). El Cuaderno 03 compara modificado con reortogonalización, Householder y `np.linalg.qr` sobre una matriz 4×2, donde clásico y modificado coinciden; por eso la escena usa la matriz de Läuchli.
 - QR se introduce como estructura geométrica y numérica; Householder se presenta como alternativa estable para factorización densa.
 - Simuladores del episodio: `simulador_subespacios.html` (Cuaderno 02) y `simulador_ortogonalizacion.html` (Cuaderno 03). `simulador_proyecciones_ajuste.html` pertenece al ajuste de rectas del Cuaderno 05 y no se usa aquí.
-- El Laboratorio 2 es una plantilla en preparación; la narración no le atribuye actividades.
+- El Laboratorio 2 aplica proyecciones y QR a una regresión armónica de demanda eléctrica; la narración solo lo anuncia en el cierre.
 
 ### Duración orientativa
 

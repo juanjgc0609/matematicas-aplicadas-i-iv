@@ -5,10 +5,10 @@
 - **ID curricular:** `VID-MAIII-U2-01`
 - **Resultado de aprendizaje:** RA2; RA3
 - **Cuadernos:** Cuaderno 04 (mínimos cuadrados y proyecciones); Cuaderno 05 (ajuste de datos y validación)
-- **Laboratorio:** Laboratorio 2 — Proyecciones, ajuste y validación (plantilla en preparación; la narración no le atribuye actividades concretas)
+- **Laboratorio:** Laboratorio 2 — Proyecciones, ajuste y validación (demanda eléctrica horaria: regresión armónica con QR, validación temporal y residuos)
 - **Entregas:** Entrega 3 — Ortogonalidad, proyecciones y QR; Entrega 4 — Mínimos cuadrados, ajuste y validación
 - **Simuladores:** `simulador_proyeccion.html`; `simulador_proyecciones_ajuste.html`
-- **Locución estimada:** 999 palabras; 6,89 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+- **Locución estimada:** 1020 palabras; 7,03 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 - **Bloque conceptual:** mínimos cuadrados geométricos y algebraicos, proyección ortogonal, residuo, ecuaciones normales, QR, ajuste y validación.
 - **Pregunta central:** ¿Qué significa escoger la mejor aproximación cuando un sistema sobredeterminado no tiene solución exacta?
 - **Estructura:** 8 escenas.

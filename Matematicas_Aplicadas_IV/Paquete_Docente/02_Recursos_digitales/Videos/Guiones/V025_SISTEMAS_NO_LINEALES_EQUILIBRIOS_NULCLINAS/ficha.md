@@ -10,7 +10,7 @@
 - **Entregas:** Entrega 4 — Retratos de fase, Euler vectorial y eventos (depredador–presa con Jacobiana); Entrega 5 — Sistemas no lineales, poblaciones y energía (equilibrios y linealización del péndulo)
 - **Simuladores:** `simulador_no_lineal.html`; `simulador_modelos_poblacionales.html`
 - **Escenas:** 8
-- **Locución estimada:** 558 palabras; 3,85 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+- **Locución estimada:** 573 palabras; 3,95 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 - **Estado:** guion en revisión de narración; sin voz, animación ni render.
 
 ## Pregunta central

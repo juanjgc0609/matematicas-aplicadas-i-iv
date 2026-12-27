@@ -6,7 +6,7 @@
 - `03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_09_estabilidad_de_sistemas_lineales_canonicos.ipynb` (retratos canónicos, celda `-008`).
 - `03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_10_sistemas_masa_resorte.ipynb` (m=1, k=4, β=0.5 por defecto, forzamiento F0 cos(Ωt), celda `-008`).
 - Cuaderno 06 y Cuaderno 08 como contexto de sistemas vectoriales y Euler vectorial.
-- `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_02_sistemas_lineales_estabilidad_rigidez.ipynb` (guía en plantilla; el video no le atribuye actividades concretas).
+- `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_02_sistemas_lineales_estabilidad_rigidez.ipynb` (suspensión de cuarto de vehículo: valores propios y amortiguamiento; el video no reproduce su caso).
 - `04_Evaluacion_de_resultados/Evaluaciones/Entrega_03_sistemas_lineales_espectro.ipynb` (x″+0.72x′+4x=0).
 - `04_Evaluacion_de_resultados/Evaluaciones/Entrega_04_retratos_fase_Euler_sistemas.ipynb` (Jacobiana y retratos de fase).
 - `02_Recursos_digitales/Simuladores_y_herramientas/simulador_masa_resorte.html` (amortiguamiento entre 0 y 5, rigidez entre 0.25 y 4; sin forzamiento).
