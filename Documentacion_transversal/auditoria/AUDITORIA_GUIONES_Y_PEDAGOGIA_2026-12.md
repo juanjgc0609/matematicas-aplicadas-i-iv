@@ -63,12 +63,26 @@ Los 28 episodios siguen ahora el estándar `Documentacion_transversal/ESTANDAR_G
 
 El curso IV es sistemáticamente más corto (unos 4,3 min de voz frente a 6 min en los otros cursos). V006 y V016 rondan los 7 min de voz.
 
+## Segunda fase: laboratorios, entregas y oportunidades de mejora
+
+La primera fase corrigió errores. La segunda atendió oportunidades de mejora con un criterio común: como los estudiantes trabajarán con asistentes de IA, cada actividad debe exigir comprensión en cinco frentes (desarrollo analítico, cálculo numérico, evidencia gráfica, interpretación y argumentación) y una parte de propuesta sobre código, sin volverse interminable ni imposible.
+
+**Laboratorios.** Los seis laboratorios de III y IV, que eran plantillas, se construyeron completos y se ejecutaron sin errores: absorbancia de tres colorantes (condicionamiento), demanda eléctrica horaria (proyecciones y validación temporal), deconvolución térmica y monitoreo con PCA (regularización), paracaidista con apertura (órdenes y eventos), suspensión de un cuarto de vehículo y cinética de Robertson (estabilidad y rigidez) y brote SIR (equilibrios, calibración e identificabilidad). Los tres de II, que eran guías de una celda, se rehicieron con la misma estructura (estimación de la matriz de Markov desde un registro, límite del paso y restricción de Lagrange, Monte Carlo en el cilindro y Sobol). Los de I conservan su contenido; se retiró una celda genérica duplicada, se reparó un encabezado truncado y cada uno termina con un reto verificado (termistor de Steinhart–Hart, decisión robusta, tanque calentado y estabilidad de Euler). Las copias del Paquete_Docente quedan idénticas.
+
+**Menú de los sitios.** En III y IV la primera celda de cada laboratorio había perdido los saltos de línea, de modo que el título del menú era el texto completo de la sección de preparación. Ahora los doce laboratorios tienen títulos cortos; se comprobó con una compilación local de MyST de los cuatro sitios, que no muestra errores salvo la resolución de DOI, que requiere conexión. La misma compilación reveló fórmulas dañadas en el Cuaderno 05 de IV (paréntesis convertidos en signos de dólar), que se repararon.
+
+**Entregas.** Las 28 entregas tienen ahora una sección «Propuesta» con un código corto ejecutable y un requisito nuevo (por ejemplo, detenerse con garantía de error, Newton protegido por bisección, Gram–Schmidt con reortogonalización, Euler implícito con Newton, calibración sin logaritmos de datos ruidosos). Cada propuesta pide predecir la salida, modificar y justificar cada cambio, diseñar una prueba que distinga ambas versiones y señalar un límite. Las de II, III y IV incluyen además un reto aplicado con valores de control verificados (brazo robótico, bicicletas compartidas, pluma de una chimenea, incertidumbre de un tanque, problema de Weber, población junto a un río, sólidos de Steinmetz, termistor, red de tráfico, interferencia de 60 Hz, ley de Kepler, PageRank, Michaelis–Menten, teorema de Green, hora de la muerte, alcance con resistencia, farmacocinética, transición nodo–foco, periodo del péndulo, pesca con cosecha y enfriamiento con ambiente desconocido). Las entregas de I ya tenían un desafío aplicado por entrega. Las soluciones de referencia de los retos de II, III y IV están en `Paquete_Docente/Soluciones_retos_aplicados.ipynb` de cada curso.
+
+**Guiones.** Las notas de fidelidad de V014–V027 ya no llaman plantillas a los laboratorios. Los cierres de V015, V016, V018 y V022–V025 y V027 añaden una frase que remite al laboratorio correspondiente; la duración estimada de la locución se actualizó.
+
 ## Decisiones pendientes
 
-1. Los seis laboratorios de los cursos III y IV son plantillas con una celda `TODO`. Los guiones ya no les atribuyen actividades, pero los cursos quedan sin laboratorios reales en dos de sus cuatro bloques.
-2. V003: se dejó en la Unidad 1 con la escena de Newton como adelanto. La alternativa es reubicarlo después de V000.
-3. V011: la opción alternativa al ejemplo KKT es cambiar el objetivo a (3,1) en el Cuaderno 8 para mostrar una cota decisiva (λ=4, μ_y=2).
-4. V001 conserva el ID legado `VID-MAI-U1-04` aunque pertenece a la Unidad 3.
-5. Los scripts de verificación de los cursos I y II siguen solo dentro de los ZIP de `_paquetes_fuente`; los del curso III están en su carpeta de archivo y los del curso IV, en `Guiones/verificacion_numerica/`.
-6. Varios simuladores no reproducen el ejemplo de su episodio (V018, V019, V021–V027); los guiones lo declaran, pero ampliar los simuladores daría coherencia completa.
-7. Los tiempos del storyboard son provisionales hasta grabar la voz. La escena de cierre de V000 y la escena 9 de V001 deben regrabarse.
+1. V003: se dejó en la Unidad 1 con la escena de Newton como adelanto. La alternativa es reubicarlo después de V000.
+2. V011: la opción alternativa al ejemplo KKT es cambiar el objetivo a (3,1) en el Cuaderno 8 para mostrar una cota decisiva (λ=4, μ_y=2).
+3. V001 conserva el ID legado `VID-MAI-U1-04` aunque pertenece a la Unidad 3.
+4. Los scripts de verificación de los cursos I y II siguen solo dentro de los ZIP de `_paquetes_fuente`; los del curso III están en su carpeta de archivo y los del curso IV, en `Guiones/verificacion_numerica/`.
+5. Varios simuladores no reproducen el ejemplo de su episodio (V018, V019, V021–V027); los guiones lo declaran, pero ampliar los simuladores daría coherencia completa.
+6. Los tiempos del storyboard son provisionales hasta grabar la voz. La escena de cierre de V000 y la escena 9 de V001 deben regrabarse.
+7. La rúbrica no cambió de pesos: la propuesta se valora dentro de argumentación y evidencia computacional. Si se quiere darle un peso propio, hay que ajustarlo en la distribución de evaluación de cada curso.
+8. Las propuestas sobre código no tienen soluciones de referencia; los retos de II, III y IV sí.
+9. El repositorio es público y el Paquete_Docente (soluciones y claves incluidas) se puede leer en GitHub, aunque no se publique en los sitios. Para que los estudiantes no vean las soluciones, ese material debería ir a un repositorio privado.
