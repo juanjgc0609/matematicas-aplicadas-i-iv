@@ -4,7 +4,7 @@
 **Unidad:** U2  
 **ID curricular:** `VID-MAII-U2-01`  
 **Resultado de aprendizaje:** RA3  
-**Cuadernos:** Cuaderno 05 — Diferenciabilidad, derivadas parciales, gradiente y plano tangente; Cuaderno 06 — Regla de la cadena, Jacobiano y derivadas de orden superior; Cuaderno 08 — Newton multivariable (solo Newton para sistemas)  
+**Cuadernos:** Cuaderno 05 — Diferenciabilidad, derivadas parciales, gradiente y plano tangente; Cuaderno 06 — Regla de la cadena, Jacobiano y Hessiano; Cuaderno 08 — Newton multivariable (solo Newton para sistemas)  
 **Laboratorio:** Laboratorio 2 — Ajuste de caudal y temperatura de un proceso  
 **Entregas:** Entrega 4 — Derivadas parciales y operadores diferenciales  
 **Simuladores:** `simulador_gradiente_superficies.html`; `simulador_jacobiano_hessiano.html`; `simulador_newton_multivariable.html`  
