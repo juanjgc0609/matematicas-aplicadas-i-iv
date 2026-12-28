@@ -20,12 +20,12 @@ La secuencia presenta cuadernos y evaluaciones en el orden de aprendizaje de la 
 </li>
 <li class="sequence-notebook">
 <p class="sequence-label">Cuaderno 11</p>
-<h2>PCA, covarianza y validación</h2>
+<h2>Análisis de componentes principales, covarianza y validación</h2>
 <a class="sequence-open" href="Cuaderno_11_PCA_covarianza_validacion.ipynb">Abrir cuaderno</a>
 </li>
 <li class="sequence-notebook">
 <p class="sequence-label">Cuaderno 12</p>
-<h2>Campos vectoriales e integrales de línea y superficie</h2>
+<h2>Campos vectoriales e integrales de línea y de superficie</h2>
 <a class="sequence-open" href="Cuaderno_12_campos_vectoriales_e_integrales_de_linea_y_superficie.ipynb">Abrir cuaderno</a>
 </li>
 <li class="sequence-assessment">
