@@ -17,7 +17,7 @@ import unicodedata
 import wave
 from pathlib import Path
 
-from manim import Scene, Wait
+from manim import Scene, ThreeDScene, Wait
 
 from .estilo import BG
 
@@ -117,3 +117,7 @@ class Narrada(Scene):
             "modo": self.modo, "fin_narracion": round(self._fin, 3),
             "duracion": round(self.renderer.time, 3), "cues": self._registro},
             ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+class Narrada3D(Narrada, ThreeDScene):
+    """Variante con cámara 3D; los textos fijos se añaden con ``add_fixed_in_frame_mobjects``."""
