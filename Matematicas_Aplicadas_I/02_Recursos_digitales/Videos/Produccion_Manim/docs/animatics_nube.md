@@ -43,6 +43,7 @@ En la nube se usó Manim Community 0.22.1, TeX Live con `dvisvgm` y la fuente La
 | V010 Cambio local multivariable (II) | 11 | 5 min 41 s | animatic completo, revisado por cuadros |
 | V011 Optimización multivariable (II) | 10 | 6 min 42 s | animatic completo, revisado por cuadros |
 | V012 Integrales dobles y triples (II) | 9 | 5 min 3 s | animatic completo, revisado por cuadros |
+| V013 Monte Carlo y cuasi-Monte Carlo (II) | 9 | 4 min 51 s | animatic completo, revisado por cuadros |
 
 ## Qué falta unir en el portátil
 
