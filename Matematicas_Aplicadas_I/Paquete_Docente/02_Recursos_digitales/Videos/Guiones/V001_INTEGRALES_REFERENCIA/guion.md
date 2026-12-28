@@ -4,7 +4,7 @@
 **Unidad:** U3  
 **ID curricular:** `VID-MAI-U1-04` (identificador legado)  
 **Resultado de aprendizaje:** RA4  
-**Cuadernos:** Cuaderno 15 — La integral definida; Cuaderno 16 — Sumas de Riemann; Cuaderno 17 — Aproximación numérica de integrales  
+**Cuadernos:** Cuaderno 10 — La integral definida y el teorema fundamental del cálculo; Cuaderno 11 — Cuadratura numérica  
 **Laboratorio:** Laboratorio 3 — Acumulación, cuadratura y simulación de un proceso de enfriamiento  
 **Entregas:** Entrega 6 — Cuadratura, calibración y problemas de valor inicial; Entrega 7 — Integración y modelos con condición inicial  
 **Simuladores:** `simulador_sumas_riemann.html`; `simulador_cuadratura_comparada.html`; `simulador_integral_definida.html`  
@@ -207,7 +207,7 @@ Laboratorio 3: energía a partir de potencia variable (trapecio, Simpson y refer
 
 **Fidelidad**
 
-Describir solo actividades que el Laboratorio 3 contiene. La voz y la sincronía de esta escena deben regenerarse antes de un nuevo corte; duración mínima de voz de unos 45 s. El Cuaderno 16 (sumas de Riemann) es un recurso de estudio independiente y no se presenta como el laboratorio.
+Describir solo actividades que el Laboratorio 3 contiene. La voz y la sincronía de esta escena deben regenerarse antes de un nuevo corte; duración mínima de voz de unos 45 s. El Cuaderno 10 (sumas de Riemann) es un recurso de estudio independiente y no se presenta como el laboratorio.
 
 ## Notas de fidelidad y límites
 

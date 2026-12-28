@@ -4,7 +4,7 @@
 **Unidad:** U3  
 **ID curricular:** `VID-MAI-U3-01`  
 **Resultado de aprendizaje:** RA5  
-**Cuadernos:** Cuaderno 07 — Error, convergencia y estabilidad (estabilidad de Euler); Cuaderno 19 — Teorema fundamental del cálculo (separación de variables y Euler); Cuaderno 20 — Calibración de modelos separables  
+**Cuadernos:** Cuaderno 12 — Ecuaciones diferenciales separables, método de Euler y calibración  
 **Laboratorio:** Laboratorio 3 — Acumulación, cuadratura y simulación de un proceso de enfriamiento  
 **Entregas:** Entrega 6 — Cuadratura, calibración y problemas de valor inicial; Entrega 7 — Integración y modelos con condición inicial  
 **Simuladores:** `simulador_edo_separable.html` (vaciado de un tanque con Euler y Heun)  
@@ -228,13 +228,13 @@ Ocho datos sintéticos: 5 de ajuste y 3 de validación temporal (`t=5,6,7`). Est
 
 El notebook genera datos con `T_a=22`, `T_0=85`, `k=0.32`, ruido normal σ=0.8 y semilla 7. El ajuste de los cinco primeros puntos obtiene aproximadamente `T0=85.0984`, `k=0.312665`, `T_a=20.4282`; RMSE de entrenamiento `0.2132 °C`, validación `1.3325 °C`. La correlación estimada entre k y T_a es alta (~0.981) y el número de observaciones es pequeño. Los últimos tres puntos constituyen extrapolación temporal respecto al intervalo de ajuste. No narrar parámetros con falsa precisión ni confundir los valores generadores con los estimados.
 
-Residuo = predicción − observación (convención del Cuaderno 20, `return pred-datos`).
+Residuo = predicción − observación (convención del Cuaderno 12, `return pred-datos`).
 
 ## Notas de fidelidad y límites
 
 ### Cierre editorial
 
-El gancho es una extrapolación deliberadamente absurda de la pendiente inicial, no una predicción física. La escena de Euler compara error absoluto y error relativo al exceso restante; el orden uno se muestra con los cocientes de error. La validación del Cuaderno 20 se identifica como sintética, pequeña y temporalmente extrapolada. No producir voz, animación o timestamps en esta fase.
+El gancho es una extrapolación deliberadamente absurda de la pendiente inicial, no una predicción física. La escena de Euler compara error absoluto y error relativo al exceso restante; el orden uno se muestra con los cocientes de error. La validación del Cuaderno 12 se identifica como sintética, pequeña y temporalmente extrapolada. No producir voz, animación o timestamps en esta fase.
 
 ### Ubicación curricular
 

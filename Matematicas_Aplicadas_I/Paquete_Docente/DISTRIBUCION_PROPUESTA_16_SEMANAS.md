@@ -14,22 +14,22 @@ El curso comprende veinte cuadernos en tres unidades. Se conservan los pesos del
 
 | Semana | Unidad y cuadernos | Contenido de trabajo | Evaluación |
 |---:|---|---|---|
-| 1 | U1 · Cuadernos 1–3 | Notebooks y Python; sucesiones, sumas parciales y límites. | Asignar Entrega 1. |
-| 2 | U1 · Cuadernos 4–5 | Funciones, límites y continuidad. | Trabajo de Entrega 1. |
-| 3 | U1 · Cuadernos 6–7 | Teoremas de límites; error, convergencia y estabilidad. | Cierre de Entrega 1; asignar Entrega 2. |
-| 4 | U1 · Cuaderno 8 | Bisección y métodos sin derivadas para buscar raíces. | Trabajo de Entrega 2. |
-| 5 | U1 · Cuaderno 8 | Interpolación, nodos y valoración de aproximaciones. | Entrega 2; Jornada 1 (20 %). |
-| 6 | U2 · Cuadernos 9–10 | Derivada, aproximación afín y método de Newton. | Asignar Entrega 3. |
-| 7 | U2 · Cuadernos 11–12 | Derivación implícita y diferencias finitas. | Cierre de Entrega 3. |
-| 8 | U2 · Cuadernos 12–13 | Error numérico, sensibilidad, extremos y optimización. | Asignar Entrega 4. |
-| 9 | U2 · Cuadernos 13–14 | Métodos de optimización y tamaño de paso. | Trabajo de Entrega 4. |
-| 10 | Cierre de U2 · Cuaderno 14 | Síntesis de cálculo diferencial y optimización. | Entrega 4; Jornada 2 (20 %). |
-| 11 | U3 · Cuadernos 15–16 | Integral definida, acumulación y sumas de Riemann. | Asignar Entrega 5. |
-| 12 | U3 · Cuadernos 16–17 | Cuadraturas compuestas y error. | Trabajo de Entrega 5. |
-| 13 | U3 · Cuadernos 17–18 | Gauss–Legendre, Romberg y cuadratura adaptativa. | Entrega 5; asignar Entrega 6. |
-| 14 | U3 · Cuadernos 18–19 | Cuadratura y Teorema Fundamental del Cálculo. | Trabajo de Entrega 6. |
-| 15 | U3 · Cuadernos 19–20 | Antiderivadas, EDO separables, calibración y Euler. | Entrega 6; asignar Entrega 7; avance aplicado. |
-| 16 | Cierre de U3 · Cuaderno 20 | Síntesis de integración y modelos diferenciales. | Entrega 7; Jornada 3 (20 %). |
+| 1 | U1 · Cuadernos 1–2 | Notebooks y Python; sucesiones, sumas parciales y límites. | Asignar Entrega 1. |
+| 2 | U1 · Cuaderno 3 | Funciones, límites y continuidad. | Trabajo de Entrega 1. |
+| 3 | U1 · Cuadernos 3–4 | Teoremas de límites; error, convergencia y estabilidad. | Cierre de Entrega 1; asignar Entrega 2. |
+| 4 | U1 · Cuaderno 5 | Bisección y métodos sin derivadas para buscar raíces. | Trabajo de Entrega 2. |
+| 5 | U1 · Cuaderno 5 | Interpolación, nodos y valoración de aproximaciones. | Entrega 2; Jornada 1 (20 %). |
+| 6 | U2 · Cuadernos 6–7 | Derivada, aproximación afín y método de Newton. | Asignar Entrega 3. |
+| 7 | U2 · Cuadernos 6–8 | Derivación implícita y diferencias finitas. | Cierre de Entrega 3. |
+| 8 | U2 · Cuadernos 8–9 | Error numérico, sensibilidad, extremos y optimización. | Asignar Entrega 4. |
+| 9 | U2 · Cuaderno 9 | Métodos de optimización y tamaño de paso. | Trabajo de Entrega 4. |
+| 10 | Cierre de U2 · Cuaderno 9 | Síntesis de cálculo diferencial y optimización. | Entrega 4; Jornada 2 (20 %). |
+| 11 | U3 · Cuaderno 10 | Integral definida, acumulación y sumas de Riemann. | Asignar Entrega 5. |
+| 12 | U3 · Cuadernos 10–11 | Cuadraturas compuestas y error. | Trabajo de Entrega 5. |
+| 13 | U3 · Cuaderno 11 | Gauss–Legendre, Romberg y cuadratura adaptativa. | Entrega 5; asignar Entrega 6. |
+| 14 | U3 · Cuadernos 11–10 | Cuadratura y Teorema Fundamental del Cálculo. | Trabajo de Entrega 6. |
+| 15 | U3 · Cuadernos 10–12 | Antiderivadas, EDO separables, calibración y Euler. | Entrega 6; asignar Entrega 7; avance aplicado. |
+| 16 | Cierre de U3 · Cuaderno 12 | Síntesis de integración y modelos diferenciales. | Entrega 7; Jornada 3 (20 %). |
 
 ## Distribución de las Entregas
 

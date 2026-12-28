@@ -8,7 +8,7 @@
 
 - **Bisección:** requiere un intervalo con cambio de signo y continuidad; cada paso conserva el subintervalo con cambio de signo y divide su ancho entre dos.
 - **Punto fijo:** `g(x)=(x+1)^(1/3)` conserva `[1,2]` y `max|g'|≤1/(3·2^(2/3))≈0.20999<1`; desde `x0=1.5`, un control de paso y de residuo del mapa `≤10⁻¹⁰` se satisface en 14 iteraciones (11 con `10⁻⁸`); el punto fijo se ejecuta con el script de verificación y no está en los cuadernos actuales. La reescritura algebraicamente equivalente `g(x)=x³−1` es expansiva cerca de la raíz (`|g'(r)|≈5.2646`) y desde `x0=1.5` diverge rápidamente.
-- **Newton:** desde `x0=1.5` necesita 5 iteraciones; desde `x0=0.5`, 21. En `x0=1/√3`, `f'(x0)=0` en aritmética exacta; en coma flotante `|f'(x0)|≈2.2×10⁻¹⁶`, y `newton_raphson` del Cuaderno 10 detiene la rutina mediante su guarda numérica `|f'|≤10⁻¹⁴`. Newton es un adelanto de la Unidad 2. El resultado depende del inicio y del criterio de parada.
+- **Newton:** desde `x0=1.5` necesita 5 iteraciones; desde `x0=0.5`, 21. En `x0=1/√3`, `f'(x0)=0` en aritmética exacta; en coma flotante `|f'(x0)|≈2.2×10⁻¹⁶`, y `newton_raphson` del Cuaderno 7 detiene la rutina mediante su guarda numérica `|f'|≤10⁻¹⁴`. Newton es un adelanto de la Unidad 2. El resultado depende del inicio y del criterio de parada.
 - **Secante y Brent:** secante usa dos aproximaciones sin derivada explícita; Brent para raíces combina bisección, secante e interpolación cuadrática inversa con salvaguardas.
 
 ## Conteos ilustrativos
@@ -21,4 +21,4 @@ La calibración del Laboratorio 1 es lineal y puede invertirse por despeje; V003
 
 ## Límite
 
-La verificación numérica reproduce una configuración declarada de SciPy 1.17.0 (conteos idénticos en SciPy 1.18.1) y los parámetros del Cuaderno 08, con el script `verificar_calculos.py`, que hoy se conserva dentro del paquete `05_Documentacion_y_archivo/_paquetes_fuente/Guiones_Matematicas_Aplicadas_I_BIBLIA_REVISION_PARES_V1_5.zip` (ruta interna `Guiones_Matematicas_Aplicadas_I_CORREGIDOS/verificacion_numerica/verificar_calculos.py`). No demuestra que un método sea mejor para todo problema ni convierte el benchmark en una aplicación física.
+La verificación numérica reproduce una configuración declarada de SciPy 1.17.0 (conteos idénticos en SciPy 1.18.1) y los parámetros del Cuaderno 05, con el script `verificar_calculos.py`, que hoy se conserva dentro del paquete `05_Documentacion_y_archivo/_paquetes_fuente/Guiones_Matematicas_Aplicadas_I_BIBLIA_REVISION_PARES_V1_5.zip` (ruta interna `Guiones_Matematicas_Aplicadas_I_CORREGIDOS/verificacion_numerica/verificar_calculos.py`). No demuestra que un método sea mejor para todo problema ni convierte el benchmark en una aplicación física.

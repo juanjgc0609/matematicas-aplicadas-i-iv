@@ -7,7 +7,7 @@
 - **Resultado de aprendizaje:** RA3.
 - **Bloque conceptual:** derivada como tasa instantánea de cambio, estimación mediante datos muestreados y compromiso entre resolución temporal y ruido.
 - **Pregunta central:** ¿cómo distinguimos el valor actual de una señal de la rapidez con que está cambiando?
-- **Cuadernos:** Cuaderno 09 — La derivada; Cuaderno 12 — Diferenciación numérica.
+- **Cuadernos:** Cuaderno 06 — La derivada; Cuaderno 8 — Diferenciación numérica.
 - **Laboratorio:** Laboratorio 2 — Optimización de un parámetro operativo (transferencia en las escenas 8 y 9).
 - **Entregas:** Entrega 4 — Diferenciación numérica y optimización en una variable; Entrega 5 — Derivadas, aproximación y optimización.
 - **Simuladores:** `simulador_derivada.html`; `simulador_diferencias_finitas.html`.

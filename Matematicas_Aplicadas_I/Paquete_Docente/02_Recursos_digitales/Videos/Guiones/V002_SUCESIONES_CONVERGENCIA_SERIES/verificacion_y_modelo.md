@@ -2,7 +2,7 @@
 
 ## Hilo narrativo y materiales
 
-El objeto persistente es la iteración de Herón para `√2`, adaptada del ejemplo de Herón para √3 del Cuaderno 03. La definición `ε–N` se aplica a esa misma sucesión; el ejemplo no se cambia a una sucesión racional aislada. La serie geométrica y la armónica aparecen como una transferencia breve desde sucesiones a sumas parciales. Los apartados amplios de condicionamiento y estabilidad se dejan fuera de la voz y permanecen en los cuadernos.
+El objeto persistente es la iteración de Herón para `√2`, adaptada del ejemplo de Herón para √3 del Cuaderno 02. La definición `ε–N` se aplica a esa misma sucesión; el ejemplo no se cambia a una sucesión racional aislada. La serie geométrica y la armónica aparecen como una transferencia breve desde sucesiones a sumas parciales. Los apartados amplios de condicionamiento y estabilidad se dejan fuera de la voz y permanecen en los cuadernos.
 
 ## Verificaciones
 

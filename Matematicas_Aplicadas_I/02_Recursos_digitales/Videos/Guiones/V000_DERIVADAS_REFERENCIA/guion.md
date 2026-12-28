@@ -4,7 +4,7 @@
 **Unidad:** U2  
 **ID curricular:** `VID-MAI-U2-01`  
 **Resultado de aprendizaje:** RA3  
-**Cuadernos:** Cuaderno 09 — La derivada; Cuaderno 12 — Diferenciación numérica  
+**Cuadernos:** Cuaderno 06 — La derivada; Cuaderno 8 — Diferenciación numérica  
 **Laboratorio:** Laboratorio 2 — Optimización de un parámetro operativo (transferencia en las escenas 8 y 9)  
 **Entregas:** Entrega 4 — Diferenciación numérica y optimización en una variable; Entrega 5 — Derivadas, aproximación y optimización  
 **Simuladores:** `simulador_derivada.html`; `simulador_diferencias_finitas.html`  

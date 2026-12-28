@@ -4,7 +4,7 @@
 - **Unidad:** Matemáticas Aplicadas I — U2.
 - **ID curricular:** `VID-MAI-U2-02` · **RA:** RA3.
 - **Bloque:** función objetivo en una variable, derivada, tangentes marginales, convexidad, restricciones activas, búsqueda acotada y descenso de gradiente.
-- **Cuadernos:** Cuaderno 13 — Optimización; Cuaderno 14 — Optimización numérica en una variable.
+- **Cuadernos:** Cuaderno 9 — Optimización en una variable.
 - **Laboratorio:** Laboratorio 2 — Optimización de un parámetro operativo.
 - **Entregas:** Entrega 4 — Diferenciación numérica y optimización en una variable; Entrega 5 — Derivadas, aproximación y optimización.
 - **Simuladores:** `simulador_optimizacion_1d.html`; `simulador_seccion_dorada.html`.
@@ -13,7 +13,7 @@
 - **Escenas:** 9.
 - **Duración estimada:** 857 palabras habladas en 9 escenas; 5:55 de locución a 145 ppm y aproximadamente 6:23 con una reserva editorial del 8 % para pausas. Es estimación de lectura, no timestamp ni duración de montaje.
 - **Resultados:** `q*≈3.96850263`, `J(q*)≈18.89881575`; componentes en el óptimo ≈6.30 y 12.60 (razón 1:2), mientras sus pendientes marginales se compensan.
-- **Métodos:** el Laboratorio 2 usa `minimize_scalar(method='bounded')`, una rutina acotada que en SciPy combina pasos de sección áurea e interpolación parabólica; el Cuaderno 14 implementa sección áurea manual y descenso por gradiente. No confundir las implementaciones.
+- **Métodos:** el Laboratorio 2 usa `minimize_scalar(method='bounded')`, una rutina acotada que en SciPy combina pasos de sección áurea e interpolación parabólica; el Cuaderno 9 implementa sección áurea manual y descenso por gradiente. No confundir las implementaciones.
 - **Límites:** el escenario `b=900` se rotula como diagnóstico, no como dato ni rango del laboratorio. No hay bandas probabilísticas de incertidumbre sin distribución o rango de parámetros.
 - **Estado:** guion de trabajo v1.6; pendiente de aprobación editorial. Sin voz ni animación producidas.
 

@@ -4,7 +4,7 @@
 - **Unidad:** Matemáticas Aplicadas I — U1.
 - **ID curricular:** `VID-MAI-U1-01` · **RA:** RA1.
 - **Bloque:** sucesiones, límite ε–N, series y sumas parciales, error verdadero frente a residuo y velocidad de convergencia.
-- **Cuadernos:** Cuaderno 03 — Sucesiones y límites de sucesiones; Cuaderno 07 — Error, convergencia y estabilidad.
+- **Cuadernos:** Cuaderno 02 — Sucesiones, series y convergencia; Cuaderno 04 — Error, convergencia y estabilidad.
 - **Laboratorio:** Laboratorio 1 — Calibración de un sensor e incertidumbre de medición (conexión conceptual).
 - **Entregas:** Entrega 1 — Sucesiones, series y convergencia de aproximaciones.
 - **Simuladores:** `simulador_sucesiones_series.html`; `simulador_convergencia_error.html`.

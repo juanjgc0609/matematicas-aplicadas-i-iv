@@ -1,12 +1,10 @@
 # Unidad 2. Derivadas, aproximación y optimización
 
-La unidad introduce la derivada antes de los métodos que dependen de ella. Desarrolla aproximación local, Newton, derivación implícita, diferencias finitas y optimización.
+La unidad construye la derivada como límite de tasas medias y la usa en tres direcciones: la aproximación local mediante polinomios de Taylor y el método de Newton, la estimación numérica de derivadas a partir de valores de la función y la búsqueda de máximos y mínimos.
 
 ## Cuadernos
 
-- [Cuaderno 9. La derivada](Cuaderno_09_la_derivada.ipynb)
-- [Cuaderno 10. Aproximaciones de primer orden y método de Newton](Cuaderno_10_aproximaciones_de_primer_orden_y_newton.ipynb)
-- [Cuaderno 11. Derivación implícita](Cuaderno_11_derivacion_implicita.ipynb)
-- [Cuaderno 12. Diferenciación numérica](Cuaderno_12_diferenciacion_numerica.ipynb)
-- [Cuaderno 13. Optimización](Cuaderno_13_optimizacion.ipynb)
-- [Cuaderno 14. Optimización numérica en una variable](Cuaderno_14_optimizacion_numerica_1d.ipynb)
+- [Cuaderno 6. La derivada](Cuaderno_06_la_derivada.ipynb)
+- [Cuaderno 7. Aproximación local, polinomios de Taylor y método de Newton](Cuaderno_07_aproximacion_local_taylor_newton.ipynb)
+- [Cuaderno 8. Diferenciación numérica](Cuaderno_08_diferenciacion_numerica.ipynb)
+- [Cuaderno 9. Optimización en una variable](Cuaderno_09_optimizacion_una_variable.ipynb)

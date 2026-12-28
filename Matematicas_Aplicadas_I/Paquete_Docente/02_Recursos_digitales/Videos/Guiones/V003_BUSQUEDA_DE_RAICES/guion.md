@@ -4,7 +4,7 @@
 **Unidad:** U1  
 **ID curricular:** `VID-MAI-U1-02`  
 **Resultado de aprendizaje:** RA2  
-**Cuadernos:** Cuaderno 05 — Límites y continuidad de funciones (teorema del valor intermedio); Cuaderno 08 — Raíces e interpolación; Cuaderno 10 — Aproximaciones de primer orden y Newton (adelanto de la Unidad 2)  
+**Cuadernos:** Cuaderno 03 — Funciones, límites y continuidad (teorema del valor intermedio); Cuaderno 05 — Raíces de ecuaciones e interpolación; Cuaderno 7 — Aproximación local, polinomios de Taylor y método de Newton (adelanto de la Unidad 2)  
 **Laboratorio:** Laboratorio 1 — Calibración de un sensor e incertidumbre de medición (contraste: calibración lineal)  
 **Entregas:** Entrega 2 — Resolución de raíces e interpolación; Entrega 3 — Aproximaciones, sucesiones y raíces  
 **Simuladores:** `simulador_raices.html` (bisección y secante); `simulador_tangente_newton.html`  
@@ -15,7 +15,7 @@
 
 ## Pregunta narrativa
 
-Una calculadora puede encontrar una raíz sin que el usuario escriba una fórmula simbólica para cada caso. ¿Qué hace para llegar a ella y qué puede salir mal? El episodio utiliza `x³−x−1=0` como problema de referencia del Cuaderno 08, no como ejemplo de una ecuación imposible de resolver por fórmulas. Compara existencia, bisección, punto fijo, Newton, secante y Brent, poniendo el foco en las hipótesis, los fallos y el costo de las evaluaciones.
+Una calculadora puede encontrar una raíz sin que el usuario escriba una fórmula simbólica para cada caso. ¿Qué hace para llegar a ella y qué puede salir mal? El episodio utiliza `x³−x−1=0` como problema de referencia del Cuaderno 05, no como ejemplo de una ecuación imposible de resolver por fórmulas. Compara existencia, bisección, punto fijo, Newton, secante y Brent, poniendo el foco en las hipótesis, los fallos y el costo de las evaluaciones.
 
 ## Propósito didáctico
 
@@ -145,9 +145,9 @@ Rótulo persistente «Adelanto — Unidad 2» en la esquina superior izquierda d
 
 **Fidelidad**
 
-`x_(n+1)=x_n−f(x_n)/f'(x_n)`. En `x₀=1/√3`, `f'(x₀)=0` en aritmética exacta; en coma flotante `|f'(x₀)|≈2.2×10⁻¹⁶`, por debajo de la guarda `10⁻¹⁴` de `newton_raphson` (Cuaderno 10), que detiene la rutina. Con `newton_raphson` del Cuaderno 10 (tolerancias `10⁻⁸`) se obtienen 5 iteraciones desde 1.5 y 21 desde 0.5; con `10⁻¹⁰`, las mismas. La cuenta depende de tolerancias y de la implementación. No convertir un fallo concreto en afirmación de que Newton siempre falla.
+`x_(n+1)=x_n−f(x_n)/f'(x_n)`. En `x₀=1/√3`, `f'(x₀)=0` en aritmética exacta; en coma flotante `|f'(x₀)|≈2.2×10⁻¹⁶`, por debajo de la guarda `10⁻¹⁴` de `newton_raphson` (Cuaderno 7), que detiene la rutina. Con `newton_raphson` del Cuaderno 7 (tolerancias `10⁻⁸`) se obtienen 5 iteraciones desde 1.5 y 21 desde 0.5; con `10⁻¹⁰`, las mismas. La cuenta depende de tolerancias y de la implementación. No convertir un fallo concreto en afirmación de que Newton siempre falla.
 
-La escena es un adelanto: la derivada y la recta tangente se formalizan en la Unidad 2 (Cuadernos 09 y 10); el Cuaderno 08 remite Newton al Cuaderno 10.
+La escena es un adelanto: la derivada y la recta tangente se formalizan en la Unidad 2 (Cuadernos 06 y 10); el Cuaderno 05 remite Newton al Cuaderno 7.
 
 ## Escena 7 — Secante y Brent: reducir el costo sin perder el contexto
 
@@ -221,7 +221,7 @@ La apertura se apoya en una pregunta de computación numérica, no en un sensor 
 
 ### Ubicación curricular
 
-El episodio se mantiene en la Unidad 1. La unicidad de la raíz se argumenta sin derivadas y la escena de Newton se rotula como adelanto de la Unidad 2, donde los Cuadernos 09 y 10 formalizan la derivada y la recta tangente. La tensión con el mapa general de Manim, que ubica ceros y ecuaciones no lineales en la Unidad 2, queda resuelta en ese sentido.
+El episodio se mantiene en la Unidad 1. La unicidad de la raíz se argumenta sin derivadas y la escena de Newton se rotula como adelanto de la Unidad 2, donde los Cuadernos 06 y 10 formalizan la derivada y la recta tangente. La tensión con el mapa general de Manim, que ubica ceros y ecuaciones no lineales en la Unidad 2, queda resuelta en ese sentido.
 
 ### Guía de pronunciación
 

@@ -1,7 +1,7 @@
 """V006 — Ecuaciones separables: el enfriamiento de Newton. Nueve escenas.
 
 Guion canónico: ``Guiones/V006_EDO_SEPARABLES``. Laboratorio 3: T'=-0.35(T-22),
-T(0)=80; Euler explícito y ajuste exploratorio del Cuaderno 20 (semilla 7).
+T(0)=80; Euler explícito y ajuste exploratorio del Cuaderno 12 (semilla 7).
 """
 
 from __future__ import annotations
