@@ -5,7 +5,7 @@
 - **ID curricular:** `VID-MAIV-U1-02`
 - **Resultado de aprendizaje:** RA2
 - **Bloque conceptual:** Heun y Runge–Kutta: aproximar trayectorias y controlar el error
-- **Cuadernos:** Cuaderno 05 (Heun, RK4, orden, error, control adaptativo y eventos)
+- **Cuadernos:** Cuaderno 4 (Heun, RK4, orden, error, control adaptativo y eventos)
 - **Laboratorio:** Laboratorio 1 — EDO y métodos numéricos de orden superior
 - **Entregas:** Entrega 2 — Heun, RK4, error y convergencia; Entrega 4 — Retratos de fase, Euler vectorial y eventos (eventos); Entrega 1 — EDO lineales de primer orden y modelación (comparación Euler y RK4)
 - **Simuladores:** `simulador_heun_rk4.html`
@@ -23,4 +23,4 @@ Explicar el mecanismo de Heun y RK4, distinguir error local y global, mostrar el
 
 ## Restricción de alcance
 
-El video prepara el trabajo del Cuaderno 05 y de la Entrega 2 y sintetiza un bloque conceptual; no reemplaza cuadernos, entregas ni actividades. No se ha producido voz, animación, animatic ni render.
+El video prepara el trabajo del Cuaderno 4 y de la Entrega 2 y sintetiza un bloque conceptual; no reemplaza cuadernos, entregas ni actividades. No se ha producido voz, animación, animatic ni render.

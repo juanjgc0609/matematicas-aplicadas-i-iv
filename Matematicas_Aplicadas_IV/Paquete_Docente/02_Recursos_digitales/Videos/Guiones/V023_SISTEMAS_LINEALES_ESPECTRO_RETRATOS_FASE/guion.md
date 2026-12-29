@@ -4,7 +4,7 @@
 **Unidad:** U2  
 **ID curricular:** `VID-MAIV-U2-01`  
 **Resultado de aprendizaje:** RA3  
-**Cuadernos:** Cuaderno 06 (sistemas vectoriales); Cuaderno 07 (sistemas lineales planos y autovalores); Cuaderno 08 (Euler vectorial); Cuaderno 09 (estabilidad de sistemas canónicos); Cuaderno 10 (masa–resorte libre y forzado)  
+**Cuadernos:** Cuaderno 5 (sistemas vectoriales); Cuaderno 6 (sistemas lineales planos, autovalores y estabilidad); Cuaderno 7 (masa–resorte libre y forzado); Cuaderno 8 (Euler vectorial)  
 **Laboratorio:** Laboratorio 2 — Sistemas lineales, estabilidad y rigidez  
 **Entregas:** Entrega 3 — Sistemas lineales, espectro y exponencial matricial; Entrega 4 — Retratos de fase, Euler vectorial y eventos  
 **Simuladores:** `simulador_masa_resorte.html`; `simulador_retratos_fase_lineales.html`; `simulador_sistemas_lineales.html`  
@@ -29,7 +29,7 @@ Una masa unida a un resorte se desplaza, se detiene, cruza el equilibrio y quiz�
 
 **Dirección visual**
 
-Mostrar la masa y el resorte del Cuaderno 10 (m=1, k=4). La masa pasa por x=0 dos veces: en una va a la derecha y en otra a la izquierda. Congelar ambos instantes y revelar velocidades distintas. Ejes x(t) y v(t) como dos componentes del estado y, al final, el punto (x,v) en el plano de fase.
+Mostrar la masa y el resorte del Cuaderno 7 (m=1, k=4). La masa pasa por x=0 dos veces: en una va a la derecha y en otra a la izquierda. Congelar ambos instantes y revelar velocidades distintas. Ejes x(t) y v(t) como dos componentes del estado y, al final, el punto (x,v) en el plano de fase.
 
 **Formulación y datos en pantalla**
 
@@ -41,7 +41,7 @@ Para describir el movimiento de segundo orden como sistema de primer orden se ne
 
 **Fidelidad**
 
-El esquema mecánico es el del Cuaderno 10; el simulador de masa y resorte permite repetir la observación con amortiguamiento entre 0 y 5 y rigidez entre 0.25 y 4.
+El esquema mecánico es el del Cuaderno 7; el simulador de masa y resorte permite repetir la observación con amortiguamiento entre 0 y 5 y rigidez entre 0.25 y 4.
 
 ## Escena 2 — Newton convierte las fuerzas en una ley de estado
 
@@ -63,7 +63,7 @@ La forma matricial no cambia la dinámica; organiza el acoplamiento entre variab
 
 **Fidelidad**
 
-Convención de signos del Cuaderno 10 (x medido desde el equilibrio, amortiguamiento −βx′). La reescritura es exacta; no introduce aproximaciones.
+Convención de signos del Cuaderno 7 (x medido desde el equilibrio, amortiguamiento −βx′). La reescritura es exacta; no introduce aproximaciones.
 
 ## Escena 3 — Los autovalores son las tasas naturales del sistema
 
@@ -107,7 +107,7 @@ La transición entre centro, foco, respuesta crítica y nodo se explica mediante
 
 **Fidelidad**
 
-β=0.5 es el valor por defecto del Cuaderno 10. simulador_masa_resorte.html cubre los cuatro casos (amortiguamiento hasta 5, rigidez 4); simulador_sistemas_lineales.html solo representa focos y centros y no se usa para este barrido.
+β=0.5 es el valor de referencia del Cuaderno 7. simulador_masa_resorte.html cubre los cuatro casos (amortiguamiento hasta 5, rigidez 4); simulador_sistemas_lineales.html solo representa focos y centros y no se usa para este barrido.
 
 ## Escena 5 — Una parte real decide si la espiral entra o sale
 
@@ -117,11 +117,11 @@ Cuando aparecen autovalores complejos conjugados, la parte imaginaria describe l
 
 **Dirección visual**
 
-Mostrar el plano complejo. Un par λ=α±iω se mueve horizontalmente al cambiar α y verticalmente al cambiar ω. Con α<0 la espiral entra; con α>0 sale; con α=0 se obtiene un centro. Añadir un panel con una silla (autovalores reales de signo opuesto, por ejemplo diag(1,−2)) usando el simulador de retratos de fase con determinante negativo. Incluir la matriz del Cuaderno 07, [[2,8],[−1,−2]], con λ=±2i, como ejemplo matemático separado del sistema mecánico.
+Mostrar el plano complejo. Un par λ=α±iω se mueve horizontalmente al cambiar α y verticalmente al cambiar ω. Con α<0 la espiral entra; con α>0 sale; con α=0 se obtiene un centro. Añadir un panel con una silla (autovalores reales de signo opuesto, por ejemplo diag(1,−2)) usando el simulador de retratos de fase con determinante negativo. Incluir la matriz del Cuaderno 6, [[2,8],[−1,−2]], con λ=±2i, como ejemplo matemático separado del sistema mecánico.
 
 **Formulación y datos en pantalla**
 
-`λ=α±iω; silla: λ1<0<λ2 (det A<0), ejemplo diag(1,−2); Cuaderno 07: A=[[2,8],[−1,−2]], traza 0, det 4, λ=±2i.`
+`λ=α±iω; silla: λ1<0<λ2 (det A<0), ejemplo diag(1,−2); Cuaderno 6: A=[[2,8],[−1,−2]], traza 0, det 4, λ=±2i.`
 
 **Qué debe comprenderse**
 
@@ -161,7 +161,7 @@ Cuando actúa una fuerza periódica, la solución tiene una parte homogénea que
 
 **Dirección visual**
 
-Activar F0 cos(Ωt) en la celda interactiva del Cuaderno 10 (m=1, k=4, β=0.5, F0=1, Ω=1.5). Mostrar primero el transitorio y luego la respuesta forzada de amplitud ≈0.525. No afirmar resonancia sin mostrar un barrido de Ω y la respuesta correspondiente. Las trayectorias en el plano x-v se comparan con la gráfica temporal.
+Activar F0 cos(Ωt) en la sección 4 del Cuaderno 7 (m=1, k=4, β=0.5, F0=1, Ω=1.5). Mostrar primero el transitorio y luego la respuesta forzada de amplitud ≈0.525. No afirmar resonancia sin mostrar un barrido de Ω y la respuesta correspondiente. Las trayectorias en el plano x-v se comparan con la gráfica temporal.
 
 **Formulación y datos en pantalla**
 
@@ -173,13 +173,13 @@ Los autovalores describen la parte libre; la entrada externa añade una respuest
 
 **Fidelidad**
 
-El forzamiento periódico solo está en la celda interactiva del Cuaderno 10; ni simulador_masa_resorte.html ni simulador_sistemas_lineales.html tienen F0 ni Ω. El olvido del estado inicial exige que todos los autovalores tengan parte real negativa.
+El forzamiento periódico solo está en la sección 4 del Cuaderno 7; ni simulador_masa_resorte.html ni simulador_sistemas_lineales.html tienen F0 ni Ω. El olvido del estado inicial exige que todos los autovalores tengan parte real negativa.
 
 ## Escena 8 — Leer el espectro permite anticipar el retrato
 
 **Narración**
 
-En la Entrega tres, en el Cuaderno diez y en los simuladores de retratos de fase y de masa y resorte variarás matrices, condiciones iniciales y parámetros mecánicos. En el Laboratorio dos elegirás el amortiguamiento de la suspensión de un automóvil leyendo sus valores propios. La predicción no debe empezar por adivinar la curva: primero se lee el espectro, después se construye el retrato de fase y finalmente se interpreta qué parte del movimiento representa el transitorio. La matriz convierte un conjunto de ecuaciones en una estructura que podemos analizar antes de simular.
+En la Entrega tres, en el Cuaderno siete y en los simuladores de retratos de fase y de masa y resorte variarás matrices, condiciones iniciales y parámetros mecánicos. En el Laboratorio dos elegirás el amortiguamiento de la suspensión de un automóvil leyendo sus valores propios. La predicción no debe empezar por adivinar la curva: primero se lee el espectro, después se construye el retrato de fase y finalmente se interpreta qué parte del movimiento representa el transitorio. La matriz convierte un conjunto de ecuaciones en una estructura que podemos analizar antes de simular.
 
 **Dirección visual**
 
@@ -187,7 +187,7 @@ Cerrar con el flujo modelo → A → autovalores y autovectores → retrato de f
 
 **Formulación y datos en pantalla**
 
-`RA3; Entrega 3 (x″+0.72x′+4x=0); Cuaderno 10; simulador_retratos_fase_lineales.html; simulador_masa_resorte.html.`
+`RA3; Entrega 3 (x″+0.72x′+4x=0); Cuaderno 7; simulador_retratos_fase_lineales.html; simulador_masa_resorte.html.`
 
 **Qué debe comprenderse**
 
@@ -195,17 +195,17 @@ El espectro guía la interpretación cualitativa y la elección de condiciones i
 
 **Fidelidad**
 
-El Laboratorio 2 elige el amortiguamiento de una suspensión de cuarto de vehículo con valores propios, sin forzamiento; el cierre remite a la Entrega 3, al Cuaderno 10 y a los simuladores que sí la permiten. La matriz final se deja sin clasificar a propósito.
+El Laboratorio 2 elige el amortiguamiento de una suspensión de cuarto de vehículo con valores propios, sin forzamiento; el cierre remite a la Entrega 3, al Cuaderno 7 y a los simuladores que sí la permiten. La matriz final se deja sin clasificar a propósito.
 
 ## Notas de fidelidad y límites
 
 ### Alcance de esta versión
 
-Guion de narración para revisión editorial. Los parámetros mecánicos (m=1, k=4 y β=0, 0.5, 4, 5) son los del Cuaderno 10 y se reproducen con el simulador de masa y resorte.
+Guion de narración para revisión editorial. Los parámetros mecánicos (m=1, k=4 y β=0, 0.5, 4, 5) son los del Cuaderno 7 y se reproducen con el simulador de masa y resorte.
 
 ### Materiales y simuladores
 
-El cierre remite a la Entrega 3, al Laboratorio 2 (suspensión de cuarto de vehículo), al Cuaderno 10 y a los simuladores. `simulador_masa_resorte.html` cubre el barrido de amortiguamiento (0 a 5) con rigidez 4, pero no tiene forzamiento; `simulador_retratos_fase_lineales.html` permite nodos, focos, centros y sillas mediante traza y determinante; `simulador_sistemas_lineales.html` solo admite A=[[a,−ω],[ω,a]] (focos y centros). El forzamiento F0 cos(Ωt) solo está en la celda interactiva del Cuaderno 10.
+El cierre remite a la Entrega 3, al Laboratorio 2 (suspensión de cuarto de vehículo), al Cuaderno 7 y a los simuladores. `simulador_masa_resorte.html` cubre el barrido de amortiguamiento (0 a 5) con rigidez 4, pero no tiene forzamiento; `simulador_retratos_fase_lineales.html` permite nodos, focos, centros y sillas mediante traza y determinante; `simulador_sistemas_lineales.html` solo admite A=[[a,−ω],[ω,a]] (focos y centros). El forzamiento F0 cos(Ωt) solo está en la sección 4 del Cuaderno 7.
 
 ### Desglose de locución
 

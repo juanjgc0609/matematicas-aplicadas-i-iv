@@ -4,7 +4,7 @@
 **Unidad:** U1  
 **ID curricular:** `VID-MAIV-U1-02`  
 **Resultado de aprendizaje:** RA2  
-**Cuadernos:** Cuaderno 05 (Heun, RK4, orden, error, control adaptativo y eventos)  
+**Cuadernos:** Cuaderno 4 (Heun, RK4, orden, error, control adaptativo y eventos)  
 **Laboratorio:** Laboratorio 1 — EDO y métodos numéricos de orden superior  
 **Entregas:** Entrega 2 — Heun, RK4, error y convergencia; Entrega 4 — Retratos de fase, Euler vectorial y eventos (eventos); Entrega 1 — EDO lineales de primer orden y modelación (comparación Euler y RK4)  
 **Simuladores:** `simulador_heun_rk4.html`  
@@ -41,7 +41,7 @@ El método numérico construye una trayectoria a partir de información local en
 
 **Fidelidad**
 
-Problema de referencia del Cuaderno 05 (celda -011). La narración redondea a cuatro cifras significativas (0,006 74), igual que en la Escena 4.
+Problema de referencia del Cuaderno 4 (sección 3). La narración redondea a cuatro cifras significativas (0,006 74), igual que en la Escena 4.
 
 ## Escena 2 — Heun mira el comienzo y el final previsto
 
@@ -107,7 +107,7 @@ La comparación justa usa la misma ecuación, intervalo, condición inicial y pa
 
 **Fidelidad**
 
-Cifras de la verificación (Cuaderno 05, celda -011). En el simulador el intervalo es fijo [0,3]; el mismo factor por paso se reproduce con k=2 y n=6 (z=hk=1), no con los valores del video.
+Cifras de la verificación (Cuaderno 4, sección 3). En el simulador el intervalo es fijo [0,3]; el mismo factor por paso se reproduce con k=2 y n=6 (z=hk=1), no con los valores del video.
 
 ## Escena 5 — Reducir el paso revela el orden
 
@@ -161,11 +161,11 @@ Un paso muy pequeño puede ser costoso; uno muy grande puede perder cambios impo
 
 **Dirección visual**
 
-Mostrar una malla densa en una zona de cambio rápido y una malla más abierta donde la curva es suave, con el ejemplo del Cuaderno 05 (y′=−2y+sin 3t, y(0)=1). Aparece un evento como línea horizontal y=0.5 y el punto donde la trayectoria lo cruza (t≈0.855). Panel lateral con rtol=1e−7 y atol=1e−9; no presentar esos valores como error global certificado.
+Mostrar una malla densa en una zona de cambio rápido y una malla más abierta donde la curva es suave, con el ejemplo del Cuaderno 4 (y′=−2y+sin 3t, y(0)=1). Aparece un evento como línea horizontal y=0.5 y el punto donde la trayectoria lo cruza (t≈0.855). Panel lateral con rtol=1e−7 y atol=1e−9; no presentar esos valores como error global certificado.
 
 **Formulación y datos en pantalla**
 
-`Cuaderno 05: solve_ivp con rtol=1e−7, atol=1e−9 y evento y=0.5 (t≈0.855, celda -008); Entrega 4 para eventos; no prometer cota global automática.`
+`Cuaderno 4: solve_ivp con rtol=1e−7, atol=1e−9 y evento y=0.5 (t≈0.855, sección 4); Entrega 4 para eventos; no prometer cota global automática.`
 
 **Qué debe comprenderse**
 
@@ -173,13 +173,13 @@ El control adaptativo distribuye el esfuerzo de cómputo donde el estimador loca
 
 **Fidelidad**
 
-El evento y las tolerancias provienen del Cuaderno 05; la Entrega 2 no usa solve_ivp ni eventos, que aparecen en la Entrega 4. rtol y atol controlan el error local estimado, no el global.
+El evento y las tolerancias provienen del Cuaderno 4; la Entrega 2 no usa solve_ivp ni eventos, que aparecen en la Entrega 4. rtol y atol controlan el error local estimado, no el global.
 
 ## Escena 8 — Elegir un método es justificar una decisión
 
 **Narración**
 
-En el Cuaderno cinco y en la Entrega dos compararás métodos con una misma ecuación y observarás cómo cambia el error al refinar el paso. En el Laboratorio uno medirás el orden de cada método en la caída de un paracaidista y verás qué ocurre cuando un paso cruza la apertura del paracaídas. La decisión no se reduce a escoger el método con más etapas: importa la precisión requerida, el costo de evaluar la función, la suavidad de la solución y si el proceso tiene eventos o escalas rápidas. La gráfica de convergencia convierte esa elección en evidencia.
+En el Cuaderno cuatro y en la Entrega dos compararás métodos con una misma ecuación y observarás cómo cambia el error al refinar el paso. En el Laboratorio uno medirás el orden de cada método en la caída de un paracaidista y verás qué ocurre cuando un paso cruza la apertura del paracaídas. La decisión no se reduce a escoger el método con más etapas: importa la precisión requerida, el costo de evaluar la función, la suavidad de la solución y si el proceso tiene eventos o escalas rápidas. La gráfica de convergencia convierte esa elección en evidencia.
 
 **Dirección visual**
 
@@ -187,7 +187,7 @@ Volver a las dos curvas del comienzo. Presentar una ficha de decisión con preci
 
 **Formulación y datos en pantalla**
 
-`RA2; Cuaderno 05; Entrega 2 (y′=t−y, h=0.2, 0.1, 0.05; tolerancia 10⁻⁵); simulador_heun_rk4.html con k=2, n=6.`
+`RA2; Cuaderno 4; Entrega 2 (y′=t−y, h=0.2, 0.1, 0.05; tolerancia 10⁻⁵); simulador_heun_rk4.html con k=2, n=6.`
 
 **Qué debe comprenderse**
 
@@ -195,17 +195,17 @@ La selección del integrador debe justificarse por error, costo y característic
 
 **Fidelidad**
 
-El Laboratorio 1 mide órdenes observados en el paracaidista (Euler 1.00, Heun 2.05, RK4 4.05), no en el problema del video; la comparación se hace en el Cuaderno 05 y en la Entrega 2, cuyo problema es y′=t−y, no el del video. El simulador resuelve y′=−ky en [0,3].
+El Laboratorio 1 mide órdenes observados en el paracaidista (Euler 1.00, Heun 2.05, RK4 4.05), no en el problema del video; la comparación se hace en el Cuaderno 4 y en la Entrega 2, cuyo problema es y′=t−y, no el del video. El simulador resuelve y′=−ky en [0,3].
 
 ## Notas de fidelidad y límites
 
 ### Alcance de esta versión
 
-Guion de narración para revisión editorial. Todas las cifras del problema y′=−10y proceden del Cuaderno 05 y se reproducen en la verificación.
+Guion de narración para revisión editorial. Todas las cifras del problema y′=−10y proceden del Cuaderno 4 y se reproducen en la verificación.
 
 ### Materiales y simuladores
 
-El cierre remite al Cuaderno 05, a la Entrega 2 y al Laboratorio 1 (paracaidista con apertura, órdenes observados y eventos). `simulador_heun_rk4.html` resuelve y′=−ky, y(0)=1 en [0,3] con k entre 0.2 y 4 y n entre 1 y 120; no admite el intervalo [0,0.5] ni k=10. El caso equivalente del video (z=hk=1 por paso) se obtiene con k=2 y n=6.
+El cierre remite al Cuaderno 4, a la Entrega 2 y al Laboratorio 1 (paracaidista con apertura, órdenes observados y eventos). `simulador_heun_rk4.html` resuelve y′=−ky, y(0)=1 en [0,3] con k entre 0.2 y 4 y n entre 1 y 120; no admite el intervalo [0,0.5] ni k=10. El caso equivalente del video (z=hk=1 por paso) se obtiene con k=2 y n=6.
 
 ### Notas de locución
 

@@ -4,24 +4,19 @@ La secuencia presenta cuadernos y evaluaciones en el orden de aprendizaje de la 
 
 <ol class="learning-sequence">
 <li class="sequence-notebook">
-<p class="sequence-label">Cuaderno 12</p>
-<h2>Sistemas de ecuaciones diferenciales no lineales</h2>
-<a class="sequence-open" href="Cuaderno_12_sistemas_de_ecuaciones_diferenciales_no_lineales.ipynb">Abrir cuaderno</a>
+<p class="sequence-label">Cuaderno 9</p>
+<h2>Sistemas no lineales y linealización</h2>
+<a class="sequence-open" href="Cuaderno_09_sistemas_no_lineales_y_linealizacion.ipynb">Abrir cuaderno</a>
 </li>
 <li class="sequence-notebook">
-<p class="sequence-label">Cuaderno 13</p>
-<h2>Linealización de sistemas no lineales planos</h2>
-<a class="sequence-open" href="Cuaderno_13_linealizacion_de_sistemas_no_lineales_planos.ipynb">Abrir cuaderno</a>
-</li>
-<li class="sequence-notebook">
-<p class="sequence-label">Cuaderno 14</p>
+<p class="sequence-label">Cuaderno 10</p>
 <h2>Modelos poblacionales no lineales</h2>
-<a class="sequence-open" href="Cuaderno_14_modelos_poblacionales_no_lineales.ipynb">Abrir cuaderno</a>
+<a class="sequence-open" href="Cuaderno_10_modelos_poblacionales_no_lineales.ipynb">Abrir cuaderno</a>
 </li>
 <li class="sequence-notebook">
-<p class="sequence-label">Cuaderno 15</p>
-<h2>Sistemas hamiltonianos, disipativos y funciones de Lyapunov</h2>
-<a class="sequence-open" href="Cuaderno_15_hamiltonianos_lyapunov_sindy.ipynb">Abrir cuaderno</a>
+<p class="sequence-label">Cuaderno 11</p>
+<h2>Energía, Lyapunov y bifurcaciones</h2>
+<a class="sequence-open" href="Cuaderno_11_energia_lyapunov_y_bifurcaciones.ipynb">Abrir cuaderno</a>
 </li>
 <li class="sequence-assessment">
 <p class="sequence-label">Entrega 5</p>
@@ -34,9 +29,9 @@ La secuencia presenta cuadernos y evaluaciones en el orden de aprendizaje de la 
 <a class="sequence-open" href="../../../04_Evaluacion_de_resultados/Evaluaciones/Entrega_06_lyapunov_bifurcaciones_rigidez.ipynb">Abrir entrega</a>
 </li>
 <li class="sequence-notebook">
-<p class="sequence-label">Cuaderno 16</p>
+<p class="sequence-label">Cuaderno 12</p>
 <h2>Calibración y validación de modelos dinámicos</h2>
-<a class="sequence-open" href="Cuaderno_16_calibracion_modelos_dinamicos.ipynb">Abrir cuaderno</a>
+<a class="sequence-open" href="Cuaderno_12_calibracion_y_validacion_de_modelos_dinamicos.ipynb">Abrir cuaderno</a>
 </li>
 <li class="sequence-assessment">
 <p class="sequence-label">Entrega 7</p>

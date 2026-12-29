@@ -5,7 +5,7 @@ La visualización debe construir la idea, no decorar la narración. Los siguient
 ## S01 — Una masa no tiene una sola variable de estado
 - **Ancla de voz:** Una masa unida a un resorte se desplaza, se detiene, cruza el equilibrio y quizá vuelve a pasar por él.
 - **Entrada de la acción visual:** «Necesitamos también su velocidad»
-- **Idea visual:** Mostrar la masa y el resorte del Cuaderno 10 (m=1, k=4). La masa pasa por x=0 dos veces: en una va a la derecha y en otra a la izquierda. Congelar ambos instantes y revelar velocidades distintas. Ejes x(t) y v(t) como dos componentes del estado y, al final, el punto (x,v) en el plano de fase.
+- **Idea visual:** Mostrar la masa y el resorte del Cuaderno 7 (m=1, k=4). La masa pasa por x=0 dos veces: en una va a la derecha y en otra a la izquierda. Congelar ambos instantes y revelar velocidades distintas. Ejes x(t) y v(t) como dos componentes del estado y, al final, el punto (x,v) en el plano de fase.
 - **Inferencia matemática:** Para describir el movimiento de segundo orden como sistema de primer orden se necesitan posición y velocidad.
 - **Datos/fórmulas:** Estado X=(x,v); m x″+βx′+kx=0.
 
@@ -33,9 +33,9 @@ La visualización debe construir la idea, no decorar la narración. Los siguient
 ## S05 — Una parte real decide si la espiral entra o sale
 - **Ancla de voz:** Cuando aparecen autovalores complejos conjugados, la parte imaginaria describe la frecuencia de la rotación y la parte real determina si la amplitud crece o decrece.
 - **Entrada de la acción visual:** «la parte real determina si»
-- **Idea visual:** Mostrar el plano complejo. Un par λ=α±iω se mueve horizontalmente al cambiar α y verticalmente al cambiar ω. Con α<0 la espiral entra; con α>0 sale; con α=0 se obtiene un centro. Añadir un panel con una silla (autovalores reales de signo opuesto, por ejemplo diag(1,−2)) usando el simulador de retratos de fase con determinante negativo. Incluir la matriz del Cuaderno 07, [[2,8],[−1,−2]], con λ=±2i, como ejemplo matemático separado del sistema mecánico.
+- **Idea visual:** Mostrar el plano complejo. Un par λ=α±iω se mueve horizontalmente al cambiar α y verticalmente al cambiar ω. Con α<0 la espiral entra; con α>0 sale; con α=0 se obtiene un centro. Añadir un panel con una silla (autovalores reales de signo opuesto, por ejemplo diag(1,−2)) usando el simulador de retratos de fase con determinante negativo. Incluir la matriz del Cuaderno 6, [[2,8],[−1,−2]], con λ=±2i, como ejemplo matemático separado del sistema mecánico.
 - **Inferencia matemática:** La parte real y la parte imaginaria de los autovalores controlan, respectivamente, crecimiento o decaimiento y oscilación; autovalores reales de signo opuesto producen una silla.
-- **Datos/fórmulas:** λ=α±iω; silla: λ1<0<λ2 (det A<0), ejemplo diag(1,−2); Cuaderno 07: A=[[2,8],[−1,−2]], traza 0, det 4, λ=±2i.
+- **Datos/fórmulas:** λ=α±iω; silla: λ1<0<λ2 (det A<0), ejemplo diag(1,−2); Cuaderno 6: A=[[2,8],[−1,−2]], traza 0, det 4, λ=±2i.
 
 ## S06 — Un autovalor repetido no cuenta toda la historia
 - **Ancla de voz:** Si el mismo autovalor aparece dos veces, todavía debemos mirar cuántos vectores propios independientes tiene la matriz.
@@ -47,13 +47,13 @@ La visualización debe construir la idea, no decorar la narración. Los siguient
 ## S07 — La fuerza externa separa transitorio y respuesta forzada
 - **Ancla de voz:** Cuando actúa una fuerza periódica, la solución tiene una parte homogénea que recoge las condiciones iniciales y una respuesta forzada por la entrada.
 - **Entrada de la acción visual:** «Cuando actúa una fuerza periódica»
-- **Idea visual:** Activar F0 cos(Ωt) en la celda interactiva del Cuaderno 10 (m=1, k=4, β=0.5, F0=1, Ω=1.5). Mostrar primero el transitorio y luego la respuesta forzada de amplitud ≈0.525. No afirmar resonancia sin mostrar un barrido de Ω y la respuesta correspondiente. Las trayectorias en el plano x-v se comparan con la gráfica temporal.
+- **Idea visual:** Activar F0 cos(Ωt) en la sección 4 del Cuaderno 7 (m=1, k=4, β=0.5, F0=1, Ω=1.5). Mostrar primero el transitorio y luego la respuesta forzada de amplitud ≈0.525. No afirmar resonancia sin mostrar un barrido de Ω y la respuesta correspondiente. Las trayectorias en el plano x-v se comparan con la gráfica temporal.
 - **Inferencia matemática:** Los autovalores describen la parte libre; la entrada externa añade una respuesta particular.
 - **Datos/fórmulas:** m x″+βx′+kx=F0 cos(Ωt); amplitud estacionaria F0/√((k−mΩ²)²+(βΩ)²)≈0.525 para m=1, k=4, β=0.5, F0=1, Ω=1.5.
 
 ## S08 — Leer el espectro permite anticipar el retrato
-- **Ancla de voz:** En la Entrega tres, en el Cuaderno diez y en los simuladores de retratos de fase y de masa y resorte variarás matrices, condiciones iniciales y parámetros mecánicos.
+- **Ancla de voz:** En la Entrega tres, en el Cuaderno siete y en los simuladores de retratos de fase y de masa y resorte variarás matrices, condiciones iniciales y parámetros mecánicos.
 - **Entrada de la acción visual:** «primero se lee el espectro»
 - **Idea visual:** Cerrar con el flujo modelo → A → autovalores y autovectores → retrato de fase → interpretación física. Dejar en pantalla la matriz de la Entrega 3, [[0,1],[−4,−0.72]], sin resolver y preguntar qué tipo de retrato anticiparía el estudiante.
 - **Inferencia matemática:** El espectro guía la interpretación cualitativa y la elección de condiciones iniciales que conviene explorar.
-- **Datos/fórmulas:** RA3; Entrega 3 (x″+0.72x′+4x=0); Cuaderno 10; simulador_retratos_fase_lineales.html; simulador_masa_resorte.html.
+- **Datos/fórmulas:** RA3; Entrega 3 (x″+0.72x′+4x=0); Cuaderno 7; simulador_retratos_fase_lineales.html; simulador_masa_resorte.html.

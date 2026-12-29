@@ -52,8 +52,8 @@ La visualización debe construir la idea, no decorar la narración. Los siguient
 - **Datos/fórmulas:** Valores singulares de J≈(8.98, 3.93); condición local≈2.28; error estándar≈(0.0021, 0.0009) con σ̂≈0.0081 y (JᵀJ)⁻¹; |θ̂−θ_true|≈(0.8, 1.0) errores estándar.
 
 ## S08 — Calibrar es contrastar el modelo con evidencia nueva
-- **Ancla de voz:** En el Cuaderno dieciséis y en la Entrega siete calibrarás modelos dinámicos y reservarás datos para comprobarlos.
+- **Ancla de voz:** En el Cuaderno doce y en la Entrega siete calibrarás modelos dinámicos y reservarás datos para comprobarlos.
 - **Entrada de la acción visual:** «Un optimizador encuentra una solución»
 - **Idea visual:** Cerrar con la secuencia modelo → parámetros → simulación → residuos → Jacobiano → validación. La última imagen muestra la curva predicha y los puntos reservados, con la pregunta «¿qué evidencia faltaría para confiar?». Si se muestra el simulador de calibración, rotularlo como otro modelo (logístico) validado por extrapolación.
 - **Inferencia matemática:** La confianza en un modelo requiere estructura, identificabilidad, validación e interpretación de incertidumbre.
-- **Datos/fórmulas:** RA6; Cuaderno 16; Entrega 7; simulador_calibracion_dinamica.html (modelo logístico).
+- **Datos/fórmulas:** RA6; Cuaderno 12; Entrega 7; simulador_calibracion_dinamica.html (modelo logístico).

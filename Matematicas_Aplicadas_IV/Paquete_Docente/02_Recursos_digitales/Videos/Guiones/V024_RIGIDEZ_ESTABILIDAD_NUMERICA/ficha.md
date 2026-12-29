@@ -5,7 +5,7 @@
 - **ID curricular:** `VID-MAIV-U2-02`
 - **Resultado de aprendizaje:** RA3
 - **Bloque conceptual:** Rigidez y estabilidad numérica: cuándo cambiar el integrador
-- **Cuadernos:** Cuaderno 11 (estabilidad absoluta, rigidez, A-estabilidad, L-estabilidad y método de líneas)
+- **Cuadernos:** Cuaderno 8 (estabilidad absoluta, rigidez, A-estabilidad, L-estabilidad y método de líneas)
 - **Laboratorio:** Laboratorio 2 — Sistemas lineales, estabilidad y rigidez
 - **Entregas:** Entrega 6 — Lyapunov, bifurcaciones y rigidez
 - **Simuladores:** `simulador_rigidez.html`
@@ -23,4 +23,4 @@ Explicar escalas temporales, estabilidad absoluta, región de estabilidad de Eul
 
 ## Restricción de alcance
 
-El video prepara el trabajo del Cuaderno 11 y de la parte de rigidez de la Entrega 6 y sintetiza un bloque conceptual; no reemplaza cuadernos, entregas ni actividades. No se ha producido voz, animación, animatic ni render.
+El video prepara el trabajo del Cuaderno 8 y de la parte de rigidez de la Entrega 6 y sintetiza un bloque conceptual; no reemplaza cuadernos, entregas ni actividades. No se ha producido voz, animación, animatic ni render.

@@ -2,10 +2,10 @@
 
 ## Materiales primarios
 
-- `03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_07_sistemas_lineales_planos.ipynb` (ejemplo A=[[2,8],[−1,−2]], celda `-015`).
-- `03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_09_estabilidad_de_sistemas_lineales_canonicos.ipynb` (retratos canónicos, celda `-008`).
-- `03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_10_sistemas_masa_resorte.ipynb` (m=1, k=4, β=0.5 por defecto, forzamiento F0 cos(Ωt), celda `-008`).
-- Cuaderno 06 y Cuaderno 08 como contexto de sistemas vectoriales y Euler vectorial.
+- `03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_06_sistemas_lineales_planos_y_estabilidad.ipynb` (ejemplo A=[[2,8],[−1,−2]], sección 2).
+- `03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_06_sistemas_lineales_planos_y_estabilidad.ipynb` (retratos canónicos, sección 3).
+- `03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_07_sistemas_masa_resorte.ipynb` (m=1, k=4, β=0.5 por defecto, forzamiento F0 cos(Ωt), secciones 2 y 4).
+- Cuadernos 5 y 8 como contexto de sistemas vectoriales y Euler vectorial.
 - `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_02_sistemas_lineales_estabilidad_rigidez.ipynb` (suspensión de cuarto de vehículo: valores propios y amortiguamiento; el video no reproduce su caso).
 - `04_Evaluacion_de_resultados/Evaluaciones/Entrega_03_sistemas_lineales_espectro.ipynb` (x″+0.72x′+4x=0).
 - `04_Evaluacion_de_resultados/Evaluaciones/Entrega_04_retratos_fase_Euler_sistemas.ipynb` (Jacobiana y retratos de fase).

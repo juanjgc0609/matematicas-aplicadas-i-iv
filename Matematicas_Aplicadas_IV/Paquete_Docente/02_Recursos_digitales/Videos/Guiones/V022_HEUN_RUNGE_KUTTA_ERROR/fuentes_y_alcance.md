@@ -2,7 +2,7 @@
 
 ## Materiales primarios
 
-- `03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_05_aplicaciones_de_edo_y_metodos_de_orden_superior.ipynb` (métodos, celda `-006`; eventos, celda `-008`; convergencia en y′=−10y, celda `-011`).
+- `03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_04_metodos_de_un_paso_euler_heun_runge_kutta.ipynb` (métodos, sección 2; eventos, sección 4; convergencia en y′=−10y, sección 3).
 - `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_01_EDO_y_metodos_de_orden_superior.ipynb` (órdenes observados de Euler, Heun y RK4 en un paracaidista; el video no reproduce su caso).
 - `04_Evaluacion_de_resultados/Evaluaciones/Entrega_02_Heun_RK4_convergencia.ipynb` (y′=t−y, h=0.2, 0.1 y 0.05; tolerancia 10⁻⁵).
 - `04_Evaluacion_de_resultados/Evaluaciones/Entrega_04_retratos_fase_Euler_sistemas.ipynb` (eventos).

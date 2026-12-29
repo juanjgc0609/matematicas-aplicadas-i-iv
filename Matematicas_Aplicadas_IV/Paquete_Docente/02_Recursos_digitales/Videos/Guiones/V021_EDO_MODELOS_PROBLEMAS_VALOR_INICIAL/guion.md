@@ -4,7 +4,7 @@
 **Unidad:** U1  
 **ID curricular:** `VID-MAIV-U1-01`  
 **Resultado de aprendizaje:** RA1  
-**Cuadernos:** Cuaderno 01 (introducción, problema de valor inicial y explosión de y′=y²); Cuaderno 02 (enfriamiento de Newton, existencia y unicidad); Cuaderno 03 (campos de direcciones); Cuaderno 05 y Cuaderno 06 como puente  
+**Cuadernos:** Cuaderno 1 (modelos de primer orden, enfriamiento de Newton, problema de valor inicial y explosión de y′=y²); Cuaderno 2 (campos de direcciones, existencia y unicidad); Cuaderno 5 como puente hacia los sistemas de primer orden
 **Laboratorio:** Laboratorio 1 — EDO y métodos numéricos de orden superior  
 **Entregas:** Entrega 1 — EDO lineales de primer orden y modelación  
 **Simuladores:** `simulador_modelos_pvi.html`; `simulador_edo_campos.html`  
@@ -63,7 +63,7 @@ La forma del lado derecho codifica el mecanismo: el cambio apunta hacia el equil
 
 **Fidelidad**
 
-La ley de Newton supone ambiente constante, coeficiente constante y temperatura uniforme del componente (Cuaderno 02). El signo de la derivada se deduce de k>0; k no se presenta como una tasa en grados por minuto.
+La ley de Newton supone ambiente constante, coeficiente constante y temperatura uniforme del componente (Cuaderno 1). El signo de la derivada se deduce de k>0; k no se presenta como una tasa en grados por minuto.
 
 ## Escena 3 — Una ecuación diferencial admite muchas trayectorias
 
@@ -85,7 +85,7 @@ Un problema de valor inicial contiene la ley y el estado inicial; ambos son part
 
 **Fidelidad**
 
-La familia de soluciones se muestra como resultado conocido del Cuaderno 02; no se rehace la separación de variables, que pertenece a Matemáticas Aplicadas I. Las curvas se calculan con la fórmula, no se dibujan a mano.
+La familia de soluciones se muestra como resultado conocido del Cuaderno 1; no se rehace la separación de variables, que pertenece a Matemáticas Aplicadas I. Las curvas se calculan con la fórmula, no se dibujan a mano.
 
 ## Escena 4 — El campo de direcciones muestra el comportamiento antes de resolver
 
@@ -107,7 +107,7 @@ El campo permite leer tendencias cualitativas y equilibrios sin calcular una fó
 
 **Fidelidad**
 
-Campo de direcciones como en el Cuaderno 03; las curvas se obtienen integrando el campo y deben ser tangentes a los segmentos. El simulador de campos del curso usa otro modelo (logístico), por lo que no se presenta como la misma figura.
+Campo de direcciones como en el Cuaderno 2; las curvas se obtienen integrando el campo y deben ser tangentes a los segmentos. El simulador de campos del curso usa otro modelo (logístico), por lo que no se presenta como la misma figura.
 
 ## Escena 5 — La misma condición inicial puede tener destinos muy distintos
 
@@ -129,7 +129,7 @@ La existencia puede limitarse a un intervalo maximal; una solución puede explot
 
 **Fidelidad**
 
-El ejemplo y′=y² con y(0)=1 es el del Cuaderno 01 (celda -019). Rotularlo como otro modelo; el componente térmico no explota. El intervalo maximal es (−∞,1).
+El ejemplo y′=y² con y(0)=1 es el del Cuaderno 1 (sección 6). Rotularlo como otro modelo; el componente térmico no explota. El intervalo maximal es (−∞,1).
 
 ## Escena 6 — Existencia y unicidad responden preguntas distintas
 
@@ -151,7 +151,7 @@ Continuidad y condición de Lipschitz local son hipótesis suficientes para exis
 
 **Fidelidad**
 
-Hipótesis suficientes, no necesarias, como en el Cuaderno 02 (celda -009). Para y′=y², f(y)=y² es localmente Lipschitz, de modo que hay unicidad local, pero la solución no se prolonga a t≥1.
+Hipótesis suficientes, no necesarias, como en el Cuaderno 2 (sección 3). Para y′=y², f(y)=y² es localmente Lipschitz, de modo que hay unicidad local, pero la solución no se prolonga a t≥1.
 
 ## Escena 7 — Un modelo también tiene supuestos y límites
 
@@ -195,13 +195,13 @@ El estado debe contener la información suficiente para determinar la evolución
 
 **Fidelidad**
 
-Es un anticipo del bloque de sistemas (Cuaderno 06 y V023); no se presentan ecuaciones de movimiento ni valores numéricos que se usen después.
+Es un anticipo del bloque de sistemas (Cuaderno 5 y V023); no se presentan ecuaciones de movimiento ni valores numéricos que se usen después.
 
 ## Notas de fidelidad y límites
 
 ### Alcance de esta versión
 
-Guion de narración para revisión editorial. Los datos del componente (85 °C, 22 °C, k=0.08 min⁻¹) coinciden con la Entrega 1 para que el estudiante reconozca el problema. El ejemplo de explosión en tiempo finito procede del Cuaderno 01 y se rotula siempre como otro modelo.
+Guion de narración para revisión editorial. Los datos del componente (85 °C, 22 °C, k=0.08 min⁻¹) coinciden con la Entrega 1 para que el estudiante reconozca el problema. El ejemplo de explosión en tiempo finito procede del Cuaderno 1 y se rotula siempre como otro modelo.
 
 ### Materiales y simuladores
 

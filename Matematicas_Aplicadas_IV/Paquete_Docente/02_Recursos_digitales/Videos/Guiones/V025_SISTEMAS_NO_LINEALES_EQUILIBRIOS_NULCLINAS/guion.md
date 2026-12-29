@@ -4,7 +4,7 @@
 **Unidad:** U3  
 **ID curricular:** `VID-MAIV-U3-01`  
 **Resultado de aprendizaje:** RA4  
-**Cuadernos:** Cuaderno 12 (sistemas autónomos y péndulo); Cuaderno 13 (Jacobiana y linealización); Cuaderno 14 (Lotka–Volterra y competencia)  
+**Cuadernos:** Cuaderno 9 (sistemas autónomos, péndulo, jacobiana y linealización); Cuaderno 10 (Lotka–Volterra y competencia)  
 **Laboratorio:** Laboratorio 3 — Equilibrios no lineales y calibración  
 **Entregas:** Entrega 4 — Retratos de fase, Euler vectorial y eventos (depredador–presa con Jacobiana); Entrega 5 — Sistemas no lineales, poblaciones y energía (equilibrios y linealización del péndulo)  
 **Simuladores:** `simulador_no_lineal.html`; `simulador_modelos_poblacionales.html`  
@@ -41,7 +41,7 @@ La interacción acopla las tasas: cada derivada depende del estado de ambas pobl
 
 **Fidelidad**
 
-Descripción cualitativa del modelo de Lotka–Volterra del Cuaderno 14; los contadores no representan datos medidos.
+Descripción cualitativa del modelo de Lotka–Volterra del Cuaderno 10; los contadores no representan datos medidos.
 
 ## Escena 2 — El campo vectorial describe todas las direcciones posibles
 
@@ -63,7 +63,7 @@ El campo asigna una velocidad instantánea a cada estado; las trayectorias integ
 
 **Fidelidad**
 
-El campo se denota G para no confundirlo con la población de depredadores F. Las flechas se calculan con el modelo del Cuaderno 14 y se normalizan solo en longitud.
+El campo se denota G para no confundirlo con la población de depredadores F. Las flechas se calculan con el modelo del Cuaderno 10 y se normalizan solo en longitud.
 
 ## Escena 3 — Las nulclinas separan dónde sube y dónde baja cada población
 
@@ -85,7 +85,7 @@ Una nulclina anula una componente de la velocidad; un equilibrio requiere que am
 
 **Fidelidad**
 
-Parámetros del Cuaderno 14 (celda -004): α=0.1, β=0.00002, δ=0.0001, γ=0.04. Los signos por región se verificaron numéricamente.
+Parámetros del Cuaderno 10 (sección 2): α=0.1, β=0.00002, δ=0.0001, γ=0.04. Los signos por región se verificaron numéricamente.
 
 ## Escena 4 — Los equilibrios son intersecciones simultáneas
 
@@ -129,7 +129,7 @@ La Jacobiana describe el comportamiento de primer orden cerca del equilibrio; lo
 
 **Fidelidad**
 
-El equilibrio de coexistencia no es hiperbólico: la linealización no decide por sí sola entre centro y foco del sistema no lineal. La Jacobiana es la del Cuaderno 14.
+El equilibrio de coexistencia no es hiperbólico: la linealización no decide por sí sola entre centro y foco del sistema no lineal. La Jacobiana es la del Cuaderno 10.
 
 ## Escena 6 — Aquí existe una cantidad que permanece constante
 
@@ -161,11 +161,11 @@ La linealización responde cómo se comportan las trayectorias suficientemente c
 
 **Dirección visual**
 
-Comparar el acercamiento local alrededor del equilibrio con el plano completo. Dibujar una trayectoria cercana y otra que parte lejos; mostrar que la aproximación lineal pierde fidelidad al alejarse. Para los fenómenos globales (separatrices, varios equilibrios) usar como ilustración el modelo de competencia del Cuaderno 14, rotulado «otro sistema». Rótulos «local», «global», «dominio físico» y «supuestos del modelo».
+Comparar el acercamiento local alrededor del equilibrio con el plano completo. Dibujar una trayectoria cercana y otra que parte lejos; mostrar que la aproximación lineal pierde fidelidad al alejarse. Para los fenómenos globales (separatrices, varios equilibrios) usar como ilustración el modelo de competencia del Cuaderno 10, rotulado «otro sistema». Rótulos «local», «global», «dominio físico» y «supuestos del modelo».
 
 **Formulación y datos en pantalla**
 
-`Cuaderno 13: teorema de linealización aplicable bajo hipótesis de hiperbolicidad; en Lotka–Volterra el primer cuadrante es invariante.`
+`Cuaderno 9: teorema de linealización aplicable bajo hipótesis de hiperbolicidad; en Lotka–Volterra el primer cuadrante es invariante.`
 
 **Qué debe comprenderse**
 
@@ -173,13 +173,13 @@ La linealización es una herramienta local; no sustituye el análisis global ni 
 
 **Fidelidad**
 
-En Lotka–Volterra las trayectorias no salen del primer cuadrante; las separatrices y la salida del dominio físico se refieren a otros sistemas no lineales, como el de competencia del Cuaderno 14.
+En Lotka–Volterra las trayectorias no salen del primer cuadrante; las separatrices y la salida del dominio físico se refieren a otros sistemas no lineales, como el de competencia del Cuaderno 10.
 
 ## Escena 8 — Explorar un sistema exige mirar más de una gráfica
 
 **Narración**
 
-En el simulador de sistemas no lineales y en el Cuaderno catorce podrás cambiar condiciones iniciales y parámetros y observar cómo se mueven las nulclinas, los equilibrios y las trayectorias. En el Laboratorio tres estudiarás los equilibrios y una cantidad conservada de un modelo epidémico. El simulador usa otros parámetros y otra escala, pero la misma estructura de nulclinas y equilibrios. La gráfica temporal responde cómo cambia una población; el retrato de fase muestra cómo evoluciona el estado conjunto. Ninguna vista basta por sí sola. La interpretación debe conectar ambas con el modelo, sus hipótesis y el alcance local o global del argumento.
+En el simulador de sistemas no lineales y en el Cuaderno diez podrás cambiar condiciones iniciales y parámetros y observar cómo se mueven las nulclinas, los equilibrios y las trayectorias. En el Laboratorio tres estudiarás los equilibrios y una cantidad conservada de un modelo epidémico. El simulador usa otros parámetros y otra escala, pero la misma estructura de nulclinas y equilibrios. La gráfica temporal responde cómo cambia una población; el retrato de fase muestra cómo evoluciona el estado conjunto. Ninguna vista basta por sí sola. La interpretación debe conectar ambas con el modelo, sus hipótesis y el alcance local o global del argumento.
 
 **Dirección visual**
 
@@ -187,7 +187,7 @@ Montaje de tres vistas sincronizadas: R(t), F(t), retrato de fase y nulclinas, c
 
 **Formulación y datos en pantalla**
 
-`RA4; Cuaderno 14; Entrega 4 y Entrega 5; simulador_no_lineal.html (α=1, β=0.1, δ=0.075, γ=1.5; equilibrio (20,10)); simulador_modelos_poblacionales.html.`
+`RA4; Cuaderno 10; Entrega 4 y Entrega 5; simulador_no_lineal.html (α=1, β=0.1, δ=0.075, γ=1.5; equilibrio (20,10)); simulador_modelos_poblacionales.html.`
 
 **Qué debe comprenderse**
 
@@ -201,11 +201,11 @@ El Laboratorio 3 trabaja equilibrios, Jacobiano y una cantidad conservada en un 
 
 ### Alcance de esta versión
 
-Guion de narración para revisión editorial. El ejemplo de Lotka–Volterra es el del Cuaderno 14. La Entrega 4 trabaja un depredador–presa con crecimiento logístico y Jacobiana, y la Entrega 5 la linealización del péndulo; ninguna usa los parámetros del video.
+Guion de narración para revisión editorial. El ejemplo de Lotka–Volterra es el del Cuaderno 10. La Entrega 4 trabaja un depredador–presa con crecimiento logístico y Jacobiana, y la Entrega 5 la linealización del péndulo; ninguna usa los parámetros del video.
 
 ### Materiales y simuladores
 
-El cierre remite al Cuaderno 14, a los simuladores y al Laboratorio 3 (equilibrios de un modelo SIR). `simulador_no_lineal.html` usa variables x e y, valores por defecto α=1, β=0.1, δ=0.075 y γ=1.5 (equilibrio (20,10)) y β mínimo 0.02, por lo que no reproduce (400,5000). `simulador_modelos_poblacionales.html` también usa otra escala.
+El cierre remite al Cuaderno 10, a los simuladores y al Laboratorio 3 (equilibrios de un modelo SIR). `simulador_no_lineal.html` usa variables x e y, valores por defecto α=1, β=0.1, δ=0.075 y γ=1.5 (equilibrio (20,10)) y β mínimo 0.02, por lo que no reproduce (400,5000). `simulador_modelos_poblacionales.html` también usa otra escala.
 
 ### Notación
 

@@ -4,7 +4,7 @@
 **Unidad:** U3  
 **ID curricular:** `VID-MAIV-U3-03`  
 **Resultado de aprendizaje:** RA6  
-**Cuadernos:** Cuaderno 16 (calibración de dos compartimentos, Jacobiano de residuos, identificabilidad, incertidumbre y validación)  
+**Cuadernos:** Cuaderno 12 (calibración de dos compartimentos, Jacobiano de residuos, identificabilidad, incertidumbre y validación)  
 **Laboratorio:** Laboratorio 3 — Equilibrios no lineales y calibración  
 **Entregas:** Entrega 7 — Calibración, validación e identificabilidad dinámica; proyecto integrado del curso  
 **Simuladores:** `simulador_calibracion_dinamica.html`  
@@ -41,7 +41,7 @@ La calibración invierte el problema: las observaciones se conocen y los paráme
 
 **Fidelidad**
 
-Modelo y condición inicial del Cuaderno 16. Los datos son sintéticos y se rotulan así en pantalla.
+Modelo y condición inicial del Cuaderno 12. Los datos son sintéticos y se rotulan así en pantalla.
 
 ## Escena 2 — Primero construimos el modelo dinámico
 
@@ -63,7 +63,7 @@ Los parámetros deben estar conectados con mecanismos distintos y con estados re
 
 **Fidelidad**
 
-Valores generadores del Cuaderno 16. Las curvas se integran numéricamente; no se dibujan a mano.
+Valores generadores del Cuaderno 12. Las curvas se integran numéricamente; no se dibujan a mano.
 
 ## Escena 3 — El optimizador compara observaciones y predicciones
 
@@ -85,7 +85,7 @@ La calibración minimiza una función de residuos; el mínimo numérico no demue
 
 **Fidelidad**
 
-El Cuaderno 16 usa least_squares de SciPy sobre los residuos apilados de x1 y x2. El costo se dibuja a partir de una malla evaluada con el mismo modelo.
+El Cuaderno 12 usa least_squares de SciPy sobre los residuos apilados de x1 y x2. El costo se dibuja a partir de una malla evaluada con el mismo modelo.
 
 ## Escena 4 — La sensibilidad está en el Jacobiano de residuos
 
@@ -151,7 +151,7 @@ Una partición reservada evalúa el ajuste fuera de los datos usados para calibr
 
 **Fidelidad**
 
-Cifras de la celda -014 del Cuaderno 16 re-ejecutada con SciPy 1.18.1, con la condición inicial impuesta en t=0. Ambos RMSE son del orden de σ, como corresponde a un modelo correcto con ruido gaussiano.
+Cifras de las secciones 2 y 3 del Cuaderno 12 re-ejecutadas con SciPy 1.18.1, con la condición inicial impuesta en t=0. Ambos RMSE son del orden de σ, como corresponde a un modelo correcto con ruido gaussiano.
 
 ## Escena 7 — Un ajuste pequeño todavía necesita incertidumbre y diagnóstico
 
@@ -173,13 +173,13 @@ La calibración debe acompañarse de sensibilidad, residuos, hipótesis de ruido
 
 **Fidelidad**
 
-Valores singulares y condición de la celda -014 del Cuaderno 16 re-ejecutada; dependen de la escala de los parámetros y de esta realización. Los errores estándar son la aproximación lineal σ̂²(JᵀJ)⁻¹ y suponen ruido independiente y homocedástico.
+Valores singulares y condición de las secciones 2 y 3 del Cuaderno 12 re-ejecutadas; dependen de la escala de los parámetros y de esta realización. Los errores estándar son la aproximación lineal σ̂²(JᵀJ)⁻¹ y suponen ruido independiente y homocedástico.
 
 ## Escena 8 — Calibrar es contrastar el modelo con evidencia nueva
 
 **Narración**
 
-En el Cuaderno dieciséis y en la Entrega siete calibrarás modelos dinámicos y reservarás datos para comprobarlos. En el Laboratorio tres calibrarás un modelo epidémico con datos de casos y comprobarás cuándo sus parámetros se pueden identificar. La pregunta final no es solo qué parámetros minimizan el costo. Es si los datos permiten identificarlos, si los residuos respaldan el modelo y si la predicción se mantiene en observaciones que no participaron en el ajuste. Un optimizador encuentra una solución al problema que escribimos; no decide si escribimos el problema correcto.
+En el Cuaderno doce y en la Entrega siete calibrarás modelos dinámicos y reservarás datos para comprobarlos. En el Laboratorio tres calibrarás un modelo epidémico con datos de casos y comprobarás cuándo sus parámetros se pueden identificar. La pregunta final no es solo qué parámetros minimizan el costo. Es si los datos permiten identificarlos, si los residuos respaldan el modelo y si la predicción se mantiene en observaciones que no participaron en el ajuste. Un optimizador encuentra una solución al problema que escribimos; no decide si escribimos el problema correcto.
 
 **Dirección visual**
 
@@ -187,7 +187,7 @@ Cerrar con la secuencia modelo → parámetros → simulación → residuos → 
 
 **Formulación y datos en pantalla**
 
-`RA6; Cuaderno 16; Entrega 7; simulador_calibracion_dinamica.html (modelo logístico).`
+`RA6; Cuaderno 12; Entrega 7; simulador_calibracion_dinamica.html (modelo logístico).`
 
 **Qué debe comprenderse**
 
@@ -195,17 +195,17 @@ La confianza en un modelo requiere estructura, identificabilidad, validación e 
 
 **Fidelidad**
 
-El Laboratorio 3 calibra un modelo SIR con datos de casos y estudia la identificabilidad de β y γ; el cierre remite al Cuaderno 16, a la Entrega 7 y al laboratorio. La Entrega 7 del estudiante trabaja y′=−ky con observación z=cAe^(−kt), no el modelo de dos compartimentos.
+El Laboratorio 3 calibra un modelo SIR con datos de casos y estudia la identificabilidad de β y γ; el cierre remite al Cuaderno 12, a la Entrega 7 y al laboratorio. La Entrega 7 del estudiante trabaja y′=−ky con observación z=cAe^(−kt), no el modelo de dos compartimentos.
 
 ## Notas de fidelidad y límites
 
 ### Alcance de esta versión
 
-Guion de narración para revisión editorial. Las cifras de ajuste corresponden al Cuaderno 16 con la condición inicial impuesta en t=0; la versión anterior del cuaderno integraba desde el primer tiempo de entrenamiento (t=0.2), lo que sesgaba k12 y elevaba el RMSE a unas 2.5 veces σ.
+Guion de narración para revisión editorial. Las cifras de ajuste corresponden al Cuaderno 12 con la condición inicial impuesta en t=0; la versión anterior del cuaderno integraba desde el primer tiempo de entrenamiento (t=0.2), lo que sesgaba k12 y elevaba el RMSE a unas 2.5 veces σ.
 
 ### Materiales y simuladores
 
-El Laboratorio 3 calibra un modelo SIR con datos de casos y estudia la identificabilidad de β y γ; el cierre remite al Cuaderno 16, a la Entrega 7 y al laboratorio. `simulador_calibracion_dinamica.html` calibra un modelo logístico (r, K) y valida por extrapolación en t=8 y t=9; no contiene el modelo de dos compartimentos y se presenta como otro modelo.
+El Laboratorio 3 calibra un modelo SIR con datos de casos y estudia la identificabilidad de β y γ; el cierre remite al Cuaderno 12, a la Entrega 7 y al laboratorio. `simulador_calibracion_dinamica.html` calibra un modelo logístico (r, K) y valida por extrapolación en t=8 y t=9; no contiene el modelo de dos compartimentos y se presenta como otro modelo.
 
 ### Notas de locución
 

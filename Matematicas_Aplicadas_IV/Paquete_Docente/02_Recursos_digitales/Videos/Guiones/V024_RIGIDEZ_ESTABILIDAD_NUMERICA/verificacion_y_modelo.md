@@ -1,6 +1,6 @@
 # Verificación de estabilidad — V024
 
-Cálculos reproducibles en `verificacion_numerica/verificar_guiones_IV.py` (en la carpeta de guiones del curso) (SciPy 1.18.1, NumPy 2.5.3, SymPy 1.14.0). Cuaderno de origen: `03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_11_estabilidad_rigidez_bdf_radau.ipynb`.
+Cálculos reproducibles en `verificacion_numerica/verificar_guiones_IV.py` (en la carpeta de guiones del curso) (SciPy 1.18.1, NumPy 2.5.3, SymPy 1.14.0). Cuaderno de origen: `03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_08_metodos_numericos_sistemas_estabilidad_rigidez.ipynb`.
 
 ## Problema rígido (Escenas 1 y 2)
 
@@ -16,7 +16,7 @@ Cálculos reproducibles en `verificacion_numerica/verificar_guiones_IV.py` (en l
 
 ## Comparación de integradores (Escena 5)
 
-Cuaderno 11, celdas `-006` y `-013`, `rtol=1e−6`, `atol=1e−8`, intervalo `[0,1]`, SciPy 1.18.1:
+Cuaderno 8, sección 3, `rtol=1e−6`, `atol=1e−8`, intervalo `[0,1]`, SciPy 1.18.1:
 
 | Método | Pasos | Evaluaciones | Jacobianos | LU | Error máximo (600 puntos) |
 |---|---:|---:|---:|---:|---:|
@@ -24,7 +24,7 @@ Cuaderno 11, celdas `-006` y `-013`, `rtol=1e−6`, `atol=1e−8`, intervalo `[0
 | Radau | 54 | 398 | 3 | 46 | 1.53e−5 |
 | BDF | 113 | 240 | 4 | 28 | 1.05e−6 |
 
-La celda `-006` imprime `len(sol.t)` (nodos), que es el número de pasos más uno (379, 55 y 114). Los conteos cambian con la versión y las tolerancias.
+La sección 3 del Cuaderno 8 imprime el número de pasos, `len(sol.t)−1`. Los conteos cambian con la versión y las tolerancias.
 
 ## Método de líneas (Escena 7)
 

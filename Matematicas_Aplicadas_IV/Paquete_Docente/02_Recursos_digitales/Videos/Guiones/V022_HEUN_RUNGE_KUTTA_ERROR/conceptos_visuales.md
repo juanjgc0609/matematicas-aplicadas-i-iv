@@ -47,13 +47,13 @@ La visualización debe construir la idea, no decorar la narración. Los siguient
 ## S07 — A veces conviene dejar que el método elija el paso
 - **Ancla de voz:** Un paso muy pequeño puede ser costoso; uno muy grande puede perder cambios importantes.
 - **Entrada de la acción visual:** «ajustan el tamaño del paso según»
-- **Idea visual:** Mostrar una malla densa en una zona de cambio rápido y una malla más abierta donde la curva es suave, con el ejemplo del Cuaderno 05 (y′=−2y+sin 3t, y(0)=1). Aparece un evento como línea horizontal y=0.5 y el punto donde la trayectoria lo cruza (t≈0.855). Panel lateral con rtol=1e−7 y atol=1e−9; no presentar esos valores como error global certificado.
+- **Idea visual:** Mostrar una malla densa en una zona de cambio rápido y una malla más abierta donde la curva es suave, con el ejemplo del Cuaderno 4 (y′=−2y+sin 3t, y(0)=1). Aparece un evento como línea horizontal y=0.5 y el punto donde la trayectoria lo cruza (t≈0.855). Panel lateral con rtol=1e−7 y atol=1e−9; no presentar esos valores como error global certificado.
 - **Inferencia matemática:** El control adaptativo distribuye el esfuerzo de cómputo donde el estimador local lo necesita.
-- **Datos/fórmulas:** Cuaderno 05: solve_ivp con rtol=1e−7, atol=1e−9 y evento y=0.5 (t≈0.855, celda -008); Entrega 4 para eventos; no prometer cota global automática.
+- **Datos/fórmulas:** Cuaderno 4: solve_ivp con rtol=1e−7, atol=1e−9 y evento y=0.5 (t≈0.855, sección 4); Entrega 4 para eventos; no prometer cota global automática.
 
 ## S08 — Elegir un método es justificar una decisión
-- **Ancla de voz:** En el Cuaderno cinco y en la Entrega dos compararás métodos con una misma ecuación y observarás cómo cambia el error al refinar el paso.
+- **Ancla de voz:** En el Cuaderno cuatro y en la Entrega dos compararás métodos con una misma ecuación y observarás cómo cambia el error al refinar el paso.
 - **Entrada de la acción visual:** «La decisión no se reduce a»
 - **Idea visual:** Volver a las dos curvas del comienzo. Presentar una ficha de decisión con precisión, costo (evaluaciones de f: Heun 2 por paso, RK4 4 por paso), regularidad y eventos. Mostrar brevemente el simulador de Heun y RK4 con k=2 y n=6. Cerrar sobre una trayectoria y la pregunta: «¿qué evidencia te haría reducir el paso?»
 - **Inferencia matemática:** La selección del integrador debe justificarse por error, costo y características del problema.
-- **Datos/fórmulas:** RA2; Cuaderno 05; Entrega 2 (y′=t−y, h=0.2, 0.1, 0.05; tolerancia 10⁻⁵); simulador_heun_rk4.html con k=2, n=6.
+- **Datos/fórmulas:** RA2; Cuaderno 4; Entrega 2 (y′=t−y, h=0.2, 0.1, 0.05; tolerancia 10⁻⁵); simulador_heun_rk4.html con k=2, n=6.

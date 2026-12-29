@@ -4,7 +4,7 @@
 **Unidad:** U2  
 **ID curricular:** `VID-MAIV-U2-02`  
 **Resultado de aprendizaje:** RA3  
-**Cuadernos:** Cuaderno 11 (estabilidad absoluta, rigidez, A-estabilidad, L-estabilidad y método de líneas)  
+**Cuadernos:** Cuaderno 8 (estabilidad absoluta, rigidez, A-estabilidad, L-estabilidad y método de líneas)  
 **Laboratorio:** Laboratorio 2 — Sistemas lineales, estabilidad y rigidez  
 **Entregas:** Entrega 6 — Lyapunov, bifurcaciones y rigidez  
 **Simuladores:** `simulador_rigidez.html`  
@@ -41,7 +41,7 @@ La rigidez aparece cuando coexisten escalas temporales muy distintas y la estabi
 
 **Fidelidad**
 
-Problema del Cuaderno 11 y de la Entrega 6. La inestabilidad de un método explícito no depende de resolver el transitorio: el autovalor −1000 está presente en todo el intervalo.
+Problema del Cuaderno 8 y de la Entrega 6. La inestabilidad de un método explícito no depende de resolver el transitorio: el autovalor −1000 está presente en todo el intervalo.
 
 ## Escena 2 — Dos escalas temporales compiten
 
@@ -117,11 +117,11 @@ Los métodos implícitos calculan el nuevo estado a partir de una relación que 
 
 **Dirección visual**
 
-Mostrar RK45, Radau y BDF sobre la misma solución exacta en [0,1]. Al lado, contadores de pasos, evaluaciones, Jacobianos y factorizaciones LU con los valores del Cuaderno 11. No destacar un método como ganador universal; la tabla se recalcula al ejecutar el cuaderno con tolerancias declaradas.
+Mostrar RK45, Radau y BDF sobre la misma solución exacta en [0,1]. Al lado, contadores de pasos, evaluaciones, Jacobianos y factorizaciones LU con los valores del Cuaderno 8. No destacar un método como ganador universal; la tabla se recalcula al ejecutar el cuaderno con tolerancias declaradas.
 
 **Formulación y datos en pantalla**
 
-`Cuaderno 11, rtol=1e−6, atol=1e−8, SciPy 1.18.1: RK45 378 pasos, 2270 evaluaciones; Radau 54 pasos, 398 evaluaciones, 3 Jacobianos, 46 LU; BDF 113 pasos, 240 evaluaciones, 4 Jacobianos, 28 LU.`
+`Cuaderno 8, rtol=1e−6, atol=1e−8, SciPy 1.18.1: RK45 378 pasos, 2270 evaluaciones; Radau 54 pasos, 398 evaluaciones, 3 Jacobianos, 46 LU; BDF 113 pasos, 240 evaluaciones, 4 Jacobianos, 28 LU.`
 
 **Qué debe comprenderse**
 
@@ -161,7 +161,7 @@ Una ecuación de difusión en el espacio puede transformarse en un gran sistema 
 
 **Dirección visual**
 
-Mostrar una barra de difusión sobre una malla gruesa y otra refinada (N=10 y N=80 nodos interiores). Al refinar Δx, aparecen modos espaciales con tasas más negativas: λ_min≈−474 y λ_min≈−26 234, mientras el autovalor de menor magnitud se acerca a −π²≈−9.87. Visualizar la escala de autovalores creciendo como Δx⁻². Rotular este bloque como extensión del método de líneas del Cuaderno 11, no como objetivo central.
+Mostrar una barra de difusión sobre una malla gruesa y otra refinada (N=10 y N=80 nodos interiores). Al refinar Δx, aparecen modos espaciales con tasas más negativas: λ_min≈−474 y λ_min≈−26 234, mientras el autovalor de menor magnitud se acerca a −π²≈−9.87. Visualizar la escala de autovalores creciendo como Δx⁻². Rotular este bloque como extensión del método de líneas del Cuaderno 8, no como objetivo central.
 
 **Formulación y datos en pantalla**
 
@@ -173,13 +173,13 @@ El método de líneas convierte la difusión en un sistema rígido cuya escala t
 
 **Fidelidad**
 
-La cota h≤Δx²/2 es la de Euler explícito sobre el eje real; el Cuaderno 11 (celda -010) usa N=30 y compara RK45 con Radau. Es una extensión, no el objetivo central del episodio.
+La cota h≤Δx²/2 es la de Euler explícito sobre el eje real; el Cuaderno 8 (sección 4) calcula los autovalores con N=10 y N=80 y compara Euler explícito, Euler implícito y Crank–Nicolson con N=80. Es una extensión, no el objetivo central del episodio.
 
 ## Escena 8 — Elegir el integrador exige mirar el problema y el error
 
 **Narración**
 
-En el Cuaderno once compararás un método explícito y dos métodos rígidos con tolerancias declaradas, y en la Entrega seis contrastarás Euler explícito e implícito con dos pasos distintos. En el Laboratorio dos contarás pasos y evaluaciones de varios integradores en un problema químico rígido. El número de pasos no es el error; el número de evaluaciones no es la precisión; y una solución que parece suave puede ocultar una dinámica rápida. La decisión debe combinar estabilidad, error medido, tolerancias, costo y el horizonte físico de interés. Solo entonces tiene sentido cambiar de integrador.
+En el Cuaderno ocho compararás un método explícito y dos métodos rígidos con tolerancias declaradas, y en la Entrega seis contrastarás Euler explícito e implícito con dos pasos distintos. En el Laboratorio dos contarás pasos y evaluaciones de varios integradores en un problema químico rígido. El número de pasos no es el error; el número de evaluaciones no es la precisión; y una solución que parece suave puede ocultar una dinámica rápida. La decisión debe combinar estabilidad, error medido, tolerancias, costo y el horizonte físico de interés. Solo entonces tiene sentido cambiar de integrador.
 
 **Dirección visual**
 
@@ -187,7 +187,7 @@ Cerrar con una matriz de decisión: «escalas», «estabilidad», «error», «c
 
 **Formulación y datos en pantalla**
 
-`RA3; Cuaderno 11; Entrega 6 (Euler explícito e implícito, h=0.01 y 0.001); simulador_rigidez.html (u′=−u, v′=−λv).`
+`RA3; Cuaderno 8; Entrega 6 (Euler explícito e implícito, h=0.01 y 0.001); simulador_rigidez.html (u′=−u, v′=−λv).`
 
 **Qué debe comprenderse**
 
@@ -195,17 +195,17 @@ La elección del integrador es una decisión basada en estabilidad, precisión, 
 
 **Fidelidad**
 
-El Laboratorio 2 compara RK45, Radau, BDF y LSODA en el problema de Robertson, no en el del video; el cierre remite al Cuaderno 11, a la Entrega 6 y al laboratorio. El simulador usa u′=−u, v′=−λv con λ entre 3 y 80 y solo Euler explícito e implícito: es un análogo, no el problema con λ=−1000.
+El Laboratorio 2 compara RK45, Radau, BDF y LSODA en el problema de Robertson, no en el del video; el cierre remite al Cuaderno 8, a la Entrega 6 y al laboratorio. El simulador usa u′=−u, v′=−λv con λ entre 3 y 80 y solo Euler explícito e implícito: es un análogo, no el problema con λ=−1000.
 
 ## Notas de fidelidad y límites
 
 ### Alcance de esta versión
 
-Guion de narración para revisión editorial. El problema rígido es el mismo del Cuaderno 11 y de la Entrega 6; los conteos de integradores se reportan con la versión de SciPy usada.
+Guion de narración para revisión editorial. El problema rígido es el mismo del Cuaderno 8 y de la Entrega 6; los conteos de integradores se reportan con la versión de SciPy usada.
 
 ### Materiales y simuladores
 
-El cierre remite al Cuaderno 11, a la Entrega 6 y al Laboratorio 2 (rigidez en el problema de Robertson). `simulador_rigidez.html` es un análogo de dos escalas (u′=−u, v′=−λv, λ entre 3 y 80, h entre 0.005 y 0.25) con Euler explícito e implícito; no reproduce λ=−1000, el término cos t ni RK45, Radau o BDF.
+El cierre remite al Cuaderno 8, a la Entrega 6 y al Laboratorio 2 (rigidez en el problema de Robertson). `simulador_rigidez.html` es un análogo de dos escalas (u′=−u, v′=−λv, λ entre 3 y 80, h entre 0.005 y 0.25) con Euler explícito e implícito; no reproduce λ=−1000, el término cos t ni RK45, Radau o BDF.
 
 ### Notas de locución
 
