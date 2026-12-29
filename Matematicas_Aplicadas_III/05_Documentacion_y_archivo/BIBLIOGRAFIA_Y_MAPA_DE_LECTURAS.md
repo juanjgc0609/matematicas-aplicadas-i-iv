@@ -29,9 +29,9 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 
 **Cuaderno 1. Sistemas lineales y matrices**
 
-**Lectura principal.** Salgado y Wise, caps. 3–4
+**Lectura principal.** Boyd, S. y Vandenberghe, L. (2018). *Introduction to Applied Linear Algebra*. Cambridge University Press, capítulos 8 y 11.
 
-**Lectura complementaria.** Trefethen y Bau, caps. 20–23
+**Complemento.** Trefethen, L. N. y Bau, D. (1997). *Numerical Linear Algebra*. SIAM, lecciones 12, 20 a 23. Higham, N. J. (2002). *Accuracy and Stability of Numerical Algorithms* (2.ª ed.). SIAM, capítulos 1 y 12.
 ::::
 
 ::::{div}
@@ -39,9 +39,9 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 
 **Cuaderno 2. Independencia lineal y subespacios fundamentales**
 
-**Lectura principal.** Boyd y Vandenberghe, cap. 5
+**Lectura principal.** Strang, G. (2016). *Introduction to Linear Algebra* (5.ª ed.). Wellesley-Cambridge Press, capítulos 3 y 4.
 
-**Lectura complementaria.** Deisenroth et al., cap. 2
+**Complemento.** Strang, G. (1993). The fundamental theorem of linear algebra. *The American Mathematical Monthly*, 100(9), 848–855. Strang, G. (2007). *Computational Science and Engineering*. Wellesley-Cambridge Press, capítulo 2.
 ::::
 
 ::::{div}
@@ -49,9 +49,9 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 
 **Cuaderno 3. Ortogonalidad, proyecciones y factorización QR**
 
-**Lectura principal.** Trefethen y Bau, caps. 2, 6–10
+**Lectura principal.** Trefethen, L. N. y Bau, D. (1997). *Numerical Linear Algebra*. SIAM, lecciones 2 y 6 a 10.
 
-**Lectura complementaria.** Deisenroth et al., §§3.4–3.8
+**Complemento.** Strang, G. (2016). *Introduction to Linear Algebra* (5.ª ed.). Wellesley-Cambridge Press, capítulo 4. Trefethen, L. N. (2019). *Approximation Theory and Approximation Practice* (ed. extendida). SIAM, capítulos 2 a 4.
 ::::
 
 ::::{div}
@@ -59,9 +59,9 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 
 **Cuaderno 4. Mínimos cuadrados y proyecciones**
 
-**Lectura principal.** Boyd y Vandenberghe, cap. 12
+**Lectura principal.** Trefethen, L. N. y Bau, D. (1997). *Numerical Linear Algebra*. SIAM, lecciones 11, 18 y 19.
 
-**Lectura complementaria.** Salgado y Wise, cap. 5
+**Complemento.** Boyd, S. y Vandenberghe, L. (2018). *Introduction to Applied Linear Algebra*. Cambridge University Press, capítulos 12 a 16. Björck, Å. (1996). *Numerical Methods for Least Squares Problems*. SIAM, capítulos 1 y 2.
 ::::
 
 ::::{div}
@@ -69,9 +69,9 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 
 **Cuaderno 5. Ajuste de datos y validación**
 
-**Lectura principal.** Boyd y Vandenberghe, cap. 13
+**Lectura principal.** Boyd, S. y Vandenberghe, L. (2018). *Introduction to Applied Linear Algebra*. Cambridge University Press, capítulos 13 y 14.
 
-**Lectura complementaria.** Trefethen y Bau, caps. 11, 18–19
+**Complemento.** James, G., Witten, D., Hastie, T. y Tibshirani, R. (2021). *An Introduction to Statistical Learning* (2.ª ed.). Springer, capítulos 2, 3, 5 y 7.
 ::::
 
 ::::{div}
@@ -79,19 +79,19 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 
 **Cuaderno 6. Valores propios y diagonalización**
 
-**Lectura principal.** Salgado y Wise, cap. 8
+**Lectura principal.** Strang, G. (2016). *Introduction to Linear Algebra* (5.ª ed.). Wellesley-Cambridge Press, capítulo 6.
 
-**Lectura complementaria.** Trefethen y Bau, caps. 24–30
+**Complemento.** Boyd, S. y Vandenberghe, L. (2018). *Introduction to Applied Linear Algebra*. Cambridge University Press, capítulo 9. Chopra, A. K. (2017). *Dynamics of Structures* (5.ª ed.). Pearson, capítulo 10. Caswell, H. (2001). *Matrix Population Models* (2.ª ed.). Sinauer, capítulos 2 y 4.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 7. Diagonalización ortogonal y descomposición SVD**
+**Cuaderno 7. Diagonalización ortogonal y descomposición en valores singulares**
 
-**Lectura principal.** Salgado y Wise, cap. 2
+**Lectura principal.** Strang, G. (2016). *Introduction to Linear Algebra* (5.ª ed.). Wellesley-Cambridge Press, capítulos 6 y 7.
 
-**Lectura complementaria.** Trefethen y Bau, caps. 4–5 y 31
+**Complemento.** Trefethen, L. N. y Bau, D. (1997). *Numerical Linear Algebra*. SIAM, lecciones 4 y 5. Beer, F. P., Johnston, E. R., DeWolf, J. T. y Mazurek, D. F. (2020). *Mechanics of Materials* (8.ª ed.). McGraw-Hill, capítulo 7.
 ::::
 
 ::::{div}
@@ -99,9 +99,9 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 
 **Cuaderno 8. Métodos numéricos espectrales y discos de Gershgorin**
 
-**Lectura principal.** Salgado y Wise, cap. 8
+**Lectura principal.** Trefethen, L. N. y Bau, D. (1997). *Numerical Linear Algebra*. SIAM, lecciones 24 a 29.
 
-**Lectura complementaria.** Trefethen y Bau, caps. 24–30
+**Complemento.** Golub, G. H. y Van Loan, C. F. (2013). *Matrix Computations* (4.ª ed.). Johns Hopkins University Press, capítulos 7, 8 y 10. Langville, A. N. y Meyer, C. D. (2006). *Google's PageRank and Beyond*. Princeton University Press, capítulos 4 y 6.
 ::::
 
 ::::{div}
@@ -109,9 +109,9 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 
 **Cuaderno 9. Problemas inversos y regularización**
 
-**Lectura principal.** Hansen, caps. 1–7
+**Lectura principal.** Hansen, P. C. (2010). *Discrete Inverse Problems: Insight and Algorithms*. SIAM, capítulos 2 a 5.
 
-**Lectura complementaria.** Trefethen y Bau, caps. 12 y 18–19
+**Complemento.** Trefethen, L. N. y Bau, D. (1997). *Numerical Linear Algebra*. SIAM, lecciones 23 y 38. Hansen, P. C., Nagy, J. G. y O'Leary, D. P. (2006). *Deblurring Images: Matrices, Spectra, and Filtering*. SIAM, capítulos 1, 4 y 5.
 ::::
 
 ::::{div}
@@ -119,32 +119,30 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 
 **Cuaderno 10. Mínimos cuadrados no lineales: Gauss–Newton y Levenberg–Marquardt**
 
-**Lectura principal.** Nocedal y Wright, cap. 10
+**Lectura principal.** Nocedal, J. y Wright, S. J. (2006). *Numerical Optimization* (2.ª ed.). Springer, capítulo 10.
 
-**Lectura complementaria.** Boyd y Vandenberghe, cap. 19
+**Complemento.** Aster, R. C., Borchers, B. y Thurber, C. H. (2018). *Parameter Estimation and Inverse Problems* (3.ª ed.). Elsevier, capítulo 9. Chernov, N. (2010). *Circular and Linear Regression: Fitting Circles and Lines by Least Squares*. CRC Press, capítulos 4 y 5.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 11. PCA, covarianza y validación**
+**Cuaderno 11. Análisis de componentes principales, covarianza y validación**
 
-**Lectura principal.** Jolliffe y Cadima (2016)
+**Lectura principal.** Jolliffe, I. T. y Cadima, J. (2016). Principal component analysis: a review and recent developments. *Philosophical Transactions of the Royal Society A*, 374(2065), 20150202.
 
-**Lectura complementaria.** Salgado y Wise, cap. 2
+**Complemento.** James, G., Witten, D., Hastie, T. y Tibshirani, R. (2021). *An Introduction to Statistical Learning* (2.ª ed.). Springer, capítulo 12. MacGregor, J. F. y Kourti, T. (1995). Statistical process control of multivariate processes. *Control Engineering Practice*, 3(3), 403–414.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 12. Campos vectoriales e integrales de línea y superficie**
+**Cuaderno 12. Campos vectoriales e integrales de línea y de superficie**
 
-**Lectura principal.** Marsden y Tromba, caps. 4, 7–8
+**Lectura principal.** Marsden, J. E. y Tromba, A. J. (2012). *Vector Calculus* (6.ª ed.). W. H. Freeman, capítulos 7 y 8.
 
-**Lectura complementaria.** Lax y Terrell, caps. 8–9
+**Complemento.** Lax, P. D. y Terrell, M. S. (2017). *Multivariable Calculus with Applications*. Springer, capítulos 8 y 9. Schey, H. M. (2005). *Div, Grad, Curl, and All That* (4.ª ed.). W. W. Norton, capítulos 2 a 4.
 ::::
-
-
 
 ## Referentes curriculares y de implementación
 
