@@ -31,6 +31,6 @@ La secuencia presenta cuadernos y evaluaciones en el orden de aprendizaje de la 
 <li class="sequence-assessment">
 <p class="sequence-label">Entrega 4</p>
 <h2>Retratos de fase, Euler vectorial y eventos</h2>
-<a class="sequence-open" href="../../../04_Evaluacion_de_resultados/Evaluaciones/Entrega_04_retratos_fase_Euler_sistemas.ipynb">Abrir entrega</a>
+<a class="sequence-open" href="../../../04_Evaluacion_de_resultados/Evaluaciones/Entrega_04_oscilaciones_rigidez.ipynb">Abrir entrega</a>
 </li>
 </ol>

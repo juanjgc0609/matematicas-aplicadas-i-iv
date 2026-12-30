@@ -6,8 +6,8 @@
 - `03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_09_sistemas_no_lineales_y_linealizacion.ipynb` (jacobiana como aproximación local, sección 3).
 - `03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_09_sistemas_no_lineales_y_linealizacion.ipynb` (sistemas autónomos, sección 1).
 - `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_03_equilibrios_no_lineales_calibracion.ipynb` (equilibrios, Jacobiano y cantidad conservada de un modelo SIR; el video no reproduce su caso).
-- `04_Evaluacion_de_resultados/Evaluaciones/Entrega_04_retratos_fase_Euler_sistemas.ipynb` (x′=x(1−x)−0.4xy, y′=0.3xy−0.2y).
-- `04_Evaluacion_de_resultados/Evaluaciones/Entrega_05_no_linealidad_energia.ipynb` (péndulo: equilibrios y linealización).
+- `04_Evaluacion_de_resultados/Evaluaciones/Entrega_04_oscilaciones_rigidez.ipynb` (x′=x(1−x)−0.4xy, y′=0.3xy−0.2y).
+- `04_Evaluacion_de_resultados/Evaluaciones/Entrega_05_sistemas_no_lineales_poblaciones.ipynb` (péndulo: equilibrios y linealización).
 - `02_Recursos_digitales/Simuladores_y_herramientas/simulador_no_lineal.html` (Lotka–Volterra en otra escala: α=1, β=0.1, δ=0.075, γ=1.5; β mínimo 0.02).
 - `02_Recursos_digitales/Simuladores_y_herramientas/simulador_modelos_poblacionales.html` (depredador–presa con invariante, otra escala).
 - Resultado de aprendizaje: RA4.

@@ -122,7 +122,7 @@ Factor integrante, respuesta forzada y problema de valor inicial.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 3. Ecuaciones lineales de primer orden. Entrega 1: EDO lineales y modelación.
+**Trabajo académico.** Cuaderno 3. Ecuaciones lineales de primer orden. Entrega 1: modelos de primer orden, existencia y ecuaciones lineales.
 :::::
 
 
@@ -153,7 +153,7 @@ Heun, Runge–Kutta de cuarto orden, error y convergencia.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 4. Métodos de un paso. Entrega 2: Heun, RK4, error y convergencia · Colab 1 · 10 %.
+**Trabajo académico.** Cuaderno 4. Métodos de un paso. Entrega 2: métodos de un paso, orden y control del error · Colab 1 · 10 %.
 :::::
 
 
@@ -215,7 +215,7 @@ Nodos, sillas, focos y centros en el plano de fase.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 6. Sistemas lineales planos. Entrega 3: sistemas lineales y espectro.
+**Trabajo académico.** Cuaderno 6. Sistemas lineales planos. Entrega 3: sistemas lineales, espectro y retratos de fase.
 :::::
 
 
@@ -339,7 +339,7 @@ Euler implícito, BDF y Radau; costo y elección del integrador.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 8. Rigidez y métodos implícitos. Entrega 4: retratos de fase, Euler y eventos · Colab 2 · 10 %.
+**Trabajo académico.** Cuaderno 8. Rigidez y métodos implícitos. Entrega 4: oscilaciones, estabilidad numérica y rigidez · Colab 2 · 10 %.
 :::::
 
 
@@ -463,7 +463,7 @@ Lyapunov, integradores geométricos y estabilidad no lineal.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 11. Energía y funciones de Lyapunov. Entrega 5: sistemas no lineales, poblaciones y energía.
+**Trabajo académico.** Cuaderno 11. Energía y funciones de Lyapunov. Entrega 5: sistemas no lineales y modelos poblacionales.
 :::::
 
 
@@ -494,7 +494,7 @@ Bifurcaciones y comparación de modelos dinámicos.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 11. Bifurcaciones. Entrega 6: Lyapunov, bifurcaciones y rigidez.
+**Trabajo académico.** Cuaderno 11. Bifurcaciones. Entrega 6: energía, Lyapunov y bifurcaciones.
 :::::
 
 
@@ -525,7 +525,7 @@ Validación, sensibilidad e incertidumbre de predicción.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 12. Calibración y validación. Entrega 7: calibración, validación e identificabilidad · Colab 3 · 10 %.
+**Trabajo académico.** Cuaderno 12. Calibración y validación. Entrega 7: calibración y validación de modelos dinámicos · Colab 3 · 10 %.
 :::::
 
 
@@ -664,9 +664,9 @@ La evaluación conserva la ponderación oficial del syllabus. Las entregas se re
 
 ### Unidad 1. EDO de primer orden y problemas de valor inicial
 
-- Entrega 1. EDO lineales de primer orden y modelación
+- Entrega 1. Modelos de primer orden, existencia y ecuaciones lineales
 
-- Entrega 2. Heun, RK4, error y convergencia
+- Entrega 2. Métodos de un paso, orden y control del error
 ::::
 
 ::::{div}
@@ -674,9 +674,9 @@ La evaluación conserva la ponderación oficial del syllabus. Las entregas se re
 
 ### Unidad 2. Sistemas lineales y métodos numéricos
 
-- Entrega 3. Sistemas lineales, espectro y exponencial matricial
+- Entrega 3. Sistemas lineales, espectro y retratos de fase
 
-- Entrega 4. Retratos de fase, Euler vectorial y eventos
+- Entrega 4. Oscilaciones, estabilidad numérica y rigidez
 ::::
 
 ::::{div}
@@ -684,9 +684,9 @@ La evaluación conserva la ponderación oficial del syllabus. Las entregas se re
 
 ### Unidad 3. Sistemas no lineales y calibración dinámica
 
-- Entrega 5. Sistemas no lineales, poblaciones y energía
+- Entrega 5. Sistemas no lineales y modelos poblacionales
 
-- Entrega 6. Lyapunov, bifurcaciones y rigidez
+- Entrega 6. Energía, Lyapunov y bifurcaciones
 
-- Entrega 7. Calibración, validación e identificabilidad dinámica
+- Entrega 7. Calibración y validación de modelos dinámicos
 ::::

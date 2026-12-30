@@ -8,7 +8,7 @@
 - Cuadernos 5 y 8 como contexto de sistemas vectoriales y Euler vectorial.
 - `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_02_sistemas_lineales_estabilidad_rigidez.ipynb` (suspensión de cuarto de vehículo: valores propios y amortiguamiento; el video no reproduce su caso).
 - `04_Evaluacion_de_resultados/Evaluaciones/Entrega_03_sistemas_lineales_espectro.ipynb` (x″+0.72x′+4x=0).
-- `04_Evaluacion_de_resultados/Evaluaciones/Entrega_04_retratos_fase_Euler_sistemas.ipynb` (Jacobiana y retratos de fase).
+- `04_Evaluacion_de_resultados/Evaluaciones/Entrega_04_oscilaciones_rigidez.ipynb` (Jacobiana y retratos de fase).
 - `02_Recursos_digitales/Simuladores_y_herramientas/simulador_masa_resorte.html` (amortiguamiento entre 0 y 5, rigidez entre 0.25 y 4; sin forzamiento).
 - `02_Recursos_digitales/Simuladores_y_herramientas/simulador_retratos_fase_lineales.html` (traza y determinante: nodos, focos, centros y sillas).
 - `02_Recursos_digitales/Simuladores_y_herramientas/simulador_sistemas_lineales.html` (familia A=[[a,−ω],[ω,a]], focos y centros).

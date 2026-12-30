@@ -21,12 +21,12 @@ La secuencia presenta cuadernos y evaluaciones en el orden de aprendizaje de la 
 <li class="sequence-assessment">
 <p class="sequence-label">Entrega 5</p>
 <h2>Sistemas no lineales, poblaciones y energía</h2>
-<a class="sequence-open" href="../../../04_Evaluacion_de_resultados/Evaluaciones/Entrega_05_no_linealidad_energia.ipynb">Abrir entrega</a>
+<a class="sequence-open" href="../../../04_Evaluacion_de_resultados/Evaluaciones/Entrega_05_sistemas_no_lineales_poblaciones.ipynb">Abrir entrega</a>
 </li>
 <li class="sequence-assessment">
 <p class="sequence-label">Entrega 6</p>
 <h2>Lyapunov, bifurcaciones y rigidez</h2>
-<a class="sequence-open" href="../../../04_Evaluacion_de_resultados/Evaluaciones/Entrega_06_lyapunov_bifurcaciones_rigidez.ipynb">Abrir entrega</a>
+<a class="sequence-open" href="../../../04_Evaluacion_de_resultados/Evaluaciones/Entrega_06_energia_lyapunov_bifurcaciones.ipynb">Abrir entrega</a>
 </li>
 <li class="sequence-notebook">
 <p class="sequence-label">Cuaderno 12</p>

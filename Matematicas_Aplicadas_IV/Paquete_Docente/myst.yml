@@ -32,7 +32,7 @@ project:
         - file: Notebooks/Cuaderno_07_sistemas_masa_resorte.ipynb
         - file: Notebooks/Cuaderno_08_metodos_numericos_sistemas_estabilidad_rigidez.ipynb
         - file: Evaluaciones/Entrega_03_sistemas_lineales_espectro.ipynb
-        - file: Evaluaciones/Entrega_04_retratos_fase_Euler_sistemas.ipynb
+        - file: Evaluaciones/Entrega_04_oscilaciones_rigidez.ipynb
     - title: Unidad 3. Sistemas no lineales de EDO y calibración dinámica
       children:
         - file: Notebooks/Cuaderno_09_sistemas_no_lineales_y_linealizacion.ipynb
@@ -40,6 +40,6 @@ project:
         - file: Notebooks/Cuaderno_11_energia_lyapunov_y_bifurcaciones.ipynb
         - file: Notebooks/Cuaderno_12_calibracion_y_validacion_de_modelos_dinamicos.ipynb
         - file: Evaluaciones/Entrega_07_calibracion_dinamica.ipynb
-        - file: Evaluaciones/Entrega_05_no_linealidad_energia.ipynb
+        - file: Evaluaciones/Entrega_05_sistemas_no_lineales_poblaciones.ipynb
         - file: Evaluaciones/Colab_07_Lyapunov_bifurcaciones_rigidez.ipynb
     - file: Proyecto/ProyectoMatematicasAplicadas4.ipynb
