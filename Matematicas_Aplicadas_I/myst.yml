@@ -61,9 +61,9 @@ project:
     - title: Laboratorios
       children:
         - file: 03_Experimentos_de_aprendizaje/Laboratorios/README.md
-        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_01_calibracion_y_raices.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_02_optimizacion_1d.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_03_cuadratura_y_EDO.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_01_termometro_digital.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_02_edad_de_cosecha.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_03_tanque_agua_lluvia.ipynb
 site:
   template: book-theme
   options:
