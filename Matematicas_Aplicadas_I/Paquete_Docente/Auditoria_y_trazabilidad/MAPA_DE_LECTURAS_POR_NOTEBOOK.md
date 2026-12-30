@@ -7,12 +7,12 @@
 | Entrega | Archivo vigente | Lectura principal |
 |---|---|---|
 | Entrega 1 | `Entregas/Entrega_01_sucesiones_series_convergencia.ipynb` | Sloughter cap. 1; Heath cap. 1; MIT 18.330 conferencias iniciales. |
-| Entrega 2 | `Entregas/Entrega_02_raices_interpolacion.ipynb` | Burden caps. 2–3; Heath caps. 5 y 7; Trefethen caps. 2–3 y 5. |
-| Entrega 3 | `Entregas/Entrega_03_aproximaciones_sucesiones_raices.ipynb` | Sloughter cap. 1; Burden cap. 2; Heath cap. 5. |
-| Entrega 4 | `Entregas/Entrega_04_diferenciacion_optimizacion.ipynb` | Burden cap. 4; Heath caps. 6 y 8. |
-| Entrega 5 | `Entregas/Entrega_05_derivadas_aproximacion_optimizacion.ipynb` | Sloughter cap. 3; Burden cap. 4; Heath caps. 6 y 8. |
-| Entrega 6 | `Entregas/Entrega_06_cuadratura_calibracion_modelos.ipynb` | Burden caps. 4–5; Heath caps. 8–9; Boyce cap. 2; Nocedal y Wright cap. 10. |
-| Entrega 7 | `Entregas/Entrega_07_integracion_modelos_EDO.ipynb` | Burden caps. 4–5; Heath caps. 8–9; Boyce cap. 2. |
+| Entrega 2 | `Entregas/Entrega_02_funciones_error_raices_interpolacion.ipynb` | Burden caps. 2–3; Heath caps. 5 y 7; Trefethen caps. 2–3 y 5. |
+| Entrega 3 | `Entregas/Entrega_03_derivada_taylor_newton.ipynb` | Sloughter cap. 1; Burden cap. 2; Heath cap. 5. |
+| Entrega 4 | `Entregas/Entrega_04_diferenciacion_numerica.ipynb` | Burden cap. 4; Heath caps. 6 y 8. |
+| Entrega 5 | `Entregas/Entrega_05_optimizacion.ipynb` | Sloughter cap. 3; Burden cap. 4; Heath caps. 6 y 8. |
+| Entrega 6 | `Entregas/Entrega_06_integral_cuadratura.ipynb` | Burden caps. 4–5; Heath caps. 8–9; Boyce cap. 2; Nocedal y Wright cap. 10. |
+| Entrega 7 | `Entregas/Entrega_07_edo_separables_euler_calibracion.ipynb` | Burden caps. 4–5; Heath caps. 8–9; Boyce cap. 2. |
 
 ---
 
@@ -40,7 +40,7 @@ Entregue el cuaderno ejecutado. La conclusión debe comparar la convergencia de 
 
 ## Entrega formativa: Entrega 2. Resolución de raíces e interpolación
 
-Archivo: `Entregas/MA_I-Entrega_02_raices_interpolacion.ipynb`
+Archivo: `Entregas/MA_I-Entrega_02_funciones_error_raices_interpolacion.ipynb`
 
 ## Producto y criterios de valoración
 

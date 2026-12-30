@@ -580,9 +580,9 @@ Las integrales se estudian en la Unidad 3 de Matemáticas Aplicadas I, de acuerd
 
 ### Unidad 1. Fundamentos, error, raíces e interpolación
 
-- Entrega 1. Sucesiones, series y convergencia de aproximaciones
+- Entrega 1. Sucesiones, series y convergencia
 
-- Entrega 2. Resolución de raíces e interpolación
+- Entrega 2. Funciones, error numérico, raíces e interpolación
 ::::
 
 ::::{div}
@@ -590,11 +590,11 @@ Las integrales se estudian en la Unidad 3 de Matemáticas Aplicadas I, de acuerd
 
 ### Unidad 2. Derivadas, aproximación y optimización
 
-- Entrega 3. Aproximaciones, sucesiones y raíces
+- Entrega 3. La derivada, la aproximación local y el método de Newton
 
-- Entrega 4. Diferenciación numérica y optimización en una variable
+- Entrega 4. Diferenciación numérica
 
-- Entrega 5. Derivadas, aproximación y optimización
+- Entrega 5. Optimización en una variable
 ::::
 
 ::::{div}
@@ -602,7 +602,7 @@ Las integrales se estudian en la Unidad 3 de Matemáticas Aplicadas I, de acuerd
 
 ### Unidad 3. Integración, cuadratura y modelos diferenciales
 
-- Entrega 6. Cuadratura, calibración y problemas de valor inicial
+- Entrega 6. La integral definida y la cuadratura numérica
 
-- Entrega 7. Integración y modelos con condición inicial
+- Entrega 7. Ecuaciones diferenciales separables, Euler y calibración
 ::::
