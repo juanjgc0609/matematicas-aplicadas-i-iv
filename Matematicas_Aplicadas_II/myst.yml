@@ -53,7 +53,7 @@ project:
     - title: Unidad 3. Integración en varias variables
       children:
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_09_integrales_dobles_rectangulos.ipynb
-        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_06_integrales_dobles_cambio_variables.ipynb
+        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_06_integrales_dobles.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_10_integrales_dobles_regiones_generales.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_11_integrales_triples_mapeos_geometricos.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_12_monte_carlo_integracion_multiple.ipynb
