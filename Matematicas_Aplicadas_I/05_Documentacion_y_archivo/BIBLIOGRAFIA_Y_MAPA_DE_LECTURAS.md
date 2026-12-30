@@ -33,9 +33,9 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 
 **Cuaderno 2. Sucesiones, series y convergencia**
 
-**Lectura principal.** Stewart, J. (2016). *Calculus: Early Transcendentals* (8.ª ed.). Cengage, secciones 11.1 a 11.6.
+**Lectura principal.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA, capítulo 1.
 
-**Complemento.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA, capítulo 1. Salgado, A. J. y Wise, S. M. (2022). *Classical Numerical Analysis*. Cambridge University Press, apéndice B.
+**Complemento.** Strang, G. (2017). *Calculus* (3.ª ed.). Wellesley-Cambridge Press, capítulo 10. Salgado, A. J. y Wise, S. M. (2022). *Classical Numerical Analysis*. Cambridge University Press, apéndice B.
 ::::
 
 ::::{div}
@@ -43,9 +43,9 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 
 **Cuaderno 3. Funciones, límites y continuidad**
 
-**Lectura principal.** Stewart, J. (2016). *Calculus: Early Transcendentals* (8.ª ed.). Cengage, capítulos 1 y 2.
+**Lectura principal.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA, capítulos 2 y 3.
 
-**Complemento.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA, capítulos 2 y 3. Burden, R. L., Faires, J. D. y Burden, A. M. (2016). *Numerical Analysis* (10.ª ed.). Cengage, sección 1.1.
+**Complemento.** Strang, G. (2017). *Calculus* (3.ª ed.). Wellesley-Cambridge Press, capítulos 1 y 2. Burden, R. L., Faires, J. D. y Burden, A. M. (2016). *Numerical Analysis* (10.ª ed.). Cengage, sección 1.1.
 ::::
 
 ::::{div}
@@ -73,9 +73,9 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 
 **Cuaderno 6. La derivada**
 
-**Lectura principal.** Stewart, J. (2016). *Calculus: Early Transcendentals* (8.ª ed.). Cengage, secciones 2.7 a 3.9.
+**Lectura principal.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA, capítulo 4.
 
-**Complemento.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA, capítulo 4. Strang, G. (2017). *Calculus* (3.ª ed.). Wellesley-Cambridge Press, capítulos 2 a 4.
+**Complemento.** Strang, G. (2017). *Calculus* (3.ª ed.). Wellesley-Cambridge Press, capítulos 2 a 4.
 ::::
 
 ::::{div}
@@ -85,7 +85,7 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 
 **Lectura principal.** Burden, R. L., Faires, J. D. y Burden, A. M. (2016). *Numerical Analysis* (10.ª ed.). Cengage, secciones 1.1 y 2.3 a 2.4.
 
-**Complemento.** Süli, E. y Mayers, D. (2003). *An Introduction to Numerical Analysis*. Cambridge University Press, capítulo 1. Stewart, J. (2016). *Calculus: Early Transcendentals* (8.ª ed.). Cengage, secciones 3.10 y 11.10 a 11.11.
+**Complemento.** Süli, E. y Mayers, D. (2003). *An Introduction to Numerical Analysis*. Cambridge University Press, capítulo 1. Strang, G. (2017). *Calculus* (3.ª ed.). Wellesley-Cambridge Press, capítulos 3 y 10.
 ::::
 
 ::::{div}
@@ -103,7 +103,7 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 
 **Cuaderno 9. Optimización en una variable**
 
-**Lectura principal.** Stewart, J. (2016). *Calculus: Early Transcendentals* (8.ª ed.). Cengage, secciones 4.1 a 4.7.
+**Lectura principal.** Strang, G. (2017). *Calculus* (3.ª ed.). Wellesley-Cambridge Press, capítulo 3.
 
 **Complemento.** Nocedal, J. y Wright, S. J. (2006). *Numerical Optimization* (2.ª ed.). Springer, capítulos 2 y 3. Brent, R. P. (1973). *Algorithms for Minimization without Derivatives*. Prentice-Hall, capítulo 5.
 ::::
@@ -113,9 +113,9 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 
 **Cuaderno 10. La integral definida y el teorema fundamental del cálculo**
 
-**Lectura principal.** Stewart, J. (2016). *Calculus: Early Transcendentals* (8.ª ed.). Cengage, secciones 5.1 a 5.5, 6.1 a 6.5, 7.1, 7.4 y 7.8.
+**Lectura principal.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA, capítulos 5 y 6.
 
-**Complemento.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA, capítulos 5 y 6. Strang, G. (2017). *Calculus* (3.ª ed.). Wellesley-Cambridge Press, capítulo 5.
+**Complemento.** Strang, G. (2017). *Calculus* (3.ª ed.). Wellesley-Cambridge Press, capítulo 5.
 ::::
 
 ::::{div}

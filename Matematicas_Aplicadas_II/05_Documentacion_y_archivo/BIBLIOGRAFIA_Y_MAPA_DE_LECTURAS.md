@@ -59,7 +59,7 @@ Niederreiter, H. (1992). *Random Number Generation and Quasi-Monte Carlo Methods
 
 **Lectura principal.** Lax, P. D. y Terrell, M. S. (2017). *Multivariable Calculus with Applications*. Springer, capítulo 3.
 
-**Complemento.** Marsden, J. E. y Tromba, A. J. (2012). *Vector Calculus* (6.ª ed.). W. H. Freeman, capítulos 2 y 4. Stewart, J. (2016). *Calculus: Early Transcendentals* (8.ª ed.). Cengage, capítulo 14, secciones 1 y 2.
+**Complemento.** Marsden, J. E. y Tromba, A. J. (2012). *Vector Calculus* (6.ª ed.). W. H. Freeman, capítulos 2 y 4.
 ::::
 
 ::::{div}
