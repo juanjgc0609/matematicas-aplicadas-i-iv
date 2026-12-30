@@ -15,9 +15,15 @@ También se acepta otra propuesta si incluye una pregunta verificable y métodos
 
 1. **Propuesta:** pregunta, contexto, variables, fuentes o diseño de datos, método previsto y criterio de éxito.
 2. **Modelo:** supuestos, unidades, ecuaciones y justificación de por qué el modelo responde la pregunta.
-3. **Implementación:** notebook ejecutable, datos incluidos o instrucciones de obtención, visualizaciones y verificación independiente de resultados clave.
+3. **Implementación:** notebook ejecutable, simulador del equipo, datos incluidos o instrucciones de obtención, visualizaciones y verificación independiente de resultados clave.
 4. **Análisis:** interpretación contextual, sensibilidad o error, límites del modelo y comparación de al menos una alternativa razonable.
 5. **Comunicación:** informe breve y presentación que conduzcan desde la pregunta hasta una conclusión respaldada por evidencia.
+
+## Simulador del proyecto
+
+El proyecto incluye un simulador construido por el equipo, con `ipywidgets` en el cuaderno de Colab o como un applet de GeoGebra enlazado públicamente. Su propósito es que una persona que no conoce el código pueda explorar el modelo y comprobar por sí misma la conclusión del proyecto. El simulador debe incluir al menos un caso de prueba con resultado conocido, que demuestre que calcula lo que dice calcular, y el informe debe explicar qué controles se eligieron y por qué. Un simulador que solo dibuja, sin mostrar las cantidades que sostienen la decisión, no cumple el requisito.
+
+En este curso el simulador permite cambiar los parámetros del modelo, como las probabilidades de transición, los coeficientes de la función objetivo o la región de integración, y muestra la cantidad que responde la pregunta junto con su sensibilidad o su incertidumbre.
 
 ## Criterios de valoración
 
