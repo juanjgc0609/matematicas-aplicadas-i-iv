@@ -12,6 +12,8 @@ Nocedal, J., & Wright, S. J. (2006). *Numerical optimization* (2nd ed.). Springe
 
 Sloughter, D. (2020). *Calculus from approximation to theory*. American Mathematical Society.
 
+Strang, G. (2017). *Calculus* (3rd ed.). Wellesley-Cambridge Press. Edición abierta en MIT OpenCourseWare.
+
 Trefethen, L. N. (2019). *Approximation theory and approximation practice: Extended edition*. Society for Industrial and Applied Mathematics. https://doi.org/10.1137/1.9781611975949
 
 Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerical analysis, Spring 2012* [Course materials]. MIT OpenCourseWare. https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/
