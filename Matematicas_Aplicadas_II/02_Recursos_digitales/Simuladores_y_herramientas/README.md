@@ -7,7 +7,7 @@ Explore los simuladores en el orden de los cuadernos del curso.
 ## Unidad 1
 
 - **Cuaderno 2. Matrices, transformaciones lineales y determinantes** — [Transformaciones lineales](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/transformaciones/index.html)
-- **Cuaderno 3. Datos, covarianza, sistemas lineales y cadenas de Markov** — [Cadenas de Markov](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/markov/index.html)
+- **Cuaderno 3. Datos, covarianza y sistemas lineales** — [Sistemas tridiagonales y métodos iterativos](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/sistemas_iterativos/index.html)
 - **Cuaderno 4. Funciones de varias variables: dominio, geometría, límites y continuidad** — [Funciones de dos variables](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/funciones_varias_variables/index.html)
 ## Unidad 2
 
@@ -20,4 +20,4 @@ Explore los simuladores en el orden de los cuadernos del curso.
 - **Cuaderno 9. Integrales dobles sobre rectángulos** — [Integral doble por punto medio](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/integracion_multiple/index.html)
 - **Cuaderno 10. Integrales dobles sobre regiones generales** — [Fubini en una región triangular](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/integrales_dobles_regiones/index.html)
 - **Cuaderno 11. Integrales triples y cambio de variables** — [Cambio de coordenadas y Jacobiano](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/integrales_triples_cambio/index.html)
-- **Cuaderno 12. Monte Carlo y cuasi-Monte Carlo para integración múltiple** — [Monte Carlo para áreas](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/monte_carlo/index.html)
+- **Cuaderno 12. Área de superficies e integración numérica en varias dimensiones** — [Área de superficies y cubatura](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/superficies_cubatura/index.html)

@@ -24,20 +24,15 @@ def publicar(curso):
         numero = int(re.search(r"Cuaderno_(\d+)", archivo.name)[1])
         unidad = int(re.search(r"Unidad_(\d+)", str(archivo))[1])
         celdas = json.loads(texto)["cells"]
-        titulo = re.search(r"^#\s+(.+)", "".join(celdas[0]["source"]))[1].strip()
+        titulo = next(m[1].strip() for c in celdas if c["cell_type"] == "markdown" for m in [re.search(r"(?m)^#\s+(.+)", "".join(c["source"]))] if m)
         for m in LINK.finditer(texto):
             identificador = m[2] or m[3]
             registros.append((unidad, numero, titulo, identificador))
 
-        def reemplazar(m):
-            identificador = m[2] or m[3]
-            return f"[Abrir simulador]({base}/{identificador}/index.html)"
-
-        nuevo = LINK.sub(reemplazar, texto)
-        if nuevo != texto:
-            archivo.write_text(nuevo, encoding="utf-8")
-
-    registros.sort(key=lambda r: (r[0], r[1], r[3]))
+    # Un simulador pertenece al primer cuaderno que lo enlaza; los demás enlaces lo retoman.
+    registros.sort(key=lambda r: (r[0], r[1]))
+    vistos = set()
+    registros = [r for r in registros if not (r[3] in vistos or vistos.add(r[3]))]
     existentes = {p.stem.removeprefix("simulador_") for p in sip.glob("simulador_*.html")}
     ids = [r[3] for r in registros]
     if len(ids) != len(set(ids)) or set(ids) != existentes:
@@ -125,6 +120,8 @@ def actualizar_manifiestos(curso):
             escritor = csv.writer(salida, lineterminator="\n")
             escritor.writerow(campos)
             for ruta in dict.fromkeys(rutas):
+                if not (carpeta / ruta).is_file():
+                    continue
                 datos = (carpeta / ruta).read_bytes()
                 escritor.writerow([ruta, hashlib.sha256(datos).hexdigest(), len(datos)])
 

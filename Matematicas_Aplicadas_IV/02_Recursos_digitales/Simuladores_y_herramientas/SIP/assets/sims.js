@@ -300,5 +300,36 @@ under('retratos_fase_lineales','Traza y determinante',a=>{const[x0,x1]=a.xr,[y0,
  a.rect(x0,y0,x1,0,'rgba(222,70,90,.32)');a.rect(x0,0,0,y1,'rgba(56,170,150,.30)');a.rect(0,0,x1,y1,'rgba(240,160,60,.28)');a.poly([[x0,y1],...curve,[x1,y1]],'none',{close:true,fill:'rgba(70,100,200,.30)',w:0});
  a.text('\\text{silla}',x0+(x1-x0)*.2,y0*.55,'#ffd4da');a.text('\\text{nodo estable}',x0+(x1-x0)*.08,.25,'#c9f3ea');a.text('\\text{nodo inestable}',x1-(x1-x0)*.08,.25,'#ffe3bd');a.text('\\text{foco estable}',x0*.45,y1*.8,'#d6e0ff');a.text('\\text{foco inestable}',x1*.45,y1*.8,'#d6e0ff')});
 }
+/* ───── sistemas con entrada: función de transferencia ───── */
+{const T=60,h=.02;
+const entrada=p=>p.u==='pulso'?(t=>t<p.dur?1:0):p.u==='seno'?(t=>Math.sin(p.w*t)):(t=>1);
+const simular=p=>{const u=entrada(p),a1=p.a1,a2=p.a2,o=[[0,0,0]];let x=[0,0];const F=(t,x)=>[-a1*x[0]+u(t),a1*x[0]-a2*x[1]];
+ for(let i=1;i<=T/h;i++){const t=(i-1)*h,k1=F(t,x),k2=F(t+h/2,x.map((v,j)=>v+h/2*k1[j])),k3=F(t+h/2,x.map((v,j)=>v+h/2*k2[j])),k4=F(t+h,x.map((v,j)=>v+h*k3[j]));x=x.map((v,j)=>v+h*(k1[j]+2*k2[j]+2*k3[j]+k4[j])/6);o.push([i*h,x[0],x[1]])}return o};
+const gimp=(a1,a2)=>Math.abs(a1-a2)<1e-6?(t=>a1*t*Math.exp(-a1*t)):(t=>a1*(Math.exp(-a2*t)-Math.exp(-a1*t))/(a1-a2));
+const Gm=(a1,a2,w)=>a1/Math.sqrt((w*w+a1*a1)*(w*w+a2*a2));
+add('laplace_transferencia',{title:'Función de transferencia y respuesta a entradas',short:'Dos tanques en cascada: polos, respuesta al impulso, al escalón y en frecuencia.',
+eq:[R`x'=Ax+Bu,\quad y=Cx`,R`G(s)=C(sI-A)^{-1}B=\dfrac{a_1}{(s+a_1)(s+a_2)}`,R`y(t)=\int_0^t g(t-\tau)\,u(\tau)\,d\tau`],
+controls:[C('a1',R`Constante del primer tanque $a_1$`,.05,1.5,.01,.5),C('a2',R`Constante del segundo tanque $a_2$`,.05,1.5,.01,.2),
+ {id:'u',label:'Entrada',options:[['escalon','Escalón'],['pulso','Pulso'],['seno','Sinusoidal']],value:'escalon'},
+ {...C('dur','Duración del pulso (min)',1,30,.5,10),show:p=>p.u==='pulso'},{...C('w',R`Frecuencia $\omega$ (rad/min)`,.02,3,.01,.3),show:p=>p.u==='seno'}],
+cases:[['Escalón',{u:'escalon',a1:.5,a2:.2}],['Pulso de diez minutos',{u:'pulso',dur:10}],['Seno lento',{u:'seno',w:.05}],['Seno rápido',{u:'seno',w:1.5}]],
+calc:p=>{const o=simular(p),g=gimp(p.a1,p.a2),G0=1/p.a2,y=o.map(r=>r[2]);let amp=0;for(let i=Math.floor(o.length*.6);i<o.length;i++)amp=Math.max(amp,Math.abs(y[i]));return{o,g,G0,amp,ratio:p.u==='seno'?Gm(p.a1,p.a2,p.w):null,yT:y[y.length-1]}},
+views:[view('Respuesta en el tiempo','tiempo (min)','volumen',R`La curva verde es la salida $y(t)$; la gris punteada es la entrada. Para un escalón, la salida tiende a la ganancia $G(0)=1/a_2$.`,[[G,'salida $y$'],[D,'entrada $u$','dash'],[A,'$G(0)$','dash']],
+ d=>[0,T],(d,p)=>{const m=Math.max(d.G0,...d.o.map(r=>Math.abs(r[2])),1)*1.12;return[p.u==='seno'?-m:-.05*m,m]},
+ (a,d,p)=>{const u=entrada(p);a.fn(u,D,{from:0,to:T,dash:'5 4',w:1.4});if(p.u==='escalon')a.hline(d.G0,A);a.poly(d.o.map(r=>[r[0],r[2]]),G,{w:2.6})}),
+ view('Polos',R`$\mathrm{Re}\,s$`,R`$\mathrm{Im}\,s$`,'Los polos de $G$ son los valores propios de $A$: $-a_1$ y $-a_2$. Arrastre cada polo sobre el eje real; mientras ambos estén a la izquierda, el sistema es estable.',[[O,'polos','dot']],
+ ()=>[-1.7,.3],()=>[-.6,.6],(a,d,p)=>{a.rect(-1.7,-.6,0,.6,'#4fd1a11a');a.vline(0,I);a.dot(-p.a1,0,O,7);a.dot(-p.a2,0,O,7)},
+ (d,p)=>({handles:[{x:-p.a1,y:0,c:O,drag:u=>({a1:cl(-u,.05,1.5)})},{x:-p.a2,y:0,c:A,drag:u=>({a2:cl(-u,.05,1.5)})}]})),
+ view('Respuesta al impulso','tiempo (min)',R`$g(t)$`,R`La respuesta al impulso es $g(t)=Ce^{At}B$, la transformada inversa de $G(s)$.`,[[V,'$g(t)$']],
+ ()=>[0,T],(d,p)=>[-.01,Math.max(...Array.from({length:200},(_,i)=>d.g(i*T/200)))*1.15+1e-3],(a,d)=>a.fn(d.g,V,{from:0,to:T,w:2.4})),
+ {tab:'Respuesta en frecuencia',xlab:R`frecuencia $\omega$ (rad/min, escala log)`,ylab:R`$|G(i\omega)|$ (escala log)`,note:'El sistema deja pasar las entradas lentas y atenúa las rápidas: es un filtro pasa bajas.',
+ scene:(d,p)=>({x:[-3,1],y:[-4,Math.log10(Math.max(1/(p.a2),1))+.4],xlog:true,ylog:true,handles:p.u==='seno'?[{mode:'vx',x:p.w,y:1e-3,c:A,drag:u=>({w:cl(u,.02,3)})}]:[],
+  draw:a=>{a.fn(w=>Gm(p.a1,p.a2,w),G,{w:2.4});a.vline(p.a1,D);a.vline(p.a2,D);if(p.u==='seno')a.dot(p.w,Gm(p.a1,p.a2,p.w),A,7)}})}],
+values:(d,p)=>[[R`$G(0)$`,f(d.G0,3)],['Polos',f(-p.a1,2)+' y '+f(-p.a2,2)],[p.u==='seno'?R`$|G(i\omega)|$`:R`$y(${T})$`,p.u==='seno'?f(d.ratio,4):f(d.yT,4)],[p.u==='seno'?'Amplitud de la salida':'Volumen máximo',p.u==='seno'?f(d.amp,4):f(Math.max(...d.o.map(r=>r[2])),4)]],
+msg:(d,p)=>p.u==='seno'?R`En régimen permanente la salida oscila con la misma frecuencia y amplitud $|G(i\omega)|=${f(d.ratio,3)}$ veces la de la entrada.`:p.u==='pulso'?R`La salida es la convolución de la respuesta al impulso con el pulso: sube mientras entra caudal y luego se vacía con los modos $e^{-a_1t}$ y $e^{-a_2t}$.`:R`Con caudal unitario sostenido, el segundo tanque tiende a $G(0)=1/a_2=${f(d.G0,2)}$. El modo más lento, $e^{-${f(Math.min(p.a1,p.a2),2)}t}$, decide cuánto tarda.`},0,
+[R`Si $a_1=a_2$, ¿qué tipo de polo tiene $G$?`,['un polo doble','dos polos complejos','ningún polo'],0,R`$G(s)=a_1/(s+a_1)^2$: la respuesta al impulso es $a_1te^{-a_1t}$.`],
+R`La transformada convierte el sistema de ecuaciones en una ecuación algebraica: $X(s)=(sI-A)^{-1}BU(s)$. Los polos de $G$ son valores propios de $A$, y la estabilidad se lee en ellos.`);
+}
+
 window.SIMS=S;
 })();

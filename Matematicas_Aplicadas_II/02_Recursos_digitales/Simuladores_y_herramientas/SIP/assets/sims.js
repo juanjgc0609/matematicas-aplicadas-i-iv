@@ -132,38 +132,6 @@ const b=nearest(list,at,u,v),o={rho:b[0],theta:((b[1]-half)*180/Math.PI+360)%360
 values:d=>[['$|J|$',f(d.J)],[R`$|J|\,\Delta V$`,e(d.dv)],['Volumen del bloque',e(d.ex)]],msg:d=>d.sph?R`Cerca de los polos $\sin\varphi\to0$ y el elemento se encoge.`:R`El factor de volumen es el radio. Aquí $|J|$ se toma en el radio medio del bloque, por eso es un poco menor que $r$.`,
 notes:[R`El Jacobiano indica cuánto se escala un elemento pequeño.`],quiz:[Q('El Jacobiano en esféricas es',[R`$\rho$`,R`$\rho^2\sin\varphi$`,R`$\rho\sin\theta$`],1,'Dos factores radiales y uno angular.')]};
 
-const mk=p=>{const a=p.aa,b=p.bb,z=p.chain==='absorbing';return[[a,.25*(1-b),z?0:.15],[.65*(1-a),b,z?0:.25],[.35*(1-a),.75*(1-b),z?1:.6]]},mul=(M,v)=>M.map(r=>r[0]*v[0]+r[1]*v[1]+r[2]*v[2]),C3=[G,A,V];
-S.markov={title:'Cadenas de Markov',short:'Tres estados de un equipo y cómo se reparten con el tiempo.',eq:[R`p_{k+1}=P\,p_k`],
-controls:[rng('aa','$P(N\\to N)$',0,1,.01,.8,v=>f(v,2)),rng('bb','$P(M\\to M)$',0,1,.01,.65,v=>f(v,2)),seg('chain','Estructura',[['regular','Regular'],['absorbing','Alerta absorbente']],'regular'),seg('start','Inicio',[['0','Normal'],['1','Mant.'],['2','Alerta'],['mix','Mezcla']],'0'),rng('steps','$k$',0,200,1,12)],
-cases:[['Absorbente',{chain:'absorbing',steps:30}],['Regular',{chain:'regular',steps:30}]],anim:['steps',0,60,1],
-calc:p=>{const M=mk(p);let v=p.start==='mix'?[.55,.3,.15]:[0,1,2].map(i=>+(i===+p.start));const h=[v];for(let k=0;k<p.steps;k++)h.push(v=mul(M,v));let s=[1/3,1/3,1/3];for(let i=0;i<500;i++)s=mul(M,s);const m=v[1]+3*v[2],tr=M[0][0]+M[1][1]+M[2][2]-1,det=M[0][0]*(M[1][1]*M[2][2]-M[1][2]*M[2][1])-M[0][1]*(M[1][0]*M[2][2]-M[1][2]*M[2][0])+M[0][2]*(M[1][0]*M[2][1]-M[1][1]*M[2][0]),q=tr*tr-4*det;return{M,h,v,s,m,va:v[0]*m*m+v[1]*(1-m)**2+v[2]*(3-m)**2,dist:v.reduce((t,x,i)=>t+Math.abs(x-s[i]),0),l2:q<0?Math.sqrt(det):Math.max(Math.abs(tr+Math.sqrt(q)),Math.abs(tr-Math.sqrt(q)))/2}},
-views:[{tab:'Evolución',xlab:'paso $k$',ylab:'probabilidad',note:'Las líneas punteadas son el equilibrio.',legend:[[G,'Normal'],[A,'Mantenimiento'],[V,'Alerta']],scene:(d,p)=>({x:[0,Math.max(10,p.steps*1.1)],y:[-.05,1.05],handles:[{x:p.steps,y:0,c:I,mode:'vx',drag:x=>({steps:x})}],draw:a=>{C3.forEach((c,j)=>{a.hline(d.s[j],c);d.h.forEach((v,k)=>{if(k)a.line(k-1,d.h[k-1][j],k,v[j],c,{w:2.5})});a.dot(p.steps,d.v[j],c,5)})}})},
-{tab:'Permanencia',xlab:'estado',ylab:'probabilidad de quedarse',note:'Arrastra las barras y observa cómo cambia el equilibrio.',scene:(d,p)=>({x:[-.6,2.6],y:[0,1.05],noX:true,handles:[{x:0,y:p.aa,c:G,drag:(x,y)=>({aa:y})},{x:1,y:p.bb,c:A,drag:(x,y)=>({bb:y})}],draw:a=>{[0,1,2].forEach(i=>{a.rect(i-.3,0,i+.3,d.M[i][i],C3[i]+'55',C3[i]);a.text(['N','M','A'][i],i,.04,I)})}})},
-{tab:'Diagrama',note:'El tamaño de cada estado es su probabilidad en el paso $k$; el grosor de cada flecha, la de saltar. Arrastra el borde superior de $N$ o $M$.',scene:(d,p)=>{const at=[[-1.5,-.55],[1.5,-.55],[0,1.05]],rad=i=>.18+.34*Math.sqrt(d.v[i]);return{x:[-2.6,2.6],y:[-1.35,1.85],equal:true,noX:true,noY:true,xlab:'',ylab:'',
-handles:[0,1].map(i=>({x:at[i][0],y:at[i][1]+.32+.6*d.M[i][i],c:C3[i],drag:(_,y)=>({[i?'bb':'aa']:(y-at[i][1]-.32)/.6*1})})),
-draw:a=>{for(let i=0;i<3;i++)for(let j=0;j<3;j++){const q=d.M[i][j];if(i===j||q<.005)continue;const[x0,y0]=at[j],[x1,y1]=at[i],n=Math.hypot(x1-x0,y1-y0),ux=(x1-x0)/n,uy=(y1-y0)/n,ox=uy*.09,oy=-ux*.09,s=[x0+ux*.58+ox,y0+uy*.58+oy],t=[x1-ux*.58+ox,y1-uy*.58+oy];a.arrow(...s,...t,C3[j],{w:1+6*q,head:12});a.text(q.toFixed(2),(s[0]+t[0])/2+ox*1.9,(s[1]+t[1])/2+oy*1.9,C3[j])}
-at.forEach(([x,y],i)=>{const ring=(r,o)=>Array.from({length:49},(_,k)=>[x+r*Math.cos(k*Math.PI/24),y+r*Math.sin(k*Math.PI/24)]);a.poly(ring(rad(i)),C3[i],{close:true,fill:C3[i]+'55',w:2});a.text(['N','M','A'][i]+'\\;'+d.v[i].toFixed(3),x,y,I);a.text(R`\text{se queda }`+d.M[i][i].toFixed(2),x,i<2?y-.62:y+.68,C3[i])});
-[0,1].forEach(i=>{const[x,y]=at[i];a.line(x,y+rad(i),x,y+.32+.6*d.M[i][i],C3[i],{w:1.2,dash:'3 3'})})}}}},
-{tab:'Matriz',table:d=>[['desde →','$N$','$M$','$A$'],d.M.map((r,i)=>[['$N$','$M$','$A$'][i],...r.map(v=>f(v,2))])]}],
-values:d=>[['$P(N)$',f(d.v[0],4)],['$P(M)$',f(d.v[1],4)],['$P(A)$',f(d.v[2],4)],['$E[S]$',f(d.m,4)],[R`$\mathrm{Var}(S)$`,f(d.va,4)],[R`$\lVert p-\pi\rVert_1$`,f(d.dist,5)],[R`$|\lambda_2|$`,f(d.l2)]],
-msg:(d,p)=>{const M=d.M,abs=[0,1,2].filter(i=>M[i][i]>.999999),n=['Normal','Mantenimiento','Alerta'];const reach=i=>{const seen=new Set([i]),q=[i];while(q.length){const j=q.pop();for(let k=0;k<3;k++)if(M[k][j]>1e-9&&!seen.has(k)){seen.add(k);q.push(k)}}return seen.size};
-if(abs.length>1)return`${abs.map(i=>n[i]).join(' y ')} son estados sin salida: no hay un único equilibrio y el resultado depende del inicio. La línea punteada es solo el límite partiendo de una mezcla por partes iguales.`;
-if(p.chain==='absorbing')return'Una vez en Alerta no se sale.';
-if([0,1,2].every(i=>reach(i)===3))return'Desde cualquier estado se puede llegar a los otros: hay un único equilibrio.';
-return abs.length?`De ${n[abs[0]]} no se sale: a la larga todo termina allí.`:'No todos los estados se alcanzan entre sí; mira el diagrama para ver a dónde se puede llegar.'},
-notes:['Cada columna de la matriz suma uno. Severidades 0, 1 y 3.'],quiz:[Q('Si Alerta es absorbente',['una vez allí no se sale','todos empiezan allí','su probabilidad es constante'],0,'Se puede llegar, pero no salir.')]};
-
-const sample=(p,n)=>{let s=(20260317+7919*(p.run-1))>>>0;const r=()=>(s=(1664525*s+1013904223)>>>0)/4294967296;return Array.from({length:n},()=>{const x=2*r()-1,y=2*r()-1;return[x,y,(x/p.ea)**2+(y/p.eb)**2<=1]})};
-S.monte_carlo={title:'Monte Carlo para áreas',short:'Estira la región y estima su área con puntos al azar.',eq:[R`\widehat A=4\,\frac{N_{int}}{N}`],
-controls:[rng('ea','Semieje $a$',.1,1,.01,1,v=>f(v,2)),rng('eb','Semieje $b$',.1,1,.01,1,v=>f(v,2)),rng('n','$N$',100,5000,100,1000),rng('run','Muestra número',1,50,1,1)],
-cases:[['Círculo',{ea:1,eb:1}],['Elipse',{ea:.85,eb:.65}],['Pocos puntos',{n:100}]],anim:['n',100,5000,100],
-calc:p=>{const pts=sample(p,p.n),k=pts.filter(q=>q[2]).length,N=p.n,h=k/N,z=1.96,den=1+z*z/N,c=(h+z*z/(2*N))/den,w=z*Math.sqrt(h*(1-h)/N+z*z/(4*N*N))/den,area=Math.PI*p.ea*p.eb,q=area/4;return{pts,est:4*h,se:4*Math.sqrt(h*(1-h)/N),th:4*Math.sqrt(q*(1-q)/N),lo:4*Math.max(0,c-w),hi:4*Math.min(1,c+w),area}},
-views:[{tab:'Puntos',xlab:'$x$',ylab:'$y$',note:'Verde dentro, naranja fuera. Arrastra los bordes de la región.',scene:(d,p)=>({x:[-1.5,1.5],y:[-1.1,1.1],equal:true,handles:[{x:p.ea,y:0,c:I,drag:x=>({ea:Math.abs(x)})},{x:0,y:p.eb,c:I,drag:(x,y)=>({eb:Math.abs(y)})}],draw:a=>{a.rect(-1,-1,1,1,'none',D);d.pts.forEach(q=>a.dot(q[0],q[1],q[2]?G:A,p.n>2000?1.6:2.4));a.poly(Array.from({length:81},(_,i)=>[p.ea*Math.cos(i*Math.PI/40),p.eb*Math.sin(i*Math.PI/40)]),I,{w:2.5})}})},
-{tab:'Convergencia',xlab:'$N$',ylab:R`$\widehat A$`,note:'La estimación se acerca a la línea punteada al sumar puntos.',scene:(d,p)=>({x:[0,p.n*1.15],y:[Math.max(0,d.area-1),d.area+1],handles:[{x:p.n,y:0,c:I,mode:'vx',drag:x=>({n:x})}],draw:a=>{a.vline(p.n,I);a.hline(d.area,G);let k=0,prev;const st=Math.ceil(p.n/250);d.pts.forEach((q,i)=>{k+=q[2];if((i+1)%st===0){const v=4*k/(i+1);if(prev)a.line(...prev,i+1,v,A,{w:2});prev=[i+1,v]}})}})},
-{tab:'Repeticiones',xlab:R`$\widehat A$`,ylab:'frecuencia',note:'Doscientos experimentos iguales: con más puntos, la campana se estrecha.',scene:(d,p)=>{const bins=Array(25).fill(0),sd=d.th||.01;let s=987654;const q=d.area/4;for(let r=0;r<200;r++){let k=0;for(let i=0;i<p.n;i++){s=(1664525*s+1013904223)>>>0;if(s/4294967296<q)k++}const b=Math.floor((4*k/p.n-d.area)/sd*3+12.5);if(b>=0&&b<25)bins[b]++}return{x:[d.area-4.2*sd,d.area+4.2*sd],y:[0,Math.max(...bins)*1.15],draw:a=>{bins.forEach((v,i)=>{const x=d.area+(i-12)*sd/3;a.rect(x-sd/7,0,x+sd/7,v,'#4fd1a188',G)});a.vline(d.area,I)}}}}],
-values:d=>[[R`$\widehat A$`,f(d.est,5)],['Área exacta',f(d.area,5)],['Error estándar',f(d.se,5)],['Teórico',f(d.th,5)],[R`Intervalo $95\%$`,`[${f(d.lo,4)},\\;${f(d.hi,4)}]`]],
-msg:d=>d.area>=d.lo&&d.area<=d.hi?'El intervalo contiene el área exacta.':'Esta muestra no contiene el área exacta: ocurre cerca de 5 de cada 100 veces.',
-notes:['Los puntos son uniformes en el cuadrado de área 4.'],quiz:[Q('Si $N$ se multiplica por $4$, el error estándar',['se divide por $2$','se divide por $4$','no cambia'],0,R`Va como $1/\sqrt N$.`)]};
 /* preguntas y notas de los originales */
 const add=(id,notes,quiz)=>{S[id].notes.push(...notes);S[id].quiz.push(...quiz)};
 add('transformaciones',[R`La matriz $A$ transforma cada vector $x$ en $Ax$. El signo de $\det A$ anticipa la orientación y $|\det A|$ es el factor de área.`],[Q(R`Si $\det A=0$, la transformación`,['conserva la orientación','invierte la orientación','colapsa a una dimensión menor'],2,'El plano se aplasta.')]);
@@ -182,8 +150,6 @@ add('newton_multivariable',['La búsqueda lineal reduce el paso hasta que la fun
 add('integracion_multiple',[R`$\int_{-1}^1\!\int_{-1}^1 f\,dy\,dx=\int_{-1}^1\!\int_{-1}^1 f\,dx\,dy$. La gráfica ayuda a ver el volumen; la igualdad se justifica con el teorema, no con la animación.`],[Q(R`Para $f$ suave, al duplicar $n$ el error se divide cerca de`,['$4$','$2$','$16$'],0,'Es de orden $h^2$.')]);
 add('integrales_dobles_regiones',['Los límites cambian con la descripción de la misma región.'],[Q('¿Por qué ambos órdenes dan el mismo resultado?',['el integrando es continuo en una región cerrada y acotada','los límites son idénticos','la región es simétrica'],0,'Es la hipótesis de Fubini.')]);
 add('integrales_triples_cambio',[R`Cilindro unitario: volumen $\pi$. Esfera unitaria: volumen $4\pi/3$.`],[Q('El Jacobiano en cilíndricas es',['$r$','$r^2$','$1$'],0,'El arco crece con el radio.'),Q('Cerca de los polos el elemento esférico',['se encoge','crece','no cambia'],0,R`$\sin\varphi\to0$.`)]);
-add('markov',[R`Con todas las entradas positivas hay un único equilibrio y las trayectorias convergen a él. $E[S]$ y $\mathrm{Var}(S)$ resumen el paso elegido.`],[Q('Cada columna de $P$ suma',['$0$','$1$','$3$'],1,'Desde un estado se va a alguno.'),Q(R`Si $|\lambda_2|$ está cerca de $1$, la convergencia es`,['lenta','rápida','imposible'],0,R`El error decae como $|\lambda_2|^k$.`)]);
-add('monte_carlo',['El error estándar se estima con la variabilidad de una variable Bernoulli. El intervalo es el de Wilson.'],[Q(R`Un intervalo del $95\%$ significa que`,[R`el área tiene $95\%$ de azar`,'cerca de 95 de cada 100 muestras lo contienen',R`el error es $5\%$`],1,'Describe el procedimiento.')]);
 /* colina deformable en la integral doble */
 {const s=S.integracion_multiple,c0=s.calc;s.controls[0].options.push(['hill','Colina']);
 s.controls.splice(2,0,rng('px','Colina en $x$',-1,1,.05,.3,v=>f(v,2)),rng('py','Colina en $y$',-1,1,.05,.2,v=>f(v,2)),rng('alt','Altura de la colina',-.9,2,.05,1,v=>f(v,2)));
@@ -198,8 +164,7 @@ gradiente_superficies:[['Orienta u para que la altura no cambie',(p,d)=>d.n>.5&&
 jacobiano_hessiano:[['Encuentra un punto donde el gradiente sea casi cero',(p,d)=>Math.hypot(d.gx,d.gy)<.08]],
 optimizacion_multivariable:[['Llega al óptimo sobre la recta',(p,d)=>d.c&&d.res<.01]],newton_multivariable:[['Lleva la norma del gradiente bajo una millonésima',(p,d)=>d.n<1e-6]],
 integracion_multiple:[['Logra un error menor que 0.02',(p,d)=>d.err<.02]],integrales_dobles_regiones:[['Haz un corte horizontal de longitud 0.25',p=>p.order==='h'&&num(p.s-.75)<.015]],
-integrales_triples_cambio:[['Consigue un factor de volumen cercano a 0.5',(p,d)=>num(d.J-.5)<.02]],markov:[['Acércate al equilibrio a menos de 0.01',(p,d)=>d.dist<.01]],
-monte_carlo:[['Estima el área del círculo con error menor que 0.001',(p,d)=>p.ea===1&&p.eb===1&&num(d.est-Math.PI)<.001]]};
+integrales_triples_cambio:[['Consigue un factor de volumen cercano a 0.5',(p,d)=>num(d.J-.5)<.02]]};
 /* ───── superficies sólidas y volúmenes ───── */
 {const R=String.raw,rad=Math.PI/180;
 const RAMP=[[41,58,140],[36,112,180],[38,170,170],[118,200,112],[238,208,78],[240,138,54],[206,56,74]];
@@ -296,6 +261,87 @@ under('integrales_triples_cambio','Corte vertical',(a,d)=>a.heat((x,z)=>d.sph?(x
 hook('newton_multivariable','Error por iteración',(sc,d,p,st)=>{const n=st.trail.length?st.trail.length-1:0,y=Math.log10(Math.max((1-d.x)**2+100*(d.y-d.x*d.x)**2,1e-20)),dr=sc.draw;
  sc.draw=a=>{a.vline(n,'#f5b544');dr.call(sc,a)};
  sc.handles=[{mode:'vx',x:n,y,c:'#f5b544',drag:u=>{const t={trail:[]},sim=S.newton_multivariable;for(let i=0;i<60;i++)if(sim.step(p,t,sim.calc(p,t))===false)break;const k=Math.max(0,Math.min(t.trail.length-1,Math.round(u)));st.trail=k?t.trail.slice(0,k+1):[]}}]},'Arrastra la línea vertical para avanzar o devolver iteraciones.');
-hook('monte_carlo','Repeticiones',(sc,d,p)=>{const sd=d.th||.01,wide=sd*Math.sqrt(p.n/100),x=d.area+sd;sc.x=[d.area-3.6*wide,d.area+3.6*wide];
- sc.handles=[{mode:'vx',x,y:0,c:'#f5b544',drag:u=>({n:p.n*(sd/Math.max(Math.abs(u-d.area),sd*.15))**2})}]},'Doscientos experimentos iguales. Acerca la línea al centro: para una campana más estrecha hacen falta más puntos.')}
+}
+/* ───── sistemas con estructura: la aleta de enfriamiento ───── */
+{const R=String.raw,TOL=1e-6,KMAX=20000;
+const aleta=n=>{const L=.1,m=10,h=L/n;return{n,h,dl:2+(m*h)**2,tb:80,L,m}};
+const thomasA=s=>{const{n,dl,tb}=s,c=new Float64Array(n),g=new Float64Array(n),x=new Float64Array(n);c[0]=-1/dl;g[0]=tb/dl;
+ for(let i=1;i<n;i++){const sub=i===n-1?-2:-1,den=dl-sub*c[i-1];c[i]=i<n-1?-1/den:0;g[i]=-sub*g[i-1]/den}
+ x[n-1]=g[n-1];for(let i=n-2;i>=0;i--)x[i]=g[i]-c[i]*x[i+1];return x};
+const resid=(s,x)=>{const{n,dl,tb}=s;let q=0;for(let i=0;i<n;i++){const l=i?x[i-1]:0,r=i<n-1?x[i+1]:0,ax=i===n-1?dl*x[i]-2*x[i-1]:dl*x[i]-l-r,di=i?0:tb;q+=(di-ax)**2}return Math.sqrt(q)/tb};
+const paso=(s,x,gs)=>{const{n,dl,tb}=s,y=gs?x:new Float64Array(x);for(let i=0;i<n;i++){const l=i?(gs?y[i-1]:x[i-1]):0,r=i<n-1?x[i+1]:0;y[i]=i===n-1?2*(gs?y[i-1]:x[i-1])/dl:((i?0:tb)+l+r)/dl}return y};
+const historia=(s,gs,K)=>{let x=new Float64Array(s.n);const h=[resid(s,x)];let hit=-1;for(let k=1;k<=K;k++){x=paso(s,x,gs);const r=resid(s,x);h.push(r);if(hit<0&&r<TOL)hit=k}return{h,hit,x}};
+const iterar=(s,gs,k)=>{let x=new Float64Array(s.n);for(let i=0;i<k;i++)x=paso(s,x,gs);return x};
+const NM={jac:'Jacobi',gs:'Gauss–Seidel',dir:'Thomas (directo)'},CM={jac:A,gs:V,dir:G};
+S.sistemas_iterativos={title:'Sistemas tridiagonales y métodos iterativos',short:'La aleta de enfriamiento resuelta con eliminación y con iteraciones.',
+eq:[R`-\theta_{i-1}+\big(2+m^2h^2\big)\theta_i-\theta_{i+1}=0`,R`\rho_J=\dfrac{2\cos\frac{\pi}{2n}}{2+m^2h^2},\qquad\rho_{GS}=\rho_J^2`],
+controls:[rng('n','Tramos $n$',2,80,1,10),seg('method','Método',[['jac','Jacobi'],['gs','Gauss–Seidel'],['dir','Thomas']],'jac'),rng('k','Iteraciones $k$',0,KMAX,1,50)],
+cases:[['Malla gruesa',{n:10,method:'jac',k:50}],['Gauss–Seidel',{n:10,method:'gs',k:50}],['Malla fina',{n:40,method:'jac',k:2000}],['Directo',{n:40,method:'dir'}]],anim:['k',0,3000,25],
+calc:p=>{const s=aleta(p.n),th=thomasA(s),rJ=2*Math.cos(Math.PI/(2*p.n))/s.dl,rG=rJ*rJ,pJ=Math.ceil(Math.log(TOL)/Math.log(rJ)),pG=Math.ceil(Math.log(TOL)/Math.log(rG)),
+ K=Math.min(KMAX,Math.max(p.k,Math.ceil(1.15*pJ),20)),HJ=historia(s,false,K),HG=historia(s,true,Math.min(K,Math.max(p.k,Math.ceil(1.3*pG),20))),
+ it=p.method==='dir'?th:iterar(s,p.method==='gs',p.k);let err=0;for(let i=0;i<p.n;i++)err=Math.max(err,Math.abs(it[i]-th[i]));
+ const ex=x=>s.tb*Math.cosh(s.m*(s.L-x))/Math.cosh(s.m*s.L);let disc=0;for(let i=0;i<p.n;i++)disc=Math.max(disc,Math.abs(th[i]-ex((i+1)*s.h)));
+ return{s,th,it,err,disc,rJ,rG,pJ,pG,HJ,HG,K,ex,res:p.method==='dir'?resid(s,th):resid(s,it)}},
+views:[{tab:'Perfil de temperatura',xlab:'distancia a la base (cm)',ylab:R`$\theta$ (K)`,note:'La curva clara es la solución exacta; los puntos verdes, la solución del sistema con Thomas; los de color, el iterado actual.',
+ legend:[[I,'exacta'],[G,'Thomas','dot'],[A,'iterado','dot']],
+ scene:(d,p)=>({x:[-.3,10.3],y:[-4,86],draw:a=>{a.fn(x=>d.ex(x/100),I,{from:0,to:10,w:1.4});const xs=i=>100*(i+1)*d.s.h;
+  for(let i=0;i<p.n;i++)a.dot(xs(i),d.th[i],G,p.n>40?2.5:3.5);
+  if(p.method!=='dir'){const c=CM[p.method];for(let i=0;i<p.n;i++){if(i)a.line(xs(i-1),d.it[i-1],xs(i),d.it[i],c,{w:1.8});a.dot(xs(i),d.it[i],c,p.n>40?2.5:4)}}
+  a.dot(0,80,I,5)}})},
+ {tab:'Convergencia',xlab:'iteración $k$',ylab:'residuo relativo',note:'Cada método reduce el residuo por un factor cercano a su radio espectral en cada iteración. La línea punteada es la tolerancia $10^{-6}$.',
+ legend:[[A,'Jacobi'],[V,'Gauss–Seidel']],
+ scene:(d,p)=>{const X=Math.max(d.K,p.k,10);return{x:[0,X*1.02],y:[-8.5,.5],ylog:true,handles:[{mode:'vx',x:p.k,y:1e-8,c:I,drag:u=>({k:Math.max(0,Math.round(u))})}],draw:a=>{a.hline(TOL,D);
+  for(const[H,c]of[[d.HJ.h,A],[d.HG.h,V]]){const st=Math.max(1,Math.floor(H.length/500)),L=[];for(let k=0;k<H.length;k+=st)L.push([k,Math.max(H[k],1e-9)]);a.poly(L,c,{w:2.2})}
+  a.vline(p.k,I)}}}},
+ {tab:'Costo',table:(d,p)=>{const n=p.n,obs=(H,P)=>H.hit>0?String(H.hit):'más de '+(H.h.length-1);return[['Método','Operaciones por paso','Pasos hasta $10^{-6}$','Operaciones totales'],
+  [['Thomas (directo)','—','—',String(8*n)],['Jacobi',String(5*n),obs(d.HJ),String(5*n*(d.HJ.hit>0?d.HJ.hit:d.pJ))],['Gauss–Seidel',String(5*n),obs(d.HG),String(5*n*(d.HG.hit>0?d.HG.hit:d.pG))],
+  ['Eliminación densa','—','—',String(Math.round(2*n**3/3))]]]}}],
+values:(d,p)=>[[R`$\rho_J$`,f(d.rJ,6)],[R`$\rho_{GS}$`,f(d.rG,6)],['Pasos previstos (Jacobi, GS)',d.pJ+' y '+d.pG],[p.method==='dir'?'Residuo de Thomas':'Diferencia con Thomas',p.method==='dir'?e(d.res,1):e(d.err,2)+' K'],['Error de discretización',e(d.disc,2)+' K']],
+msg:(d,p)=>p.method==='dir'?R`Thomas resuelve el sistema en unas $${8*p.n}$ operaciones, sin iterar. El error frente a la solución exacta de la ecuación, $${e(d.disc,1)}$ K, es el de la discretización y baja como $h^2$.`:
+ d.res<TOL?`${NM[p.method]} ya alcanzó la tolerancia. Duplique $n$ y observe cuántas iteraciones más necesita.`:`Con $k=${p.k}$ el residuo es ${e(d.res,2)}. ${NM[p.method]} necesita del orden de ${p.method==='gs'?d.pG:d.pJ} iteraciones para llegar a $10^{-6}$.`,
+notes:[R`La matriz de la aleta es estrictamente diagonal dominante, por lo que Jacobi y Gauss–Seidel convergen y la eliminación no necesita pivoteo. Al refinar la malla, $\rho_J$ se acerca a $1$ como $1-\frac{\pi^2}{8n^2}$, y el número de iteraciones crece como $n^2$.`,
+ R`Para matrices tridiagonales con este patrón de signos, $\rho_{GS}=\rho_J^2$: un paso de Gauss–Seidel vale por dos de Jacobi.`],
+quiz:[Q('Al duplicar el número de tramos, las iteraciones de Jacobi necesarias se multiplican aproximadamente por',['$2$','$4$','$8$'],1,R`$-\ln\rho_J\approx\frac{\pi^2}{8n^2}$, así que el número de pasos crece como $n^2$.`),
+ Q('¿Qué método conviene para la aleta con 80 tramos?',['Thomas','Jacobi','Gauss–Seidel'],0,'El directo cuesta del orden de $8n$ operaciones; los iterativos, miles de pasos.')]};
+}
+
+/* ───── superficies parametrizadas y cubatura ───── */
+{const R=String.raw,ff=1.2,aa=1.5;
+const gl=n=>{const x=[],w=[];for(let i=1;i<=n;i++){let z=Math.cos(Math.PI*(i-.25)/(n+.5)),dp=0;for(let it=0;it<100;it++){let p0=1,p1=z;for(let k=2;k<=n;k++){const p2=((2*k-1)*z*p1-(k-1)*p0)/k;p0=p1;p1=p2}dp=n*(z*p1-p0)/(z*z-1);const dz=p1/dp;z-=dz;if(Math.abs(dz)<1e-15)break}x.push(z);w.push(2/((1-z*z)*dp*dp))}return{x,w}};
+const SF={esfera:{D:[0,Math.PI,0,2*Math.PI],r:(u,v)=>[Math.sin(u)*Math.cos(v),Math.sin(u)*Math.sin(v),Math.cos(u)],dS:(u,v)=>Math.sin(u),ex:4*Math.PI,lab:[R`$\varphi$`,R`$\theta$`],k:1,txt:R`r=(\sin\varphi\cos\theta,\ \sin\varphi\sin\theta,\ \cos\varphi)`},
+ antena:{D:[0,aa,0,2*Math.PI],r:(u,v)=>[u*Math.cos(v),u*Math.sin(v),u*u/(4*ff)],dS:(u,v)=>u*Math.sqrt(1+u*u/(4*ff*ff)),ex:8*Math.PI*ff*ff/3*((1+aa*aa/(4*ff*ff))**1.5-1),lab:[R`$\rho$`,R`$\theta$`],k:1/1.5,txt:R`r=(\rho\cos\theta,\ \rho\sin\theta,\ \rho^2/4f)`},
+ silla:{D:[-10,10,-10,10],r:(u,v)=>[u,v,u*v/20],dS:(u,v)=>Math.sqrt(1+(u*u+v*v)/400),ex:null,lab:['$x$','$y$'],k:.1,txt:R`z=\dfrac{xy}{20}`}};
+const regla=(F,D,m,n)=>{const[a,b,c,d]=D;if(m==='gauss'){const{x,w}=gl(n);let s=0;for(let i=0;i<n;i++)for(let j=0;j<n;j++)s+=w[i]*w[j]*F((b-a)/2*x[i]+(a+b)/2,(d-c)/2*x[j]+(c+d)/2);return s*(b-a)*(d-c)/4}
+ if(m==='trap'){const N=Math.max(n,2),hu=(b-a)/(N-1),hv=(d-c)/(N-1);let s=0;for(let i=0;i<N;i++)for(let j=0;j<N;j++)s+=(i%(N-1)?1:.5)*(j%(N-1)?1:.5)*F(a+i*hu,c+j*hv);return s*hu*hv}
+ const hu=(b-a)/n,hv=(d-c)/n;let s=0;for(let i=0;i<n;i++)for(let j=0;j<n;j++)s+=F(a+(i+.5)*hu,c+(j+.5)*hv);return s*hu*hv};
+const nodos=(D,m,n)=>{const[a,b,c,d]=D,L=[];if(m==='gauss'){const{x}=gl(n);for(const s of x)for(const t of x)L.push([(b-a)/2*s+(a+b)/2,(d-c)/2*t+(c+d)/2])}else if(m==='trap'){const N=Math.max(n,2);for(let i=0;i<N;i++)for(let j=0;j<N;j++)L.push([a+i*(b-a)/(N-1),c+j*(d-c)/(N-1)])}else for(let i=0;i<n;i++)for(let j=0;j<n;j++)L.push([a+(i+.5)*(b-a)/n,c+(j+.5)*(d-c)/n]);return L};
+SF.silla.ex=regla(SF.silla.dS,SF.silla.D,'gauss',48);
+const proj=(yaw,P)=>{const t=yaw*Math.PI/180,c=Math.cos(t),s=Math.sin(t),[x,y,z]=P;return[c*x-s*y,.88*z-.42*(s*x+c*y)]};
+const NM={mid:'Punto medio',trap:'Trapecio',gauss:'Gauss–Legendre'},CM={mid:A,trap:V,gauss:G};
+S.superficies_cubatura={title:'Área de superficies y cubatura',short:'Malla de parámetros, paralelogramos tangentes y reglas de producto.',
+eq:[R`A(S)=\iint_D\|\mathbf r_u\times\mathbf r_v\|\,du\,dv`,R`\iint g\approx\sum_{i,j}w_iw_j\,g(u_i,v_j)`],
+controls:[seg('surf','Superficie',[['esfera','Esfera'],['antena','Antena'],['silla','Cubierta en silla']],'esfera'),seg('method','Regla',[['mid','Punto medio'],['trap','Trapecio'],['gauss','Gauss']],'mid'),rng('n','Nodos por eje $n$',2,30,1,4),rng('yaw','Giro de la vista',-180,180,1,35,v=>v+R`^\circ`)],
+cases:[['Esfera gruesa',{surf:'esfera',method:'mid',n:3}],['Gauss en la antena',{surf:'antena',method:'gauss',n:4}],['Cubierta con trapecio',{surf:'silla',method:'trap',n:9}]],anim:['n',2,30,1],
+calc:p=>{const s=SF[p.surf],ap=regla(s.dS,s.D,p.method,p.n),ev=p.method==='trap'?Math.max(p.n,2)**2:p.n*p.n;return{s,ap,ex:s.ex,err:Math.abs(ap-s.ex),ev}},
+views:[{tab:'Superficie y malla',note:'Cada celda de la malla de parámetros se convierte en un trozo curvo; el paralelogramo ámbar es su aproximación tangente.',noX:true,noY:true,xlab:'',ylab:'',
+ scene:(d,p)=>{const s=d.s,[a,b,c,e]=s.D,P=(u,v)=>proj(p.yaw,s.r(u,v).map(q=>q*s.k)),m=Math.min(p.n,24);return{x:[-1.6,1.6],y:[-1.25,1.25],equal:true,draw:o=>{
+  for(let i=0;i<=m;i++){const u=a+(b-a)*i/m;o.poly(Array.from({length:61},(_,j)=>P(u,c+(e-c)*j/60)),D,{w:1});const v=c+(e-c)*i/m;o.poly(Array.from({length:61},(_,j)=>P(a+(b-a)*j/60,v)),D,{w:1})}
+  const i0=Math.floor(m/3),j0=Math.floor(m/4),hu=(b-a)/m,hv=(e-c)/m,u0=a+i0*hu,v0=c+j0*hv,h=1e-5,r0=s.r(u0,v0),ru=s.r(u0+h,v0).map((q,k)=>(q-r0[k])/h*hu),rv=s.r(u0,v0+h).map((q,k)=>(q-r0[k])/h*hv),
+  Q=[r0,r0.map((q,k)=>q+ru[k]),r0.map((q,k)=>q+ru[k]+rv[k]),r0.map((q,k)=>q+rv[k])].map(q=>proj(p.yaw,q.map(z=>z*s.k)));o.poly(Q,A,{close:true,fill:'#f5b54466',w:2})}}}},
+ {tab:'Plano de parámetros',xlab:'primer parámetro',ylab:'segundo parámetro',note:R`El color es el factor de estiramiento $\|\mathbf r_u\times\mathbf r_v\|$; los puntos son los nodos de la regla.`,
+ scene:(d,p)=>{const[a,b,c,e]=d.s.D,mx=(b-a)*.04,my=(e-c)*.04;return{x:[a-mx,b+mx],y:[c-my,e+my],draw:o=>{o.heat((u,v)=>u>=a&&u<=b&&v>=c&&v<=e?d.s.dS(u,v):NaN,{name:R`$\|\mathbf r_u\times\mathbf r_v\|$`});o.rect(a,c,b,e,'none',I);
+  for(const[u,v]of nodos(d.s.D,p.method,p.n))o.dot(u,v,CM[p.method],p.n>16?2:3.5)}}}},
+ {tab:'Error y costo',xlab:'evaluaciones (escala log)',ylab:'error absoluto',note:'Para integrandos suaves, la regla de Gauss converge mucho más rápido que las reglas de punto medio y trapecio, cuyo error baja como $1/n^2$.',
+ legend:[[A,'punto medio'],[V,'trapecio'],[G,'Gauss']],
+ scene:(d,p)=>({x:[.5,3.1],y:[-15,1.5],xlog:true,ylog:true,draw:o=>{for(const m of['mid','trap','gauss']){const L=[];for(let n=2;n<=30;n++){const q=Math.max(Math.abs(regla(d.s.dS,d.s.D,m,n)-d.ex),1e-15);L.push([n*n,q])}o.poly(L,CM[m],{w:m===p.method?3.2:1.5})}
+  o.dot(d.ev,Math.max(d.err,1e-15),CM[p.method],7)}})},
+ {tab:'Tabla',table:(d,p)=>[['Regla','Evaluaciones','Área aproximada','Error'],['mid','trap','gauss'].map(m=>{const q=regla(d.s.dS,d.s.D,m,p.n);return[NM[m],String(m==='trap'?Math.max(p.n,2)**2:p.n*p.n),f(q,8),e(Math.abs(q-d.ex),2)]})]}],
+values:(d,p)=>[['Área aproximada',f(d.ap,6)],['Área de referencia',f(d.ex,6)],['Error',e(d.err,2)],['Evaluaciones',String(d.ev)]],
+msg:(d,p)=>p.surf==='esfera'?R`En la esfera el factor es $\sin\varphi$: los nodos cerca de los polos pesan poco. Con $${p.n}$ nodos por eje, ${NM[p.method]} se equivoca en ${e(d.err,1)}.`:
+ p.surf==='antena'?R`La antena con $f=1.2$ m y apertura de radio $1.5$ m tiene unos $7.72$ m² de superficie; la apertura plana tiene $7.07$ m².`:R`La cubierta mide unos $431.6$ m² sobre una planta de $400$ m². El integrando es suave, por eso Gauss alcanza el redondeo con pocos nodos.`,
+notes:[R`La regla de producto con $n$ nodos por eje usa $n^2$ evaluaciones en dos dimensiones y $n^d$ en dimensión $d$.`,R`El área no depende de la parametrización, pero la exactitud de una regla sí: en la esfera el trapecio aprovecha la periodicidad en $\theta$.`],
+quiz:[Q(R`Con la regla de Gauss de $n$ nodos por eje, ¿para qué polinomios es exacta en cada variable?`,[R`grado hasta $n$`,R`grado hasta $2n-1$`,R`grado hasta $n^2$`],1,'Es la misma propiedad de la regla de una variable.'),
+ Q('Al pasar del punto medio con $n=8$ a $n=16$, el error se divide aproximadamente entre',['$2$','$4$','$16$'],1,R`El error de la regla de producto del punto medio es de orden $h^2$.`)]};
+}
+
 window.SIMS=S})();
