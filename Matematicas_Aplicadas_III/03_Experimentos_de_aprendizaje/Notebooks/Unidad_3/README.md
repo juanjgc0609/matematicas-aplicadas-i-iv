@@ -1,4 +1,4 @@
-# Unidad 3. Problemas inversos, datos y cálculo vectorial
+# Unidad 3. Problemas inversos y ajuste de modelos a datos
 
 La secuencia presenta cuadernos y evaluaciones en el orden de aprendizaje de la unidad. Cada entrega aparece después de los contenidos que utiliza.
 
@@ -25,12 +25,12 @@ La secuencia presenta cuadernos y evaluaciones en el orden de aprendizaje de la 
 </li>
 <li class="sequence-notebook">
 <p class="sequence-label">Cuaderno 12</p>
-<h2>Campos vectoriales e integrales de línea y de superficie</h2>
-<a class="sequence-open" href="Cuaderno_12_campos_vectoriales_e_integrales_de_linea_y_superficie.ipynb">Abrir cuaderno</a>
+<h2>Mínimos cuadrados con restricciones</h2>
+<a class="sequence-open" href="Cuaderno_12_minimos_cuadrados_con_restricciones.ipynb">Abrir cuaderno</a>
 </li>
 <li class="sequence-assessment">
 <p class="sequence-label">Entrega 7</p>
-<h2>PCA, análisis de datos y cálculo vectorial aplicado</h2>
-<a class="sequence-open" href="../../../04_Evaluacion_de_resultados/Entregas/Entrega_07_pca_analisis_datos_calculo_vectorial.ipynb">Abrir entrega</a>
+<h2>Componentes principales y mínimos cuadrados con restricciones</h2>
+<a class="sequence-open" href="../../../04_Evaluacion_de_resultados/Entregas/Entrega_07_pca_y_minimos_cuadrados_con_restricciones.ipynb">Abrir entrega</a>
 </li>
 </ol>

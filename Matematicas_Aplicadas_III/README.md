@@ -3,7 +3,7 @@
 **Universidad Icesi · Curso 11356-CFT**
 Álgebra lineal numérica, problemas inversos y análisis de datos para aplicaciones de ingeniería y ciencias.
 
-El curso desarrolla sistemas lineales, subespacios y ortogonalidad, mínimos cuadrados, métodos espectrales, problemas inversos, análisis de datos y cálculo vectorial aplicado. Los doce cuadernos presentan los contenidos en la secuencia de aprendizaje del curso.
+El curso desarrolla sistemas lineales, subespacios y ortogonalidad, mínimos cuadrados, valores propios y descomposición en valores singulares con sus métodos numéricos, problemas inversos y ajuste de modelos a datos. Los doce cuadernos presentan los contenidos en la secuencia de aprendizaje del curso.
 
 ## Resultados de aprendizaje
 
@@ -14,7 +14,7 @@ Al finalizar Matemáticas Aplicadas III, el estudiante podrá:
 - **RA3.** Formula problemas de mínimos cuadrados y valida modelos de ajuste con datos y criterios de error pertinentes.
 - **RA4.** Interpreta valores propios, diagonalización y SVD para describir estructura, modos dominantes y aproximaciones de matrices.
 - **RA5.** Formula problemas inversos y de ajuste no lineal, justifica regularización y analiza resultados con herramientas como PCA.
-- **RA6.** Selecciona métodos numéricos para sistemas de gran escala e interpreta campos, integrales de línea y superficie y teoremas integrales en modelos de ciencia e ingeniería.
+- **RA6.** Selecciona métodos numéricos para sistemas y problemas de valores propios de gran escala, e incorpora restricciones físicas exactas al ajustar modelos a datos de ciencia e ingeniería.
 
 Estos resultados orientan el trabajo con los cuadernos, las actividades y los problemas aplicados del curso.
 

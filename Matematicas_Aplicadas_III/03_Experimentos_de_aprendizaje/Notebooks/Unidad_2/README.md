@@ -1,4 +1,4 @@
-# Unidad 2. Mínimos cuadrados y análisis espectral
+# Unidad 2. Mínimos cuadrados, valores propios y SVD
 
 La secuencia presenta cuadernos y evaluaciones en el orden de aprendizaje de la unidad. Cada entrega aparece después de los contenidos que utiliza.
 
@@ -30,8 +30,8 @@ La secuencia presenta cuadernos y evaluaciones en el orden de aprendizaje de la 
 </li>
 <li class="sequence-notebook">
 <p class="sequence-label">Cuaderno 8</p>
-<h2>Métodos numéricos espectrales y discos de Gershgorin</h2>
-<a class="sequence-open" href="Cuaderno_08_metodos_numericos_espectrales_Gershgorin.ipynb">Abrir cuaderno</a>
+<h2>Cálculo numérico de valores propios y discos de Gershgorin</h2>
+<a class="sequence-open" href="Cuaderno_08_calculo_numerico_valores_propios_Gershgorin.ipynb">Abrir cuaderno</a>
 </li>
 <li class="sequence-assessment">
 <p class="sequence-label">Entrega 5</p>

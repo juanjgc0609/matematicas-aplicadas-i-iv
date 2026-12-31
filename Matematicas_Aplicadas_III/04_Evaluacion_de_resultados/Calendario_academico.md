@@ -164,7 +164,7 @@ Jornada de Solución de Problemas 1. Evaluación individual de la Unidad 1; esta
 
 ### Semana 6
 
-**Unidad 2. Mínimos cuadrados y análisis espectral**
+**Unidad 2. Mínimos cuadrados, valores propios y SVD**
 
 ::::{div}
 :class: calendar-classes
@@ -182,7 +182,7 @@ Un sistema sin solución. Las ecuaciones normales. Resolver con QR.
 
 **Clase 2**
 
-Lectura geométrica. Mediciones de distinta precisión e incertidumbre de los parámetros. Modelos que se vuelven lineales.
+Lectura geométrica. Mediciones de distinta exactitud y sensibilidad de los parámetros. Modelos que se vuelven lineales.
 :::
 ::::
 
@@ -195,7 +195,7 @@ Lectura geométrica. Mediciones de distinta precisión e incertidumbre de los pa
 
 ### Semana 7
 
-**Unidad 2. Mínimos cuadrados y análisis espectral**
+**Unidad 2. Mínimos cuadrados, valores propios y SVD**
 
 ::::{div}
 :class: calendar-classes
@@ -226,7 +226,7 @@ Modelos lineales en los parámetros. Medir la calidad del ajuste.
 
 ### Semana 8
 
-**Unidad 2. Mínimos cuadrados y análisis espectral**
+**Unidad 2. Mínimos cuadrados, valores propios y SVD**
 
 ::::{div}
 :class: calendar-classes
@@ -236,7 +236,7 @@ Modelos lineales en los parámetros. Medir la calidad del ajuste.
 
 **Clase 1**
 
-Sobreajuste y validación. Sesgo, varianza y validación cruzada. Series de tiempo: un modelo autorregresivo.
+Sobreajuste y validación. Validación cruzada. Predecir una serie con sus valores anteriores.
 :::
 
 :::{div}
@@ -257,7 +257,7 @@ Valores y vectores propios. Diagonalización. Multiplicidades y matrices no diag
 
 ### Semana 9
 
-**Unidad 2. Mínimos cuadrados y análisis espectral**
+**Unidad 2. Mínimos cuadrados, valores propios y SVD**
 
 ::::{div}
 :class: calendar-classes
@@ -288,7 +288,7 @@ El teorema espectral. Formas cuadráticas y ejes principales. La descomposición
 
 ### Semana 10
 
-**Unidad 2. Mínimos cuadrados y análisis espectral**
+**Unidad 2. Mínimos cuadrados, valores propios y SVD**
 
 ::::{div}
 :class: calendar-classes
@@ -319,7 +319,7 @@ Discos de Gershgorin. El método de potencias. Iteración inversa con desplazami
 
 ### Semana 11
 
-**Unidad 2. Mínimos cuadrados y análisis espectral**
+**Unidad 2. Mínimos cuadrados, valores propios y SVD**
 
 ::::{div}
 :class: calendar-classes
@@ -329,7 +329,7 @@ Discos de Gershgorin. El método de potencias. Iteración inversa con desplazami
 
 **Clase 1**
 
-Aplicación: importancia en una red. Matrices grandes y dispersas. Partir una red en dos: el vector de Fiedler.
+Aplicación: la carga de pandeo de una columna. Matrices grandes y dispersas. Partir una red en dos: el vector de Fiedler.
 :::
 
 :::{div}
@@ -350,7 +350,7 @@ Jornada de Solución de Problemas 2. Evaluación individual de la Unidad 2; esta
 
 ### Semana 12
 
-**Unidad 3. Problemas inversos, datos y cálculo vectorial**
+**Unidad 3. Problemas inversos y ajuste de modelos a datos**
 
 ::::{div}
 :class: calendar-classes
@@ -381,7 +381,7 @@ Resolver los sistemas regularizados. Regresión de cresta e información previa.
 
 ### Semana 13
 
-**Unidad 3. Problemas inversos, datos y cálculo vectorial**
+**Unidad 3. Problemas inversos y ajuste de modelos a datos**
 
 ::::{div}
 :class: calendar-classes
@@ -412,7 +412,7 @@ Identificabilidad. Ajuste geométrico de una circunferencia. Datos atípicos y p
 
 ### Semana 14
 
-**Unidad 3. Problemas inversos, datos y cálculo vectorial**
+**Unidad 3. Problemas inversos y ajuste de modelos a datos**
 
 ::::{div}
 :class: calendar-classes
@@ -422,7 +422,7 @@ Identificabilidad. Ajuste geométrico de una circunferencia. Datos atípicos y p
 
 **Clase 1**
 
-Mínimos locales y puntos iniciales. Localizar una fuente por los tiempos de llegada. Estimar mientras llegan los datos: el filtro de Kalman.
+Mínimos locales y puntos iniciales. Localizar una fuente por los tiempos de llegada. Estimar mientras llegan los datos: mínimos cuadrados recursivos.
 :::
 
 :::{div}
@@ -443,7 +443,7 @@ Covarianza y varianza en una dirección. Componentes principales. ¿Centrar y es
 
 ### Semana 15
 
-**Unidad 3. Problemas inversos, datos y cálculo vectorial**
+**Unidad 3. Problemas inversos y ajuste de modelos a datos**
 
 ::::{div}
 :class: calendar-classes
@@ -461,7 +461,7 @@ Detección de anomalías con la distancia de Mahalanobis. Validación sin fuga d
 
 **Clase 2**
 
-Integrales de línea. Campos conservativos. Superficies e integrales de flujo. Los teoremas integrales.
+Ajustar cumpliendo condiciones exactas. Multiplicadores de Lagrange y el sistema KKT. Dos formas de resolverlo y una que falla. Los multiplicadores como sensibilidades.
 :::
 ::::
 
@@ -474,7 +474,7 @@ Integrales de línea. Campos conservativos. Superficies e integrales de flujo. L
 
 ### Semana 16
 
-**Unidad 3. Problemas inversos, datos y cálculo vectorial**
+**Unidad 3. Problemas inversos y ajuste de modelos a datos**
 
 ::::{div}
 :class: calendar-classes
@@ -484,7 +484,7 @@ Integrales de línea. Campos conservativos. Superficies e integrales de flujo. L
 
 **Clase 1**
 
-Ley de Gauss. De un principio de conservación a una ecuación diferencial. El flujo de calor a través de una frontera.
+Ajustes por tramos con condiciones de empalme. Reconciliación de datos en una planta. Restricciones de desigualdad: concentraciones no negativas.
 :::
 
 :::{div}
@@ -515,7 +515,7 @@ Jornada de Solución de Problemas 3. Evaluación individual de la Unidad 3; esta
 ::::{div}
 :class: academic-card
 
-**Unidad 2. Mínimos cuadrados y análisis espectral**
+**Unidad 2. Mínimos cuadrados, valores propios y SVD**
 
 **Semanas.** 6–11
 
@@ -525,7 +525,7 @@ Jornada de Solución de Problemas 3. Evaluación individual de la Unidad 3; esta
 ::::{div}
 :class: academic-card
 
-**Unidad 3. Problemas inversos, datos y cálculo vectorial**
+**Unidad 3. Problemas inversos y ajuste de modelos a datos**
 
 **Semanas.** 12–16
 
@@ -553,7 +553,7 @@ Jornada de Solución de Problemas 3. Evaluación individual de la Unidad 3; esta
 
 **Fecha.** Semana 11, clase 2.
 
-**Contenido.** Unidad 2. Mínimos cuadrados y análisis espectral.
+**Contenido.** Unidad 2. Mínimos cuadrados, valores propios y SVD.
 
 **Modalidad.** Resolución individual.
 ::::
@@ -565,7 +565,7 @@ Jornada de Solución de Problemas 3. Evaluación individual de la Unidad 3; esta
 
 **Fecha.** Semana 16, clase 2.
 
-**Contenido.** Unidad 3. Problemas inversos, datos y cálculo vectorial.
+**Contenido.** Unidad 3. Problemas inversos y ajuste de modelos a datos.
 
 **Modalidad.** Resolución individual.
 ::::
@@ -587,7 +587,7 @@ Jornada de Solución de Problemas 3. Evaluación individual de la Unidad 3; esta
 ::::{div}
 :class: academic-card
 
-### Unidad 2. Mínimos cuadrados y análisis espectral
+### Unidad 2. Mínimos cuadrados, valores propios y SVD
 
 - Entrega 4. Mínimos cuadrados, ajuste de datos y validación
 
@@ -597,9 +597,9 @@ Jornada de Solución de Problemas 3. Evaluación individual de la Unidad 3; esta
 ::::{div}
 :class: academic-card
 
-### Unidad 3. Problemas inversos, datos y cálculo vectorial
+### Unidad 3. Problemas inversos y ajuste de modelos a datos
 
 - Entrega 6. Problemas inversos, regularización y ajuste no lineal
 
-- Entrega 7. Componentes principales y cálculo vectorial
+- Entrega 7. Componentes principales y mínimos cuadrados con restricciones
 ::::
