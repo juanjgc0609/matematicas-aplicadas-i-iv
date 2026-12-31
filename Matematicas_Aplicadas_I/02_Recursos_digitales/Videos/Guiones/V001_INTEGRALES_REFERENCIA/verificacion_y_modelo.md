@@ -11,4 +11,4 @@ Reproducción en `verificacion_numerica/verificar_V000_V001.py` (NumPy 2.5.3, Sc
 
 ## Estado
 
-Corte final aprobado. La escena 9 se actualizó al Laboratorio 3 y requiere nueva voz y sincronía; las marcas de pausa del corte original se conservan como indicaciones en Dirección visual.
+Corte final aprobado. La escena 9 se actualizó al Laboratorio 3 vigente, el tanque de agua lluvia, y requiere nueva voz, sincronía y animación de la tarjeta del laboratorio; las marcas de pausa del corte original se conservan como indicaciones en Dirección visual.

@@ -8,7 +8,7 @@
 - **Bloque conceptual:** derivada como tasa instantánea de cambio, estimación mediante datos muestreados y compromiso entre resolución temporal y ruido.
 - **Pregunta central:** ¿cómo distinguimos el valor actual de una señal de la rapidez con que está cambiando?
 - **Cuadernos:** Cuaderno 06 — La derivada; Cuaderno 8 — Diferenciación numérica.
-- **Laboratorio:** Laboratorio 2 — Optimización de un parámetro operativo (transferencia en las escenas 8 y 9).
+- **Laboratorio:** Laboratorio 2 — ¿Cuándo cosechar un bosque? (transferencia en la escena 9).
 - **Entregas:** Entrega 4 — Diferenciación numérica y optimización en una variable; Entrega 5 — Derivadas, aproximación y optimización.
 - **Simuladores:** `simulador_derivada.html`; `simulador_diferencias_finitas.html`.
 - **Duración estimada:** 992 palabras habladas en 9 escenas; 6:50 de locución a 145 ppm y aproximadamente 7:23 con una reserva editorial del 8 % para pausas. Es estimación de lectura, no timestamp ni duración de montaje.
@@ -18,13 +18,14 @@
 - **Límites:** `Δf/Δt` es una aproximación didáctica a la tasa; no se presenta como algoritmo universal de los relés. Vector shift, RoCoF y LFDD son mecanismos distintos. No se afirma un intervalo óptimo de muestreo de 0.02 s.
 - **Tratamiento visual escrito:** una sola curva de frecuencia mantiene el hilo; secante a tangente; cronología de caída, frenado, meseta y segundo descenso; umbrales de RoCoF y LFDD separados; ventana corta/larga con ruido sintético; transferencia final a `J(q)` del Laboratorio 2.
 - **Voz de referencia registrada:** Andrés, según la biblia de voz vigente del repositorio Manim. La ficha histórica que menciona Kokoro `em_alex` se conserva como antecedente, no como selección vigente.
-- **Estado:** episodio de referencia; la matriz maestra registra el corte `V000_final_1080p30.mp4` (363.3 s). La narración de las escenas 1 a 7 se conserva; el cierre (escenas 8 y 9) se actualizó al Laboratorio 2 y requiere nueva voz y sincronía antes de un corte de revisión.
+- **Estado:** episodio de referencia; la matriz maestra registra el corte `V000_final_1080p30.mp4` (363.3 s). La narración de las escenas 1 a 7 se conserva; el cierre (escenas 8 y 9) se actualizó al Laboratorio 2 vigente, la edad de cosecha de un bosque, y requiere nueva voz y sincronía antes de un corte de revisión.
 
 ## Verificación matemática y factual
 
 - La pendiente de secante entre `t` y `t+h` es `[f(t+h)-f(t)]/h`; bajo las condiciones apropiadas, su límite cuando `h→0` es `f'(t)`.
 - La frecuencia se expresa en Hz y RoCoF en Hz/s. Un umbral de tasa y un umbral de valor no son intercambiables.
-- En el caso del Laboratorio 2, `J(q)=0.4q²+50/q`; `J'(2)=−10.9` y `J'(5)=2`. El signo de la pendiente permite anticipar si aumentar ligeramente q reduce o aumenta J, sin revelar el óptimo de V005.
+- En el modelo de bombeo de V005, `J(q)=0.4q²+50/q`; `J'(2)=−10.9` y `J'(5)=2`. El signo de la pendiente permite anticipar si aumentar ligeramente q reduce o aumenta J, sin revelar el óptimo de V005.
+- En el Laboratorio 2, el valor presente de una cosecha a la edad t es `W(t)=pV(t)e^(−rt)` y `W'(t)=pe^(−rt)(V'(t)−rV(t))`: W crece mientras `V'/V>r`. El video enuncia la regla sin deducirla.
 - Para el evento de 2019, las fuentes describen ≈150 MW asociados a vector shift; 350–430 MW adicionales estimados por protecciones RoCoF; caída inicial conjunta superior a 1,130 MW; umbral RoCoF de 0.125 Hz/s; recuperación inicial a ≈49.1/49.2 Hz; pérdida posterior de 210 MW en GT1A; segunda caída y LFDD al cruzar 48.8 Hz.
 - Ofgem final registra 892 MW de demanda neta desconectada localmente; el informe técnico ESO registra 931 MW reportados por DNO. Son bases de registro distintas. La reducción neta de ≈350 MW vista desde transmisión tampoco equivale a esas cifras.
 - No aparece en el guion una cifra de 0.02 s. El compromiso ventana–ruido se ilustra cualitativamente con señal sintética y sin afirmar un óptimo universal.

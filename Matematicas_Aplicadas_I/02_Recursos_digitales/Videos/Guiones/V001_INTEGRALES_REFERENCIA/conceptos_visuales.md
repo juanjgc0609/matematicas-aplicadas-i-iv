@@ -69,7 +69,7 @@ La visualización debe construir la idea, no decorar la narración. Los siguient
 ## S09 — Del modelo al Laboratorio 3
 - **Ancla de voz:** Electricidad, agua, movimiento y población: tasas distintas, una estructura común.
 - **Entrada de la acción visual:** «La cantidad final es la inicial más lo acumulado.»
-- **Idea visual:** Las aplicaciones convergen en Q(b)=Q(a)+∫r; curva de potencia con trapecio, Simpson y referencia adaptativa; enfriamiento con solución exacta y pasos de Euler; lema final.
-- **Cámara y composición:** Tres columnas que convergen al centro; dos paneles del laboratorio; plano limpio con el lema.
+- **Idea visual:** Las aplicaciones convergen en Q(b)=Q(a)+∫r; hietograma con trapecios de distinto ancho; tanque que se vacía; nivel simulado con Euler para tres tanques; lema final.
+- **Cámara y composición:** Tres columnas que convergen al centro; tres paneles del laboratorio; plano limpio con el lema.
 - **Inferencia matemática:** La cantidad final es la inicial más lo acumulado; elegir método es una decisión justificada por la pregunta.
-- **Datos/fórmulas:** Q(b)=Q(a)+\int_a^br(t)\,dt;\quad Q_0=Q(a) Laboratorio 3: energía a partir de potencia variable (trapecio, Simpson y referencia adaptativa); enfriamiento de Newton con Euler, solución exacta, error y estabilidad.
+- **Datos/fórmulas:** Q(b)=Q(a)+\int_a^br(t)\,dt;\quad Q_0=Q(a) Laboratorio 3: volumen de entrada por trapecio en malla irregular; Torricelli A₀h'=−c√h; nivel A h'=Q(t)−c√h con Euler.

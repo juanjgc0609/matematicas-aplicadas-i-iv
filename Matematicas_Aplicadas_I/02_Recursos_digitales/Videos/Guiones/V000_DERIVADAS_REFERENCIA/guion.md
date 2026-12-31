@@ -5,7 +5,7 @@
 **ID curricular:** `VID-MAI-U2-01`  
 **Resultado de aprendizaje:** RA3  
 **Cuadernos:** Cuaderno 06 — La derivada; Cuaderno 8 — Diferenciación numérica  
-**Laboratorio:** Laboratorio 2 — Optimización de un parámetro operativo (transferencia en las escenas 8 y 9)  
+**Laboratorio:** Laboratorio 2 — ¿Cuándo cosechar un bosque? (transferencia en la escena 9)  
 **Entregas:** Entrega 4 — Diferenciación numérica y optimización en una variable; Entrega 5 — Derivadas, aproximación y optimización  
 **Simuladores:** `simulador_derivada.html`; `simulador_diferencias_finitas.html`  
 **Estado:** episodio de referencia con corte final registrado (`V000_final_1080p30.mp4`); narración de las escenas 1 a 7 conservada; cierre (escenas 8 y 9) actualizado al Laboratorio 2, pendiente de grabación de voz y sincronía.  
@@ -175,11 +175,11 @@ Los datos de ruido son sintéticos. No mostrar un intervalo óptimo numérico ni
 
 **Narración**
 
-La misma idea sirve para estudiar una decisión. En el Laboratorio dos se modela el costo de operar una bomba como jota de q igual a cero coma cuatro q al cuadrado más cincuenta sobre q. Su derivada, jota prima de q, es cero coma ocho q menos cincuenta sobre q al cuadrado: indica cómo cambia el costo cuando modificamos el caudal.
+La misma idea sirve para estudiar una decisión. Un modelo sencillo del costo de bombear un volumen fijo de agua es jota de q igual a cero coma cuatro q al cuadrado más cincuenta sobre q. Su derivada, jota prima de q, es cero coma ocho q menos cincuenta sobre q al cuadrado: indica cómo cambia el costo cuando modificamos el caudal.
 
 En q igual a dos, la pendiente vale menos diez coma nueve; cerca de ese punto, aumentar el caudal reduce el costo. En q igual a cinco, vale dos; allí, aumentarlo eleva el costo. Esa lectura del signo es una parte de la decisión, no la solución completa.
 
-En el laboratorio definirás el intervalo de caudal admisible, compararás la búsqueda numérica del mínimo con la condición de primer orden y observarás cómo cambian la decisión y el costo al variar los parámetros del modelo. La recomendación deberá respetar las restricciones y explicar qué información haría falta para usarla en una planta real.
+Encontrar dónde se detiene ese cambio de signo es la pregunta de la optimización, y la responderemos en el video de optimización.
 
 **Dirección visual**
 
@@ -191,7 +191,7 @@ Transformar la señal de frecuencia en la curva `J(q)`. Mostrar dos tangentes: u
 
 **Fidelidad**
 
-Utilizar los valores del Laboratorio 2. No asignar unidades físicas que el laboratorio no especifica. No anticipar el valor óptimo de V005.
+El modelo de bombeo es el mismo de V005 y no pertenece a ningún laboratorio. No asignar unidades físicas que el modelo no especifica. No anticipar el valor óptimo de V005.
 
 ## Escena 9 — La pregunta correcta depende de lo que cambia
 
@@ -199,19 +199,19 @@ Utilizar los valores del Laboratorio 2. No asignar unidades físicas que el labo
 
 Una frecuencia puede estar baja y recuperándose; otra puede estar cerca de su valor habitual y cayendo con rapidez. Una pendiente no es el valor de una señal: describe cómo cambia.
 
-En el Laboratorio dos usarás esa lectura para analizar el costo de operación de una bomba, comparar métodos de búsqueda y justificar un caudal dentro de un intervalo admisible. La derivada convierte la pendiente en información para decidir; los datos y las restricciones determinan si esa decisión tiene sentido en la aplicación.
+En el Laboratorio dos usarás esa lectura para decidir cuándo cortar un bosque. Esperar da más madera, pero el dinero futuro vale menos. Conviene esperar mientras la madera crezca, en proporción, más rápido que la tasa de descuento, y cortar cuando las dos tasas se igualen. Esa tasa de crecimiento nadie la mide directamente: la estimarás a partir de inventarios con diferencias finitas y con un modelo ajustado, y verás cuánto cambia la recomendación cuando cambian los datos y la tasa de descuento. La derivada convierte la pendiente en información para decidir; los datos determinan si esa decisión es confiable.
 
 **Dirección visual**
 
-Volver a la curva de frecuencia y superponer una tangente en dos momentos: caída pronunciada y meseta. Terminar con la misma línea visual de V005, donde la pendiente se interpreta como cambio del costo.
+Volver a la curva de frecuencia y superponer una tangente en dos momentos: caída pronunciada y meseta. Transición a una tarjeta del Laboratorio 2: una curva creciente de volumen de madera $V(t)$, la tasa relativa $\frac{V'}{V}$ que decrece con la edad y una recta horizontal en la tasa de descuento $r$; el corte se marca donde se cruzan, sin valores numéricos. Puntos de inventario cada cinco años sobre la curva de volumen.
 
 **Formulación y datos en pantalla**
 
-Curva de frecuencia con dos tangentes: pendiente pronunciada en la caída y casi nula en la meseta; transición a la curva `J(q)` de V005.
+Curva de frecuencia con dos tangentes: pendiente pronunciada en la caída y casi nula en la meseta. Laboratorio 2: $W(t)=p\,V(t)\,e^{-rt}$; $W'(t)=p\,e^{-rt}\big(V'(t)-r\,V(t)\big)$; se corta cuando $\frac{V'(t)}{V(t)}=r$.
 
 **Fidelidad**
 
-Cierre conceptual sin introducir una nueva aplicación ni un nuevo método.
+La regla $\frac{V'}{V}=r$ se deduce de $W'(t)=0$ y es la que el Laboratorio 2 pide demostrar en su punto 1.1; el video la enuncia sin deducirla. No mostrar edades de corte, parámetros del modelo de crecimiento ni datos del inventario, porque son parte del trabajo del laboratorio.
 
 ## Notas de fidelidad y límites
 

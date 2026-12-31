@@ -122,17 +122,17 @@ Usar la misma señal de frecuencia, ahora con puntos de muestreo y ruido sintét
 
 **Narración**
 
-La misma idea sirve para estudiar una decisión. En el Laboratorio dos se modela el costo de operar una bomba como `J(q)=0,4q²+50/q`. Su derivada es `J'(q)=0,8q−50/q²`: indica cómo cambia el costo cuando modificamos el caudal.
+La misma idea sirve para estudiar una decisión. Un modelo sencillo del costo de bombear un volumen fijo de agua es `J(q)=0,4q²+50/q`. Su derivada es `J'(q)=0,8q−50/q²`: indica cómo cambia el costo cuando modificamos el caudal.
 
 En `q=2`, la pendiente vale menos diez coma nueve; cerca de ese punto, aumentar el caudal reduce el costo. En `q=5`, vale dos; allí, aumentarlo eleva el costo. Esa lectura del signo es una parte de la decisión, no la solución completa.
 
-En el laboratorio definirás el intervalo de caudal admisible, compararás la búsqueda numérica del mínimo con la condición de primer orden y observarás cómo cambian la decisión y el costo al variar los parámetros del modelo. La recomendación deberá respetar las restricciones y explicar qué información haría falta para usarla en una planta real.
+Encontrar dónde se detiene ese cambio de signo es la pregunta de la optimización, y la responderemos en el video de optimización.
 
 **Dirección visual**
 
 Transformar la señal de frecuencia en la curva `J(q)`. Mostrar dos tangentes: una descendente en q=2 con J′(2)=−10.9 y otra ascendente en q=5 con J′(5)=2. No revelar aún el punto mínimo. El cursor recorre la curva y deja la pregunta de optimización.
 
-**Fidelidad**: utilizar los valores del Laboratorio 2. No asignar unidades físicas que el laboratorio no especifica. No anticipar el valor óptimo de V005.
+**Fidelidad**: el modelo de bombeo es el mismo de V005 y no pertenece a ningún laboratorio. No asignar unidades físicas que el modelo no especifica. No anticipar el valor óptimo de V005.
 
 ### Escena 9 — La pregunta correcta depende de lo que cambia
 
@@ -140,13 +140,13 @@ Transformar la señal de frecuencia en la curva `J(q)`. Mostrar dos tangentes: u
 
 Una frecuencia puede estar baja y recuperándose; otra puede estar cerca de su valor habitual y cayendo con rapidez. Una pendiente no es el valor de una señal: describe cómo cambia.
 
-En el Laboratorio dos usarás esa lectura para analizar el costo de operación de una bomba, comparar métodos de búsqueda y justificar un caudal dentro de un intervalo admisible. La derivada convierte la pendiente en información para decidir; los datos y las restricciones determinan si esa decisión tiene sentido en la aplicación.
+En el Laboratorio dos usarás esa lectura para decidir cuándo cortar un bosque. Esperar da más madera, pero el dinero futuro vale menos. Conviene esperar mientras la madera crezca, en proporción, más rápido que la tasa de descuento, y cortar cuando las dos tasas se igualen. Esa tasa de crecimiento nadie la mide directamente: la estimarás a partir de inventarios con diferencias finitas y con un modelo ajustado, y verás cuánto cambia la recomendación cuando cambian los datos y la tasa de descuento. La derivada convierte la pendiente en información para decidir; los datos determinan si esa decisión es confiable.
 
 **Dirección visual**
 
-Volver a la curva de frecuencia y superponer una tangente en dos momentos: caída pronunciada y meseta. Terminar con la misma línea visual de V005, donde la pendiente se interpreta como cambio del costo.
+Volver a la curva de frecuencia y superponer una tangente en dos momentos: caída pronunciada y meseta. Transición a una tarjeta del Laboratorio 2: curva de volumen de madera `V(t)`, tasa relativa `V'/V` decreciente y recta horizontal en `r`; el corte se marca en el cruce, sin valores numéricos.
 
-**Fidelidad**: cierre conceptual sin introducir una nueva aplicación ni un nuevo método.
+**Fidelidad**: la regla `V'/V=r` se enuncia sin deducirla, porque el Laboratorio 2 pide demostrarla. No mostrar edades de corte ni datos del inventario.
 
 ## Cierre editorial y de documentación
 

@@ -21,7 +21,7 @@ El siguiente corte debe partir del guion y storyboard actuales. Revalidar las nu
 3. Velocidad variable → intervalos → rectángulos y sumas izquierda/derecha.
 4. Refinamiento visual → brecha que se cierra → integral definida.
 5. Después de definir la integral, se desarrollan los casos de demanda eléctrica (elección de n), tanque (caudal decreciente y condición inicial), y población (tasa no monótona y cambio neto).
-6. El cierre conecta las ideas de acumulación con el Laboratorio 3: cuadratura de energía y enfriamiento de Newton con Euler. Colab 12 queda como recurso independiente.
+6. El cierre conecta las ideas de acumulación con el Laboratorio 3: volumen de una tormenta por trapecio, vaciado por Torricelli y nivel simulado con Euler para dimensionar un tanque de agua lluvia.
 
 ## Verificación de los datos
 

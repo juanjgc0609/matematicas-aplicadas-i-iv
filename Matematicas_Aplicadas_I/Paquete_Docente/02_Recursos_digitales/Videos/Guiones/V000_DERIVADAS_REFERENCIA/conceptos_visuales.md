@@ -69,7 +69,7 @@ La visualización debe construir la idea, no decorar la narración. Los siguient
 ## S09 — La pregunta correcta depende de lo que cambia
 - **Ancla de voz:** Una frecuencia puede estar baja y recuperándose; otra puede estar cerca de su valor habitual y cayendo con rapidez.
 - **Entrada de la acción visual:** «Una pendiente no es el valor de una señal»
-- **Idea visual:** Alternar pendiente pronunciada y casi nula; transicionar al costo.
+- **Idea visual:** Alternar pendiente pronunciada y casi nula; transicionar a la tarjeta del Laboratorio 2: volumen de madera, tasa relativa decreciente y recta en r.
 - **Cámara y composición:** Reutilizar motivo de la secante; terminar en plano limpio, sin lista de fórmulas.
 - **Inferencia matemática:** La derivada describe cómo cambia una cantidad.
-- **Datos/fórmulas:** Curva de frecuencia con dos tangentes: pendiente pronunciada en la caída y casi nula en la meseta; transición a la curva J(q) de V005.
+- **Datos/fórmulas:** Curva de frecuencia con dos tangentes. Laboratorio 2: W(t)=pV(t)e^(−rt); se corta cuando V'(t)/V(t)=r.

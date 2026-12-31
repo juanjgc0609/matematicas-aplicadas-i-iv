@@ -178,11 +178,11 @@ La curva sube y cae. Franjas faltantes y sobrantes se rayan con patrones distint
 
 **Narración**
 
-Electricidad, agua, movimiento y población: tasas distintas, una estructura común. La cantidad final es la inicial más lo acumulado. En el Laboratorio tres aplicarás estas ideas a dos procesos. Primero estimarás la energía a partir de una potencia cambiante y compararás reglas de cuadratura con una referencia de alta precisión. Después estudiarás el enfriamiento de Newton: implementarás el método de Euler, compararás la trayectoria aproximada con la solución exacta y analizarás cómo el tamaño del paso afecta el error y la estabilidad. No basta con obtener una curva: justificarás qué método responde mejor a cada pregunta.
+Electricidad, agua, movimiento y población: tasas distintas, una estructura común. La cantidad final es la inicial más lo acumulado. En el Laboratorio tres usarás esta idea para dimensionar un tanque de agua lluvia. Un pluviógrafo registra la intensidad de una tormenta en instantes irregulares; con la regla del trapecio calcularás cuánta agua entra. Una prueba de vaciado te dirá cuánta sale por el goteo. Y como durante la tormenta el agua entra y sale al mismo tiempo, simularás el nivel con el método de Euler para encontrar el tanque más pequeño que no se desborda. No basta con obtener una curva: justificarás cada cifra que recomiendes.
 
 **Visual y ritmo**
 
-Presentar una tarjeta «Laboratorio 3» y dividirla en dos aplicaciones. A la izquierda, una curva de potencia variable alimenta un totalizador de energía; mostrar trapecio, Simpson y la referencia adaptativa como métodos para el modelo energético. A la derecha, representar el enfriamiento de Newton con la curva exacta y pasos de Euler; comparar trayectorias y señalar el efecto del tamaño de paso en el error. Cerrar con «calcular · comparar · justificar». No mostrar una entrega de rectángulos de `x²+1` como si fuera el laboratorio ni anunciar un simulador inexistente.
+Presentar una tarjeta «Laboratorio 3» en tres momentos: hietograma con registros no equiespaciados y trapecios de distinto ancho (entrada); tanque que se vacía por un orificio (salida, Torricelli); nivel simulado con Euler para tres tanques y una línea en la altura del tanque, que el más pequeño cruza. Sin valores numéricos del laboratorio. Cerrar con «medir · simular · decidir».
 
 
 ## Verificación matemática y datos que se muestran

@@ -191,11 +191,11 @@ Modelo sintético de la escena Manim del máster. Ambas sumas quedan por debajo 
 
 **Narración**
 
-Electricidad, agua, movimiento y población: tasas distintas, una estructura común. La cantidad final es la inicial más lo acumulado. En el Laboratorio tres aplicarás estas ideas a dos procesos. Primero estimarás la energía a partir de una potencia cambiante y compararás reglas de cuadratura con una referencia de alta precisión. Después estudiarás el enfriamiento de Newton: implementarás el método de Euler, compararás la trayectoria aproximada con la solución exacta y analizarás cómo el tamaño del paso afecta el error y la estabilidad. No basta con obtener una curva: justificarás qué método responde mejor a cada pregunta.
+Electricidad, agua, movimiento y población: tasas distintas, una estructura común. La cantidad final es la inicial más lo acumulado. En el Laboratorio tres usarás esta idea para dimensionar un tanque de agua lluvia. Un pluviógrafo registra la intensidad de una tormenta en instantes irregulares; con la regla del trapecio calcularás cuánta agua entra. Una prueba de vaciado te dirá cuánta sale por el goteo. Y como durante la tormenta el agua entra y sale al mismo tiempo, simularás el nivel con el método de Euler para encontrar el tanque más pequeño que no se desborda. No basta con obtener una curva: justificarás cada cifra que recomiendes.
 
 **Dirección visual**
 
-Resumir electricidad, tanque y población como ejemplos de acumulación. Mostrar una curva de potencia variable y comparar trapecio, Simpson y una referencia de alta precisión para estimar energía; después, el enfriamiento de Newton con solución exacta y pasos de Euler, comparando error y tamaño de paso. Cierre visual: MEDIMOS → PARTIMOS → SUMAMOS → DECIDIMOS.
+Resumir electricidad, tanque y población como ejemplos de acumulación. Tarjeta del Laboratorio 3 en tres momentos: un hietograma con puntos de registro no equiespaciados y trapecios de distinto ancho bajo la curva (entrada); un tanque cilíndrico que se vacía por un orificio, con el nivel bajando cada vez más despacio (salida); y un nivel simulado con pasos de Euler para tres tanques de distinta base, con una línea horizontal en la altura del tanque, de modo que el más pequeño la cruza y desborda. Sin valores numéricos del laboratorio. Cierre visual: MEDIMOS → PARTIMOS → SUMAMOS → DECIDIMOS.
 
 **Formulación y datos en pantalla**
 
@@ -203,11 +203,11 @@ $$
 Q(b)=Q(a)+\int_a^br(t)\,dt;\quad Q_0=Q(a)
 $$
 
-Laboratorio 3: energía a partir de potencia variable (trapecio, Simpson y referencia adaptativa); enfriamiento de Newton con Euler, solución exacta, error y estabilidad.
+Laboratorio 3: volumen de entrada $\int Q(t)\,dt$ por trapecio en malla irregular; salida por Torricelli, $A_0h'=-c\sqrt h$; nivel durante la tormenta $A\,h'=Q(t)-c\sqrt h$ con Euler.
 
 **Fidelidad**
 
-Describir solo actividades que el Laboratorio 3 contiene. La voz y la sincronía de esta escena deben regenerarse antes de un nuevo corte; duración mínima de voz de unos 45 s. El Cuaderno 10 (sumas de Riemann) es un recurso de estudio independiente y no se presenta como el laboratorio.
+Describir solo actividades que el Laboratorio 3 contiene. No mostrar el área mínima ni el coeficiente del goteo, que son resultados del laboratorio. La voz, la sincronía y la animación de la tarjeta del laboratorio deben regenerarse antes de un nuevo corte; duración de voz de unos 45 s.
 
 ## Notas de fidelidad y límites
 
