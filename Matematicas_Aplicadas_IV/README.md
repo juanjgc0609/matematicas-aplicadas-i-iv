@@ -1,20 +1,20 @@
 # Matemáticas Aplicadas IV
 
 **Universidad Icesi · Curso 11357-CFT**
-Ecuaciones diferenciales ordinarias, estabilidad y calibración de modelos dinámicos.
+Sistemas de ecuaciones diferenciales ordinarias: modelos, sistemas lineales y sistemas no lineales.
 
-El curso parte de ecuaciones diferenciales ordinarias y problemas de valor inicial, y avanza hacia sistemas dinámicos, estabilidad, métodos numéricos y calibración. Los dieciséis cuadernos presentan los contenidos en la secuencia de aprendizaje del curso.
+El curso parte de las ecuaciones diferenciales de primer orden y llega a los sistemas de primer orden; después estudia los sistemas lineales con el álgebra lineal y termina con los sistemas no lineales, su análisis cualitativo y su calibración con datos. Los doce cuadernos presentan los contenidos en la secuencia de aprendizaje del curso.
 
 ## Resultados de aprendizaje
 
 Al finalizar Matemáticas Aplicadas IV, el estudiante podrá:
 
-- **RA1.** Formula modelos de primer orden y problemas de valor inicial, e interpreta sus variables, parámetros y soluciones.
-- **RA2.** Selecciona y evalúa métodos numéricos de orden superior para aproximar trayectorias, considerando error, paso y convergencia.
-- **RA3.** Analiza sistemas lineales de EDO mediante espectro, retratos de fase y estabilidad, y reconoce situaciones de rigidez.
+- **RA1.** Formula modelos con ecuaciones y sistemas de primer orden, e interpreta sus variables, parámetros y soluciones.
+- **RA2.** Selecciona y evalúa métodos numéricos para simular ecuaciones y sistemas, considerando error, paso, convergencia y estabilidad.
+- **RA3.** Analiza sistemas lineales mediante valores propios, exponencial de una matriz, transformada de Laplace y retratos de fase, y reconoce situaciones de rigidez.
 - **RA4.** Analiza sistemas no lineales mediante equilibrios, nulclinas, Jacobiana y linealización local, distinguiendo conclusiones locales de globales.
 - **RA5.** Interpreta conservación, disipación, funciones de Lyapunov y bifurcaciones como herramientas de análisis cualitativo.
-- **RA6.** Calibra y valida modelos dinámicos con datos, analizando sensibilidad, identificabilidad e incertidumbre.
+- **RA6.** Calibra y valida modelos dinámicos con datos, analizando sensibilidad e identificabilidad.
 
 Estos resultados orientan el trabajo con los cuadernos, las actividades y los problemas aplicados del curso.
 

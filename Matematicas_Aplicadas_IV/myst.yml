@@ -29,29 +29,29 @@ project:
       children:
         - file: 04_Evaluacion_de_resultados/Calendario_academico.md
         - file: 05_Documentacion_y_archivo/BIBLIOGRAFIA_Y_MAPA_DE_LECTURAS.md
-    - title: Unidad 1. EDO de primer orden y problemas de valor inicial
+    - title: Unidad 1. Sistemas de ecuaciones diferenciales de primer orden
       children:
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_01_ecuaciones_diferenciales_y_problemas_de_valor_inicial.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_02_campos_de_direcciones_existencia_y_unicidad.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_03_ecuaciones_lineales_de_primer_orden.ipynb
-        - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_01_modelacion_EDO_lineales.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_04_metodos_de_un_paso_euler_heun_runge_kutta.ipynb
-        - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_02_Heun_RK4_convergencia.ipynb
-    - title: Unidad 2. Sistemas lineales y métodos numéricos
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_01_ecuaciones_diferenciales_modelos_y_soluciones.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_02_analisis_cualitativo_campos_de_direcciones.ipynb
+        - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_01_modelos_y_analisis_cualitativo.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_03_sistemas_de_ecuaciones_de_primer_orden.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_04_metodos_numericos_ecuaciones_y_sistemas.ipynb
+        - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_02_sistemas_y_metodos_numericos.ipynb
+    - title: Unidad 2. Sistemas lineales de ecuaciones diferenciales
       children:
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_05_sistemas_de_ecuaciones_diferenciales_de_primer_orden.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_05_sistemas_lineales_autovalores_y_exponencial.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_06_sistemas_lineales_planos_y_estabilidad.ipynb
-        - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_03_sistemas_lineales_espectro.ipynb
+        - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_03_sistemas_lineales_y_exponencial.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_07_sistemas_masa_resorte.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_08_metodos_numericos_sistemas_estabilidad_rigidez.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_08_estabilidad_numerica_y_rigidez.ipynb
         - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_04_oscilaciones_rigidez.ipynb
-    - title: Unidad 3. Sistemas no lineales y calibración dinámica
+    - title: Unidad 3. Sistemas no lineales de ecuaciones diferenciales
       children:
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_09_sistemas_no_lineales_y_linealizacion.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_10_modelos_poblacionales_no_lineales.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_11_energia_lyapunov_y_bifurcaciones.ipynb
         - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_05_sistemas_no_lineales_poblaciones.ipynb
-        - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_06_energia_lyapunov_bifurcaciones.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_11_sistemas_hamiltonianos_energia_y_bifurcaciones.ipynb
+        - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_06_hamiltonianos_energia_bifurcaciones.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_12_calibracion_y_validacion_de_modelos_dinamicos.ipynb
         - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_07_calibracion_dinamica.ipynb
     - file: 04_Evaluacion_de_resultados/Proyecto/ProyectoMatematicasAplicadas4.ipynb

@@ -9,7 +9,7 @@ El semestre tiene 16 semanas y dos clases por semana, con 4 horas de clase seman
 
 ### Semana 1
 
-**Unidad 1. EDO de primer orden y problemas de valor inicial**
+**Unidad 1. Sistemas de ecuaciones diferenciales de primer orden**
 
 ::::{div}
 :class: calendar-classes
@@ -19,7 +19,7 @@ El semestre tiene 16 semanas y dos clases por semana, con 4 horas de clase seman
 
 **Clase 1**
 
-De una ley de cambio a una ecuación. Un catálogo de modelos de primer orden.
+De una ley de cambio a una ecuación. Un catálogo de modelos de primer orden. Solución general y problema de valor inicial.
 :::
 
 :::{div}
@@ -27,7 +27,7 @@ De una ley de cambio a una ecuación. Un catálogo de modelos de primer orden.
 
 **Clase 2**
 
-Solución general y problema de valor inicial. Repaso: ecuaciones separables. Adimensionalizar.
+Ecuaciones separables. El factor integrante.
 :::
 ::::
 
@@ -40,7 +40,7 @@ Solución general y problema de valor inicial. Repaso: ecuaciones separables. Ad
 
 ### Semana 2
 
-**Unidad 1. EDO de primer orden y problemas de valor inicial**
+**Unidad 1. Sistemas de ecuaciones diferenciales de primer orden**
 
 ::::{div}
 :class: calendar-classes
@@ -50,7 +50,7 @@ Solución general y problema de valor inicial. Repaso: ecuaciones separables. Ad
 
 **Clase 1**
 
-Soluciones que explotan. Dos curvas de crecimiento: logística y Gompertz.
+Respuesta libre y respuesta forzada. Mezclas y balance de masa. Dos curvas de crecimiento: logística y Gompertz.
 :::
 
 :::{div}
@@ -71,7 +71,7 @@ Campos de direcciones. Ecuaciones autónomas y línea de fase.
 
 ### Semana 3
 
-**Unidad 1. EDO de primer orden y problemas de valor inicial**
+**Unidad 1. Sistemas de ecuaciones diferenciales de primer orden**
 
 ::::{div}
 :class: calendar-classes
@@ -81,7 +81,7 @@ Campos de direcciones. Ecuaciones autónomas y línea de fase.
 
 **Clase 1**
 
-Existencia y unicidad.
+Unicidad: por qué las soluciones no se cruzan.
 :::
 
 :::{div}
@@ -93,7 +93,7 @@ Lo que el campo no dice. Por qué una sola ecuación autónoma no puede oscilar.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 2.
+**Trabajo académico.** Cuaderno 2. Entrega 1.
 :::::
 
 
@@ -102,7 +102,7 @@ Lo que el campo no dice. Por qué una sola ecuación autónoma no puede oscilar.
 
 ### Semana 4
 
-**Unidad 1. EDO de primer orden y problemas de valor inicial**
+**Unidad 1. Sistemas de ecuaciones diferenciales de primer orden**
 
 ::::{div}
 :class: calendar-classes
@@ -112,7 +112,7 @@ Lo que el campo no dice. Por qué una sola ecuación autónoma no puede oscilar.
 
 **Clase 1**
 
-El factor integrante. Respuesta libre y respuesta forzada.
+El estado como vector. Ecuaciones de orden superior como sistemas.
 :::
 
 :::{div}
@@ -120,11 +120,11 @@ El factor integrante. Respuesta libre y respuesta forzada.
 
 **Clase 2**
 
-Mezclas y balance de masa.
+Más allá de lo lineal. La limpieza de dos lagos conectados.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 3. Entrega 1.
+**Trabajo académico.** Cuaderno 3.
 :::::
 
 
@@ -133,7 +133,7 @@ Mezclas y balance de masa.
 
 ### Semana 5
 
-**Unidad 1. EDO de primer orden y problemas de valor inicial**
+**Unidad 1. Sistemas de ecuaciones diferenciales de primer orden**
 
 ::::{div}
 :class: calendar-classes
@@ -164,7 +164,7 @@ Comprobación experimental del orden.
 
 ### Semana 6
 
-**Unidad 1. EDO de primer orden y problemas de valor inicial**
+**Unidad 1. Sistemas de ecuaciones diferenciales de primer orden**
 
 ::::{div}
 :class: calendar-classes
@@ -174,7 +174,7 @@ Comprobación experimental del orden.
 
 **Clase 1**
 
-Integradores adaptativos y eventos. Métodos de varios pasos.
+Métodos de un paso para sistemas. Integradores adaptativos y eventos.
 :::
 
 :::{div}
@@ -195,7 +195,7 @@ Jornada de Solución de Problemas 1. Evaluación individual de la Unidad 1; esta
 
 ### Semana 7
 
-**Unidad 2. Sistemas lineales y métodos numéricos**
+**Unidad 2. Sistemas lineales de ecuaciones diferenciales**
 
 ::::{div}
 :class: calendar-classes
@@ -205,7 +205,7 @@ Jornada de Solución de Problemas 1. Evaluación individual de la Unidad 1; esta
 
 **Clase 1**
 
-El estado como vector. Ecuaciones de orden superior como sistemas.
+Sistemas lineales y soluciones exponenciales.
 :::
 
 :::{div}
@@ -213,7 +213,7 @@ El estado como vector. Ecuaciones de orden superior como sistemas.
 
 **Clase 2**
 
-Sistemas lineales y soluciones exponenciales. Más allá de lo lineal. La limpieza de dos lagos conectados.
+Autovalores reales distintos. La exponencial de una matriz.
 :::
 ::::
 
@@ -226,7 +226,7 @@ Sistemas lineales y soluciones exponenciales. Más allá de lo lineal. La limpie
 
 ### Semana 8
 
-**Unidad 2. Sistemas lineales y métodos numéricos**
+**Unidad 2. Sistemas lineales de ecuaciones diferenciales**
 
 ::::{div}
 :class: calendar-classes
@@ -236,7 +236,7 @@ Sistemas lineales y soluciones exponenciales. Más allá de lo lineal. La limpie
 
 **Clase 1**
 
-Autovalores reales distintos. Autovalores complejos. Autovalores repetidos.
+Sistemas con entrada: la transformada de Laplace.
 :::
 
 :::{div}
@@ -244,11 +244,11 @@ Autovalores reales distintos. Autovalores complejos. Autovalores repetidos.
 
 **Clase 2**
 
-El plano traza–determinante. La exponencial de una matriz.
+Autovalores complejos. Autovalores repetidos.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 6.
+**Trabajo académico.** Cuadernos 5 y 6.
 :::::
 
 
@@ -257,7 +257,7 @@ El plano traza–determinante. La exponencial de una matriz.
 
 ### Semana 9
 
-**Unidad 2. Sistemas lineales y métodos numéricos**
+**Unidad 2. Sistemas lineales de ecuaciones diferenciales**
 
 ::::{div}
 :class: calendar-classes
@@ -267,7 +267,7 @@ El plano traza–determinante. La exponencial de una matriz.
 
 **Clase 1**
 
-Entradas y salidas: la transformada de Laplace. Estabilizar lo inestable: el péndulo invertido. Sistemas de tres dimensiones.
+El plano traza–determinante. Sistemas de tres dimensiones.
 :::
 
 :::{div}
@@ -288,7 +288,7 @@ La ecuación del movimiento. Tres regímenes. Energía.
 
 ### Semana 10
 
-**Unidad 2. Sistemas lineales y métodos numéricos**
+**Unidad 2. Sistemas lineales de ecuaciones diferenciales**
 
 ::::{div}
 :class: calendar-classes
@@ -306,7 +306,7 @@ Fuerza armónica y resonancia. El amortiguador de masa sintonizado. Rozamiento s
 
 **Clase 2**
 
-Métodos de un paso para sistemas. Estabilidad absoluta. Rigidez.
+Estabilidad absoluta. Rigidez.
 :::
 ::::
 
@@ -319,7 +319,7 @@ Métodos de un paso para sistemas. Estabilidad absoluta. Rigidez.
 
 ### Semana 11
 
-**Unidad 2. Sistemas lineales y métodos numéricos**
+**Unidad 2. Sistemas lineales de ecuaciones diferenciales**
 
 ::::{div}
 :class: calendar-classes
@@ -329,7 +329,7 @@ Métodos de un paso para sistemas. Estabilidad absoluta. Rigidez.
 
 **Clase 1**
 
-Rigidez que se fabrica al discretizar. Un problema químico rígido. Problemas de valores en la frontera: el método de disparo.
+Rigidez que se fabrica al discretizar. Un problema químico rígido.
 :::
 
 :::{div}
@@ -350,7 +350,7 @@ Jornada de Solución de Problemas 2. Evaluación individual de la Unidad 2; esta
 
 ### Semana 12
 
-**Unidad 3. Sistemas no lineales y calibración dinámica**
+**Unidad 3. Sistemas no lineales de ecuaciones diferenciales**
 
 ::::{div}
 :class: calendar-classes
@@ -381,7 +381,7 @@ Linealización. ¿Qué tan pequeño es un ángulo pequeño? Separatrices.
 
 ### Semana 13
 
-**Unidad 3. Sistemas no lineales y calibración dinámica**
+**Unidad 3. Sistemas no lineales de ecuaciones diferenciales**
 
 ::::{div}
 :class: calendar-classes
@@ -412,7 +412,7 @@ Ciclos límite. El teorema de Poincaré–Bendixson.
 
 ### Semana 14
 
-**Unidad 3. Sistemas no lineales y calibración dinámica**
+**Unidad 3. Sistemas no lineales de ecuaciones diferenciales**
 
 ::::{div}
 :class: calendar-classes
@@ -430,7 +430,7 @@ Un modelo frágil y sus correcciones. Competencia. Lo que estos modelos no dicen
 
 **Clase 2**
 
-Sistemas hamiltonianos. Conservación y disipación. Funciones de Lyapunov. Energía y simulación a largo plazo.
+Sistemas hamiltonianos. Conservación y disipación. Funciones de Lyapunov.
 :::
 ::::
 
@@ -443,7 +443,7 @@ Sistemas hamiltonianos. Conservación y disipación. Funciones de Lyapunov. Ener
 
 ### Semana 15
 
-**Unidad 3. Sistemas no lineales y calibración dinámica**
+**Unidad 3. Sistemas no lineales de ecuaciones diferenciales**
 
 ::::{div}
 :class: calendar-classes
@@ -453,7 +453,7 @@ Sistemas hamiltonianos. Conservación y disipación. Funciones de Lyapunov. Ener
 
 **Clase 1**
 
-Bifurcaciones. Descubrir las ecuaciones a partir de datos. La rotación inestable de un cuerpo rígido.
+Energía y simulación a largo plazo. Bifurcaciones. La rotación inestable de un cuerpo rígido.
 :::
 
 :::{div}
@@ -461,7 +461,7 @@ Bifurcaciones. Descubrir las ecuaciones a partir de datos. La rotación inestabl
 
 **Clase 2**
 
-La calibración como problema de mínimos cuadrados. Un modelo de dos compartimentos. ¿Cuánta confianza merece la estimación? Identificabilidad.
+La calibración como problema de mínimos cuadrados. Un modelo de dos compartimentos.
 :::
 ::::
 
@@ -474,7 +474,7 @@ La calibración como problema de mínimos cuadrados. Un modelo de dos compartime
 
 ### Semana 16
 
-**Unidad 3. Sistemas no lineales y calibración dinámica**
+**Unidad 3. Sistemas no lineales de ecuaciones diferenciales**
 
 ::::{div}
 :class: calendar-classes
@@ -484,7 +484,7 @@ La calibración como problema de mínimos cuadrados. Un modelo de dos compartime
 
 **Clase 1**
 
-¿Es el modelo adecuado? Diseño del experimento y alcance de la validación. Intervalos de confianza por remuestreo.
+Identificabilidad. ¿Es el modelo adecuado? Diseño del experimento y alcance de la validación.
 :::
 
 :::{div}
@@ -505,7 +505,7 @@ Jornada de Solución de Problemas 3. Evaluación individual de la Unidad 3; esta
 ::::{div}
 :class: academic-card
 
-**Unidad 1. EDO de primer orden y problemas de valor inicial**
+**Unidad 1. Sistemas de ecuaciones diferenciales de primer orden**
 
 **Semanas.** 1–6
 
@@ -515,7 +515,7 @@ Jornada de Solución de Problemas 3. Evaluación individual de la Unidad 3; esta
 ::::{div}
 :class: academic-card
 
-**Unidad 2. Sistemas lineales y métodos numéricos**
+**Unidad 2. Sistemas lineales de ecuaciones diferenciales**
 
 **Semanas.** 7–11
 
@@ -525,7 +525,7 @@ Jornada de Solución de Problemas 3. Evaluación individual de la Unidad 3; esta
 ::::{div}
 :class: academic-card
 
-**Unidad 3. Sistemas no lineales y calibración dinámica**
+**Unidad 3. Sistemas no lineales de ecuaciones diferenciales**
 
 **Semanas.** 12–16
 
@@ -541,7 +541,7 @@ Jornada de Solución de Problemas 3. Evaluación individual de la Unidad 3; esta
 
 **Fecha.** Semana 6, clase 2.
 
-**Contenido.** Unidad 1. EDO de primer orden y problemas de valor inicial.
+**Contenido.** Unidad 1. Sistemas de ecuaciones diferenciales de primer orden.
 
 **Modalidad.** Resolución individual.
 ::::
@@ -553,7 +553,7 @@ Jornada de Solución de Problemas 3. Evaluación individual de la Unidad 3; esta
 
 **Fecha.** Semana 11, clase 2.
 
-**Contenido.** Unidad 2. Sistemas lineales y métodos numéricos.
+**Contenido.** Unidad 2. Sistemas lineales de ecuaciones diferenciales.
 
 **Modalidad.** Resolución individual.
 ::::
@@ -565,7 +565,7 @@ Jornada de Solución de Problemas 3. Evaluación individual de la Unidad 3; esta
 
 **Fecha.** Semana 16, clase 2.
 
-**Contenido.** Unidad 3. Sistemas no lineales y calibración dinámica.
+**Contenido.** Unidad 3. Sistemas no lineales de ecuaciones diferenciales.
 
 **Modalidad.** Resolución individual.
 ::::
