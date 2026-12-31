@@ -208,6 +208,7 @@ button,
 .calendar-week-card h3 { margin: 0 0 .35rem; font-size: 1.15rem; color: #344e63; }
 .calendar-classes { display: grid; grid-template-columns: minmax(0, 1fr); gap: .65rem; margin: .8rem 0; }
 .calendar-class { min-width: 0; padding: .7rem .85rem; background: #fff; border: 1px solid #e0e6ed; border-radius: 7px; }
+.calendar-class.calendar-jornada { background: #fff7e6; border-color: #e3b65c; border-left: 4px solid #c98a1c; }
 .calendar-class > :first-child, .academic-card > :first-child { margin-top: 0; }
 .calendar-class > :last-child, .academic-card > :last-child { margin-bottom: 0; }
 .academic-card > :first-child { color: #344e63; font-size: 1.03rem; }
@@ -218,6 +219,7 @@ button,
   .calendar-week-card, .academic-card { background: #222d38; color: #e1e7ee; border-color: #435363; }
   .calendar-week-card h3, .academic-card > :first-child { color: #c4d8e8; }
   .calendar-class { background: #293541; border-color: #435363; }
+  .calendar-class.calendar-jornada { background: #3a3220; border-color: #8a6a2c; }
 }
 
 .geogebra-embed { position: relative; width: 100%; margin: 1rem 0 .35rem; overflow: hidden; border: 1px solid var(--icesi-border); border-radius: 12px; background: #fff; box-shadow: 0 6px 20px rgb(31 36 51 / 10%); }

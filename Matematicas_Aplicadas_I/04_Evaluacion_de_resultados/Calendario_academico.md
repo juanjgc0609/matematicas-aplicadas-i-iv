@@ -2,14 +2,14 @@
 
 ## Distribución del trabajo
 
-El semestre se organiza en 16 semanas, con cinco horas de trabajo académico por semana. La siguiente secuencia distribuye los contenidos entre dos clases semanales; no asigna una duración particular a cada clase. El horario institucional determina la duración de cada encuentro.
+El semestre tiene 16 semanas y dos clases por semana, con 5 horas de clase semanales; el horario institucional fija la duración de cada clase. Tres clases quedan reservadas para las Jornadas de Solución de Problemas, una al cierre de cada unidad, y no tienen temas nuevos. Cada cuaderno se estudia antes de la clase en que se discute y la entrega correspondiente se trabaja en grupo durante la semana indicada; las preguntas que surjan se traen a la siguiente sesión.
 
 :::::{div}
 :class: calendar-week-card
 
 ### Semana 1
 
-**1. Fundamentos y aproximación**
+**Unidad 1. Fundamentos, error, raíces e interpolación**
 
 ::::{div}
 :class: calendar-classes
@@ -19,7 +19,7 @@ El semestre se organiza en 16 semanas, con cinco horas de trabajo académico por
 
 **Clase 1**
 
-Presentación del curso, lectura de notebooks y uso de Markdown.
+¿Qué es un cuaderno? Markdown.
 :::
 
 :::{div}
@@ -27,7 +27,7 @@ Presentación del curso, lectura de notebooks y uso de Markdown.
 
 **Clase 2**
 
-Celdas de código, variables, operaciones y representaciones iniciales en Python.
+Escritura matemática con LaTeX. Primeros pasos con Python. Un cuaderno bien escrito.
 :::
 ::::
 
@@ -40,7 +40,7 @@ Celdas de código, variables, operaciones y representaciones iniciales en Python
 
 ### Semana 2
 
-**1. Fundamentos y aproximación**
+**Unidad 1. Fundamentos, error, raíces e interpolación**
 
 ::::{div}
 :class: calendar-classes
@@ -50,7 +50,7 @@ Celdas de código, variables, operaciones y representaciones iniciales en Python
 
 **Clase 1**
 
-Sucesiones como modelos discretos de aproximación; notación y ejemplos.
+Sucesiones. Límite de una sucesión. Cálculo de límites.
 :::
 
 :::{div}
@@ -58,11 +58,11 @@ Sucesiones como modelos discretos de aproximación; notación y ejemplos.
 
 **Clase 2**
 
-Límites de sucesiones, sumas parciales, series geométricas y criterios de convergencia.
+Sumas finitas. Series. Sucesiones generadas por un algoritmo.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 2; Entrega 1.
+**Trabajo académico.** Cuaderno 2. Entrega 1.
 :::::
 
 
@@ -71,7 +71,7 @@ Límites de sucesiones, sumas parciales, series geométricas y criterios de conv
 
 ### Semana 3
 
-**1. Fundamentos y aproximación**
+**Unidad 1. Fundamentos, error, raíces e interpolación**
 
 ::::{div}
 :class: calendar-classes
@@ -81,7 +81,7 @@ Límites de sucesiones, sumas parciales, series geométricas y criterios de conv
 
 **Clase 1**
 
-Funciones reales, dominio, rango y transformaciones.
+Funciones. Familias de funciones y modelos. Límite de una función.
 :::
 
 :::{div}
@@ -89,7 +89,7 @@ Funciones reales, dominio, rango y transformaciones.
 
 **Clase 2**
 
-Límite de una función y continuidad.
+Cálculo de límites. Continuidad. Dos teoremas sobre funciones continuas en un intervalo cerrado.
 :::
 ::::
 
@@ -102,7 +102,7 @@ Límite de una función y continuidad.
 
 ### Semana 4
 
-**1. Fundamentos y aproximación**
+**Unidad 1. Fundamentos, error, raíces e interpolación**
 
 ::::{div}
 :class: calendar-classes
@@ -112,7 +112,7 @@ Límite de una función y continuidad.
 
 **Clase 1**
 
-Teoremas y propiedades de límites; indeterminaciones.
+Error, residuo y criterio de parada. Error absoluto, error relativo y cifras significativas. ¿Cómo representa la computadora los números reales? Fuentes de error.
 :::
 
 :::{div}
@@ -120,11 +120,11 @@ Teoremas y propiedades de límites; indeterminaciones.
 
 **Clase 2**
 
-Error absoluto y relativo, convergencia, estabilidad y precisión.
+Condicionamiento y estabilidad. Velocidad de convergencia. Evaluar polinomios: el esquema de Horner. ¿Cómo se informa un resultado numérico?
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 3. Cuaderno 4.
+**Trabajo académico.** Cuaderno 4.
 :::::
 
 
@@ -133,7 +133,7 @@ Error absoluto y relativo, convergencia, estabilidad y precisión.
 
 ### Semana 5
 
-**1. Fundamentos y aproximación**
+**Unidad 1. Fundamentos, error, raíces e interpolación**
 
 ::::{div}
 :class: calendar-classes
@@ -143,7 +143,7 @@ Error absoluto y relativo, convergencia, estabilidad y precisión.
 
 **Clase 1**
 
-Existencia de raíces, cambio de signo y método de bisección.
+Dos problemas modelo. Existencia y aislamiento de una raíz. Bisección.
 :::
 
 :::{div}
@@ -151,11 +151,11 @@ Existencia de raíces, cambio de signo y método de bisección.
 
 **Clase 2**
 
-Secante, Brent e interpolación; síntesis de la Unidad 1.
+Iteración de punto fijo. Secante y Brent. Interpolación polinómica.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 5; simulador de raíces. Cuaderno 5; Entrega 2; Jornada 1.
+**Trabajo académico.** Cuaderno 5. Laboratorio 1 (informe en formato IEEE).
 :::::
 
 
@@ -164,7 +164,7 @@ Secante, Brent e interpolación; síntesis de la Unidad 1.
 
 ### Semana 6
 
-**2. Derivación y optimización**
+**Unidad 1. Fundamentos, error, raíces e interpolación**
 
 ::::{div}
 :class: calendar-classes
@@ -174,19 +174,19 @@ Secante, Brent e interpolación; síntesis de la Unidad 1.
 
 **Clase 1**
 
-Derivada como tasa de cambio y pendiente de la tangente.
+Fenómeno de Runge y nodos de Chebyshev. Interpolación por tramos. Interpolar no es extrapolar.
 :::
 
 :::{div}
-:class: calendar-class
+:class: calendar-class calendar-jornada
 
 **Clase 2**
 
-Aproximación afín y método de Newton después de definir la derivada.
+Jornada de Solución de Problemas 1. Evaluación individual de la Unidad 1; esta clase no tiene temas nuevos.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 6; video Derivadas y tasa de cambio. Cuaderno 7; Entrega 3.
+**Trabajo académico.** Cuaderno 5. Entrega 2. Cierre del Cuaderno Colab 1 (Entregas 1 a 2). Jornada 1.
 :::::
 
 
@@ -195,7 +195,7 @@ Aproximación afín y método de Newton después de definir la derivada.
 
 ### Semana 7
 
-**2. Derivación y optimización**
+**Unidad 2. Derivadas, aproximación y optimización**
 
 ::::{div}
 :class: calendar-classes
@@ -205,7 +205,7 @@ Aproximación afín y método de Newton después de definir la derivada.
 
 **Clase 1**
 
-Derivación implícita e interpretación de curvas definidas por relaciones.
+De la tasa media a la tasa instantánea. Derivadas a partir de la definición. Derivabilidad y continuidad. Reglas de derivación.
 :::
 
 :::{div}
@@ -213,11 +213,11 @@ Derivación implícita e interpretación de curvas definidas por relaciones.
 
 **Clase 2**
 
-Diferencias finitas y estimación de tasas a partir de valores de una función.
+Derivadas de orden superior. La derivada como tasa y como sensibilidad. Derivación implícita.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 6. Cuaderno 8.
+**Trabajo académico.** Cuaderno 6.
 :::::
 
 
@@ -226,7 +226,7 @@ Diferencias finitas y estimación de tasas a partir de valores de una función.
 
 ### Semana 8
 
-**2. Derivación y optimización**
+**Unidad 2. Derivadas, aproximación y optimización**
 
 ::::{div}
 :class: calendar-classes
@@ -236,7 +236,7 @@ Diferencias finitas y estimación de tasas a partir de valores de una función.
 
 **Clase 1**
 
-Error de truncamiento y redondeo; tamaño de paso y extrapolación de Richardson.
+Aproximación lineal. Polinomios de Taylor.
 :::
 
 :::{div}
@@ -244,11 +244,11 @@ Error de truncamiento y redondeo; tamaño de paso y extrapolación de Richardson
 
 **Clase 2**
 
-Extremos locales, puntos críticos y formulación de problemas de optimización.
+Método de Newton. ¿Cuándo falla Newton?
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 8; Entrega 4. Cuaderno 9.
+**Trabajo académico.** Cuaderno 7. Entrega 3.
 :::::
 
 
@@ -257,7 +257,7 @@ Extremos locales, puntos críticos y formulación de problemas de optimización.
 
 ### Semana 9
 
-**2. Derivación y optimización**
+**Unidad 2. Derivadas, aproximación y optimización**
 
 ::::{div}
 :class: calendar-classes
@@ -267,7 +267,7 @@ Extremos locales, puntos críticos y formulación de problemas de optimización.
 
 **Clase 1**
 
-Optimización en una variable; interpretación de restricciones y extremos del dominio.
+Fórmulas a partir de Taylor. Derivar una tabla de datos. El paso óptimo.
 :::
 
 :::{div}
@@ -275,11 +275,11 @@ Optimización en una variable; interpretación de restricciones y extremos del d
 
 **Clase 2**
 
-Sección áurea, búsqueda acotada y descenso de gradiente en una dimensión.
+Extrapolación de Richardson. Derivar datos con ruido. Más allá de los cocientes.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 9; Entrega 5.
+**Trabajo académico.** Cuaderno 8. Entrega 4.
 :::::
 
 
@@ -288,7 +288,7 @@ Sección áurea, búsqueda acotada y descenso de gradiente en una dimensión.
 
 ### Semana 10
 
-**2. Derivación y optimización**
+**Unidad 2. Derivadas, aproximación y optimización**
 
 ::::{div}
 :class: calendar-classes
@@ -298,7 +298,7 @@ Sección áurea, búsqueda acotada y descenso de gradiente en una dimensión.
 
 **Clase 1**
 
-Integración de métodos y discusión de errores de aproximación.
+El teorema del valor medio. Extremos y candidatos.
 :::
 
 :::{div}
@@ -306,11 +306,11 @@ Integración de métodos y discusión de errores de aproximación.
 
 **Clase 2**
 
-Síntesis y evaluación de la Unidad 2.
+Clasificar puntos críticos. Del enunciado al modelo.
 :::
 ::::
 
-**Trabajo académico.** Cuadernos 6–9; guía de repaso. Jornada 2.
+**Trabajo académico.** Cuaderno 9. Laboratorio 2 (informe en formato IEEE).
 :::::
 
 
@@ -319,7 +319,7 @@ Síntesis y evaluación de la Unidad 2.
 
 ### Semana 11
 
-**3. Integración y modelos**
+**Unidad 2. Derivadas, aproximación y optimización**
 
 ::::{div}
 :class: calendar-classes
@@ -329,7 +329,38 @@ Síntesis y evaluación de la Unidad 2.
 
 **Clase 1**
 
-Acumulación con signo y construcción de la integral definida; particiones y cotas inferiores y superiores.
+Métodos numéricos. La función objetivo también se elige.
+:::
+
+:::{div}
+:class: calendar-class calendar-jornada
+
+**Clase 2**
+
+Jornada de Solución de Problemas 2. Evaluación individual de la Unidad 2; esta clase no tiene temas nuevos.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 9. Entrega 5. Cierre del Cuaderno Colab 2 (Entregas 3 a 5). Jornada 2.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 12
+
+**Unidad 3. Integración, cuadratura y modelos diferenciales**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Del problema de la distancia al área. Acotar un área con rectángulos.
 :::
 
 :::{div}
@@ -337,7 +368,7 @@ Acumulación con signo y construcción de la integral definida; particiones y co
 
 **Clase 2**
 
-Sumas de Riemann con extremos izquierdos, derechos y puntos medios.
+Sumas de Riemann. Propiedades de la integral. El teorema fundamental del cálculo.
 :::
 ::::
 
@@ -348,40 +379,9 @@ Sumas de Riemann con extremos izquierdos, derechos y puntos medios.
 :::::{div}
 :class: calendar-week-card
 
-### Semana 12
-
-**3. Integración y modelos**
-
-::::{div}
-:class: calendar-classes
-
-:::{div}
-:class: calendar-class
-
-**Clase 1**
-
-Función acumulada, Teorema Fundamental del Cálculo y antiderivadas.
-:::
-
-:::{div}
-:class: calendar-class
-
-**Clase 2**
-
-Sustitución e integración por partes.
-:::
-::::
-
-**Trabajo académico.** Cuaderno 10; video Integrales y acumulación.
-:::::
-
-
-:::::{div}
-:class: calendar-week-card
-
 ### Semana 13
 
-**3. Integración y modelos**
+**Unidad 3. Integración, cuadratura y modelos diferenciales**
 
 ::::{div}
 :class: calendar-classes
@@ -391,7 +391,7 @@ Sustitución e integración por partes.
 
 **Clase 1**
 
-Cuadraturas compuestas de trapecio y Simpson.
+Antiderivadas y técnicas de integración. Aplicaciones.
 :::
 
 :::{div}
@@ -399,11 +399,11 @@ Cuadraturas compuestas de trapecio y Simpson.
 
 **Clase 2**
 
-Orden de convergencia y selección de regla según suavidad e información.
+Reglas a partir de la interpolación. Reglas compuestas. Leer el orden y estimar el error en los datos.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 11; simulador de cuadratura. Cuaderno 11; Entrega 6.
+**Trabajo académico.** Cuadernos 10 y 11.
 :::::
 
 
@@ -412,7 +412,7 @@ Orden de convergencia y selección de regla según suavidad e información.
 
 ### Semana 14
 
-**3. Integración y modelos**
+**Unidad 3. Integración, cuadratura y modelos diferenciales**
 
 ::::{div}
 :class: calendar-classes
@@ -422,7 +422,7 @@ Orden de convergencia y selección de regla según suavidad e información.
 
 **Clase 1**
 
-Cuadratura de Gauss–Legendre y cambio de intervalo.
+Integrar mediciones. Cuadratura de Gauss–Legendre.
 :::
 
 :::{div}
@@ -430,11 +430,11 @@ Cuadratura de Gauss–Legendre y cambio de intervalo.
 
 **Clase 2**
 
-Romberg, cuadratura adaptativa y comparación de costo y precisión.
+Romberg y cuadratura adaptativa. Un caso favorable: funciones periódicas. ¿Cómo elegir una regla?
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 11.
+**Trabajo académico.** Cuaderno 11. Entrega 6.
 :::::
 
 
@@ -443,7 +443,7 @@ Romberg, cuadratura adaptativa y comparación de costo y precisión.
 
 ### Semana 15
 
-**3. Integración y modelos**
+**Unidad 3. Integración, cuadratura y modelos diferenciales**
 
 ::::{div}
 :class: calendar-classes
@@ -453,7 +453,7 @@ Romberg, cuadratura adaptativa y comparación de costo y precisión.
 
 **Clase 1**
 
-Ecuaciones separables y problemas de valor inicial.
+De una ley de cambio a una ecuación. Ecuaciones separables.
 :::
 
 :::{div}
@@ -461,11 +461,11 @@ Ecuaciones separables y problemas de valor inicial.
 
 **Clase 2**
 
-Método de Euler: orden, tamaño de paso y estabilidad.
+Equilibrios y estabilidad. El método de Euler.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 12; simulador de EDO.
+**Trabajo académico.** Cuaderno 12. Laboratorio 3 (informe en formato IEEE).
 :::::
 
 
@@ -474,7 +474,7 @@ Método de Euler: orden, tamaño de paso y estabilidad.
 
 ### Semana 16
 
-**3. Integración y modelos**
+**Unidad 3. Integración, cuadratura y modelos diferenciales**
 
 ::::{div}
 :class: calendar-classes
@@ -484,19 +484,19 @@ Método de Euler: orden, tamaño de paso y estabilidad.
 
 **Clase 1**
 
-Calibración de un modelo con datos de ajuste y de validación.
+Estabilidad del método de Euler. Calibración con datos.
 :::
 
 :::{div}
-:class: calendar-class
+:class: calendar-class calendar-jornada
 
 **Clase 2**
 
-Síntesis y evaluación de la Unidad 3.
+Jornada de Solución de Problemas 3. Evaluación individual de la Unidad 3; esta clase no tiene temas nuevos.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 12; Entrega 7. Jornada 3.
+**Trabajo académico.** Cuaderno 12. Entrega 7. Cierre del Cuaderno Colab 3 (Entregas 6 a 7). Jornada 3.
 :::::
 
 
@@ -505,52 +505,45 @@ Síntesis y evaluación de la Unidad 3.
 ::::{div}
 :class: academic-card
 
-**Unidad 1**
+**Unidad 1. Fundamentos, error, raíces e interpolación**
 
-**Semanas.** 1–5
+**Semanas.** 1–6
 
 **Cuadernos.** 1–5
-
-**Núcleo temático.** Fundamentos, sucesiones, funciones, límites, error, búsqueda de raíces e interpolación.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Unidad 2**
+**Unidad 2. Derivadas, aproximación y optimización**
 
-**Semanas.** 6–10
+**Semanas.** 7–11
 
 **Cuadernos.** 6–9
-
-**Núcleo temático.** Derivadas, aproximación local, Newton, diferenciación numérica y optimización.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Unidad 3**
+**Unidad 3. Integración, cuadratura y modelos diferenciales**
 
-**Semanas.** 11–16
+**Semanas.** 12–16
 
 **Cuadernos.** 10–12
-
-**Núcleo temático.** Integral definida, sumas de Riemann, Teorema Fundamental del Cálculo, cuadratura, EDO separables, método de Euler y calibración.
 ::::
 
-
-Las integrales se estudian en la Unidad 3 de Matemáticas Aplicadas I, de acuerdo con el rediseño curricular. El sitio presenta los cuadernos y las entregas en su orden de trabajo; las evaluaciones de cada unidad se realizan al cierre indicado en el calendario.
-
-## Jornadas de evaluación
+## Jornadas de Solución de Problemas
 
 ::::{div}
 :class: academic-card
 
 **Jornada 1**
 
-**Unidad.** 1
+**Fecha.** Semana 6, clase 2.
 
-**Contenido.** Evaluación de cierre de la Unidad 1.
+**Contenido.** Unidad 1. Fundamentos, error, raíces e interpolación.
+
+**Modalidad.** Resolución individual.
 ::::
 
 ::::{div}
@@ -558,9 +551,11 @@ Las integrales se estudian en la Unidad 3 de Matemáticas Aplicadas I, de acuerd
 
 **Jornada 2**
 
-**Unidad.** 2
+**Fecha.** Semana 11, clase 2.
 
-**Contenido.** Evaluación de cierre de la Unidad 2.
+**Contenido.** Unidad 2. Derivadas, aproximación y optimización.
+
+**Modalidad.** Resolución individual.
 ::::
 
 ::::{div}
@@ -568,9 +563,11 @@ Las integrales se estudian en la Unidad 3 de Matemáticas Aplicadas I, de acuerd
 
 **Jornada 3**
 
-**Unidad.** 3
+**Fecha.** Semana 16, clase 2.
 
-**Contenido.** Evaluación de cierre de la Unidad 3.
+**Contenido.** Unidad 3. Integración, cuadratura y modelos diferenciales.
+
+**Modalidad.** Resolución individual.
 ::::
 
 ## Entregas por unidad

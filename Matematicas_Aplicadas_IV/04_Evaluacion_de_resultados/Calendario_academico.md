@@ -1,13 +1,15 @@
 # Calendario académico
 
-Calendario de Matemáticas Aplicadas IV. Cada semana distingue los contenidos de Clase 1 y Clase 2 y señala el trabajo académico correspondiente. La distribución de horas entre sesiones depende del horario asignado.
+## Distribución del trabajo
+
+El semestre tiene 16 semanas y dos clases por semana, con 4 horas de clase semanales; el horario institucional fija la duración de cada clase. Tres clases quedan reservadas para las Jornadas de Solución de Problemas, una al cierre de cada unidad, y no tienen temas nuevos. Cada cuaderno se estudia antes de la clase en que se discute y la entrega correspondiente se trabaja en grupo durante la semana indicada; las preguntas que surjan se traen a la siguiente sesión.
 
 :::::{div}
 :class: calendar-week-card
 
 ### Semana 1
 
-**1. Conceptos de EDO**
+**Unidad 1. EDO de primer orden y problemas de valor inicial**
 
 ::::{div}
 :class: calendar-classes
@@ -17,7 +19,7 @@ Calendario de Matemáticas Aplicadas IV. Cada semana distingue los contenidos de
 
 **Clase 1**
 
-Orden, solución, condición inicial y problema de valor inicial.
+De una ley de cambio a una ecuación. Un catálogo de modelos de primer orden.
 :::
 
 :::{div}
@@ -25,11 +27,11 @@ Orden, solución, condición inicial y problema de valor inicial.
 
 **Clase 2**
 
-Solución explícita, interpretación de parámetros y pregunta de unicidad.
+Solución general y problema de valor inicial. Repaso: ecuaciones separables. Adimensionalizar.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 1. Ecuaciones diferenciales y problemas de valor inicial, secciones 1 a 3.
+**Trabajo académico.** Cuaderno 1.
 :::::
 
 
@@ -38,7 +40,7 @@ Solución explícita, interpretación de parámetros y pregunta de unicidad.
 
 ### Semana 2
 
-**1. Modelación**
+**Unidad 1. EDO de primer orden y problemas de valor inicial**
 
 ::::{div}
 :class: calendar-classes
@@ -48,7 +50,7 @@ Solución explícita, interpretación de parámetros y pregunta de unicidad.
 
 **Clase 1**
 
-Balances para crecimiento, enfriamiento y mezclas.
+Soluciones que explotan. Dos curvas de crecimiento: logística y Gompertz.
 :::
 
 :::{div}
@@ -56,11 +58,11 @@ Balances para crecimiento, enfriamiento y mezclas.
 
 **Clase 2**
 
-Formulación del modelo y traducción de datos a condiciones iniciales.
+Campos de direcciones. Ecuaciones autónomas y línea de fase.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 1. Ecuaciones separables, adimensionalización y explosión en tiempo finito.
+**Trabajo académico.** Cuadernos 1 y 2.
 :::::
 
 
@@ -69,7 +71,7 @@ Formulación del modelo y traducción de datos a condiciones iniciales.
 
 ### Semana 3
 
-**1. Campos de direcciones**
+**Unidad 1. EDO de primer orden y problemas de valor inicial**
 
 ::::{div}
 :class: calendar-classes
@@ -79,7 +81,7 @@ Formulación del modelo y traducción de datos a condiciones iniciales.
 
 **Clase 1**
 
-Pendiente local y lectura cualitativa de trayectorias.
+Existencia y unicidad.
 :::
 
 :::{div}
@@ -87,11 +89,11 @@ Pendiente local y lectura cualitativa de trayectorias.
 
 **Clase 2**
 
-Equilibrios y comportamiento de soluciones autónomas.
+Lo que el campo no dice. Por qué una sola ecuación autónoma no puede oscilar.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 2. Campos de direcciones, existencia y unicidad.
+**Trabajo académico.** Cuaderno 2.
 :::::
 
 
@@ -100,7 +102,7 @@ Equilibrios y comportamiento de soluciones autónomas.
 
 ### Semana 4
 
-**1. EDO lineales**
+**Unidad 1. EDO de primer orden y problemas de valor inicial**
 
 ::::{div}
 :class: calendar-classes
@@ -110,7 +112,7 @@ Equilibrios y comportamiento de soluciones autónomas.
 
 **Clase 1**
 
-Ecuaciones homogéneas de primer orden.
+El factor integrante. Respuesta libre y respuesta forzada.
 :::
 
 :::{div}
@@ -118,11 +120,11 @@ Ecuaciones homogéneas de primer orden.
 
 **Clase 2**
 
-Factor integrante, respuesta forzada y problema de valor inicial.
+Mezclas y balance de masa.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 3. Ecuaciones lineales de primer orden. Entrega 1: modelos de primer orden, existencia y ecuaciones lineales.
+**Trabajo académico.** Cuaderno 3. Entrega 1.
 :::::
 
 
@@ -131,7 +133,7 @@ Factor integrante, respuesta forzada y problema de valor inicial.
 
 ### Semana 5
 
-**1. Métodos numéricos**
+**Unidad 1. EDO de primer orden y problemas de valor inicial**
 
 ::::{div}
 :class: calendar-classes
@@ -141,7 +143,7 @@ Factor integrante, respuesta forzada y problema de valor inicial.
 
 **Clase 1**
 
-Método de Euler y refinamiento del paso.
+Euler y el significado del orden. Heun y Runge–Kutta clásico.
 :::
 
 :::{div}
@@ -149,11 +151,11 @@ Método de Euler y refinamiento del paso.
 
 **Clase 2**
 
-Heun, Runge–Kutta de cuarto orden, error y convergencia.
+Comprobación experimental del orden.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 4. Métodos de un paso. Entrega 2: métodos de un paso, orden y control del error · Colab 1 · 10 %.
+**Trabajo académico.** Cuaderno 4. Laboratorio 1 (práctica formativa).
 :::::
 
 
@@ -162,7 +164,7 @@ Heun, Runge–Kutta de cuarto orden, error y convergencia.
 
 ### Semana 6
 
-**2. Sistemas de primer orden**
+**Unidad 1. EDO de primer orden y problemas de valor inicial**
 
 ::::{div}
 :class: calendar-classes
@@ -172,19 +174,19 @@ Heun, Runge–Kutta de cuarto orden, error y convergencia.
 
 **Clase 1**
 
-Representación vectorial y matricial; condición inicial vectorial.
+Integradores adaptativos y eventos. Métodos de varios pasos.
 :::
 
 :::{div}
-:class: calendar-class
+:class: calendar-class calendar-jornada
 
 **Clase 2**
 
-Sistemas homogéneos y forzados; interpretación de componentes.
+Jornada de Solución de Problemas 1. Evaluación individual de la Unidad 1; esta clase no tiene temas nuevos.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 5. Sistemas de ecuaciones diferenciales de primer orden.
+**Trabajo académico.** Cuaderno 4. Entrega 2. Cierre del Cuaderno Colab 1 (Entregas 1 a 2). Jornada 1.
 :::::
 
 
@@ -193,7 +195,7 @@ Sistemas homogéneos y forzados; interpretación de componentes.
 
 ### Semana 7
 
-**2. Sistemas lineales planos**
+**Unidad 2. Sistemas lineales y métodos numéricos**
 
 ::::{div}
 :class: calendar-classes
@@ -203,7 +205,7 @@ Sistemas homogéneos y forzados; interpretación de componentes.
 
 **Clase 1**
 
-Valores propios y modos de la solución.
+El estado como vector. Ecuaciones de orden superior como sistemas.
 :::
 
 :::{div}
@@ -211,11 +213,11 @@ Valores propios y modos de la solución.
 
 **Clase 2**
 
-Nodos, sillas, focos y centros en el plano de fase.
+Sistemas lineales y soluciones exponenciales. Más allá de lo lineal. La limpieza de dos lagos conectados.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 6. Sistemas lineales planos. Entrega 3: sistemas lineales, espectro y retratos de fase.
+**Trabajo académico.** Cuaderno 5.
 :::::
 
 
@@ -224,7 +226,7 @@ Nodos, sillas, focos y centros en el plano de fase.
 
 ### Semana 8
 
-**2. Estabilidad lineal**
+**Unidad 2. Sistemas lineales y métodos numéricos**
 
 ::::{div}
 :class: calendar-classes
@@ -234,7 +236,7 @@ Nodos, sillas, focos y centros en el plano de fase.
 
 **Clase 1**
 
-Estabilidad asintótica y clasificación espectral.
+Autovalores reales distintos. Autovalores complejos. Autovalores repetidos.
 :::
 
 :::{div}
@@ -242,11 +244,11 @@ Estabilidad asintótica y clasificación espectral.
 
 **Clase 2**
 
-Límites de la linealización y separación entre dinámica y estabilidad numérica.
+El plano traza–determinante. La exponencial de una matriz.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 6. Estabilidad, exponencial matricial y control por realimentación.
+**Trabajo académico.** Cuaderno 6.
 :::::
 
 
@@ -255,7 +257,7 @@ Límites de la linealización y separación entre dinámica y estabilidad numér
 
 ### Semana 9
 
-**2. Modelos mecánicos**
+**Unidad 2. Sistemas lineales y métodos numéricos**
 
 ::::{div}
 :class: calendar-classes
@@ -265,7 +267,7 @@ Límites de la linealización y separación entre dinámica y estabilidad numér
 
 **Clase 1**
 
-Diagrama de fuerzas del sistema masa–resorte–amortiguador.
+Entradas y salidas: la transformada de Laplace. Estabilizar lo inestable: el péndulo invertido. Sistemas de tres dimensiones.
 :::
 
 :::{div}
@@ -273,11 +275,11 @@ Diagrama de fuerzas del sistema masa–resorte–amortiguador.
 
 **Clase 2**
 
-Retrato de fase y efecto de masa, rigidez y amortiguamiento.
+La ecuación del movimiento. Tres regímenes. Energía.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 7. Sistemas masa–resorte.
+**Trabajo académico.** Cuadernos 6 y 7. Entrega 3.
 :::::
 
 
@@ -286,7 +288,7 @@ Retrato de fase y efecto de masa, rigidez y amortiguamiento.
 
 ### Semana 10
 
-**2. Euler vectorial**
+**Unidad 2. Sistemas lineales y métodos numéricos**
 
 ::::{div}
 :class: calendar-classes
@@ -296,7 +298,7 @@ Retrato de fase y efecto de masa, rigidez y amortiguamiento.
 
 **Clase 1**
 
-Actualización simultánea de las componentes del estado.
+Fuerza armónica y resonancia. El amortiguador de masa sintonizado. Rozamiento seco y rozamiento viscoso.
 :::
 
 :::{div}
@@ -304,11 +306,11 @@ Actualización simultánea de las componentes del estado.
 
 **Clase 2**
 
-Comparación de Euler y Runge–Kutta; error por componente.
+Métodos de un paso para sistemas. Estabilidad absoluta. Rigidez.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 8. Métodos numéricos para sistemas y estabilidad absoluta.
+**Trabajo académico.** Cuadernos 7 y 8. Laboratorio 2 (práctica formativa).
 :::::
 
 
@@ -317,7 +319,7 @@ Comparación de Euler y Runge–Kutta; error por componente.
 
 ### Semana 11
 
-**2. Rigidez**
+**Unidad 2. Sistemas lineales y métodos numéricos**
 
 ::::{div}
 :class: calendar-classes
@@ -327,19 +329,19 @@ Comparación de Euler y Runge–Kutta; error por componente.
 
 **Clase 1**
 
-Escalas temporales y estabilidad absoluta.
+Rigidez que se fabrica al discretizar. Un problema químico rígido. Problemas de valores en la frontera: el método de disparo.
 :::
 
 :::{div}
-:class: calendar-class
+:class: calendar-class calendar-jornada
 
 **Clase 2**
 
-Euler implícito, BDF y Radau; costo y elección del integrador.
+Jornada de Solución de Problemas 2. Evaluación individual de la Unidad 2; esta clase no tiene temas nuevos.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 8. Rigidez y métodos implícitos. Entrega 4: oscilaciones, estabilidad numérica y rigidez · Colab 2 · 10 %.
+**Trabajo académico.** Cuaderno 8. Entrega 4. Cierre del Cuaderno Colab 2 (Entregas 3 a 4). Jornada 2.
 :::::
 
 
@@ -348,7 +350,7 @@ Euler implícito, BDF y Radau; costo y elección del integrador.
 
 ### Semana 12
 
-**3. Sistemas no lineales**
+**Unidad 3. Sistemas no lineales y calibración dinámica**
 
 ::::{div}
 :class: calendar-classes
@@ -358,7 +360,7 @@ Euler implícito, BDF y Radau; costo y elección del integrador.
 
 **Clase 1**
 
-Equilibrios y nulclinas.
+Sistemas autónomos y plano de fase. Equilibrios y nulclinas.
 :::
 
 :::{div}
@@ -366,11 +368,11 @@ Equilibrios y nulclinas.
 
 **Clase 2**
 
-Clasificación local de sistemas autónomos planos.
+Linealización. ¿Qué tan pequeño es un ángulo pequeño? Separatrices.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 9. Sistemas no lineales, equilibrios y nulclinas.
+**Trabajo académico.** Cuaderno 9. Inicio del proyecto.
 :::::
 
 
@@ -379,7 +381,7 @@ Clasificación local de sistemas autónomos planos.
 
 ### Semana 13
 
-**3. Linealización**
+**Unidad 3. Sistemas no lineales y calibración dinámica**
 
 ::::{div}
 :class: calendar-classes
@@ -389,7 +391,7 @@ Clasificación local de sistemas autónomos planos.
 
 **Clase 1**
 
-Jacobiana evaluada en un equilibrio.
+Ciclos límite. El teorema de Poincaré–Bendixson.
 :::
 
 :::{div}
@@ -397,11 +399,11 @@ Jacobiana evaluada en un equilibrio.
 
 **Clase 2**
 
-Comparación de la trayectoria no lineal con la aproximación local.
+¿Cómo se modela una interacción? El modelo de Lotka–Volterra.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 9. Linealización, separatrices y ciclos límite.
+**Trabajo académico.** Cuadernos 9 y 10.
 :::::
 
 
@@ -410,7 +412,7 @@ Comparación de la trayectoria no lineal con la aproximación local.
 
 ### Semana 14
 
-**3. Modelos poblacionales**
+**Unidad 3. Sistemas no lineales y calibración dinámica**
 
 ::::{div}
 :class: calendar-classes
@@ -420,7 +422,7 @@ Comparación de la trayectoria no lineal con la aproximación local.
 
 **Clase 1**
 
-Competencia y depredador–presa.
+Un modelo frágil y sus correcciones. Competencia. Lo que estos modelos no dicen.
 :::
 
 :::{div}
@@ -428,11 +430,11 @@ Competencia y depredador–presa.
 
 **Clase 2**
 
-Equilibrios, estabilidad y límites de las predicciones del modelo.
+Sistemas hamiltonianos. Conservación y disipación. Funciones de Lyapunov. Energía y simulación a largo plazo.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 10. Modelos poblacionales no lineales. Inicio de Entrega 5.
+**Trabajo académico.** Cuadernos 10 y 11. Entrega 5.
 :::::
 
 
@@ -441,7 +443,7 @@ Equilibrios, estabilidad y límites de las predicciones del modelo.
 
 ### Semana 15
 
-**3. Estabilidad y energía**
+**Unidad 3. Sistemas no lineales y calibración dinámica**
 
 ::::{div}
 :class: calendar-classes
@@ -451,7 +453,7 @@ Equilibrios, estabilidad y límites de las predicciones del modelo.
 
 **Clase 1**
 
-Sistemas conservativos y disipativos.
+Bifurcaciones. Descubrir las ecuaciones a partir de datos. La rotación inestable de un cuerpo rígido.
 :::
 
 :::{div}
@@ -459,11 +461,11 @@ Sistemas conservativos y disipativos.
 
 **Clase 2**
 
-Lyapunov, integradores geométricos y estabilidad no lineal.
+La calibración como problema de mínimos cuadrados. Un modelo de dos compartimentos. ¿Cuánta confianza merece la estimación? Identificabilidad.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 11. Energía y funciones de Lyapunov. Entrega 5: sistemas no lineales y modelos poblacionales.
+**Trabajo académico.** Cuadernos 11 y 12. Entrega 6. Laboratorio 3 (práctica formativa).
 :::::
 
 
@@ -472,7 +474,7 @@ Lyapunov, integradores geométricos y estabilidad no lineal.
 
 ### Semana 16
 
-**3. Bifurcaciones**
+**Unidad 3. Sistemas no lineales y calibración dinámica**
 
 ::::{div}
 :class: calendar-classes
@@ -482,147 +484,20 @@ Lyapunov, integradores geométricos y estabilidad no lineal.
 
 **Clase 1**
 
-Cambios cualitativos al variar un parámetro.
+¿Es el modelo adecuado? Diseño del experimento y alcance de la validación. Intervalos de confianza por remuestreo.
 :::
 
 :::{div}
-:class: calendar-class
+:class: calendar-class calendar-jornada
 
 **Clase 2**
 
-Bifurcaciones y comparación de modelos dinámicos.
+Jornada de Solución de Problemas 3. Evaluación individual de la Unidad 3; esta clase no tiene temas nuevos.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 11. Bifurcaciones. Entrega 6: energía, Lyapunov y bifurcaciones.
+**Trabajo académico.** Cuaderno 12. Entrega 7. Cierre del Cuaderno Colab 3 (Entregas 5 a 7). Jornada 3. Entrega del proyecto.
 :::::
-
-
-:::::{div}
-:class: calendar-week-card
-
-### Semana 17
-
-**3. Calibración**
-
-::::{div}
-:class: calendar-classes
-
-:::{div}
-:class: calendar-class
-
-**Clase 1**
-
-Estimación de parámetros e identificabilidad.
-:::
-
-:::{div}
-:class: calendar-class
-
-**Clase 2**
-
-Validación, sensibilidad e incertidumbre de predicción.
-:::
-::::
-
-**Trabajo académico.** Cuaderno 12. Calibración y validación. Entrega 7: calibración y validación de modelos dinámicos · Colab 3 · 10 %.
-:::::
-
-
-:::::{div}
-:class: calendar-week-card
-
-### Semana 18
-
-**Proyecto integrador**
-
-::::{div}
-:class: calendar-classes
-
-:::{div}
-:class: calendar-class
-
-**Clase 1**
-
-Definición final del modelo, datos y supuestos.
-:::
-
-:::{div}
-:class: calendar-class
-
-**Clase 2**
-
-Revisión de la estrategia de estimación y validación.
-:::
-::::
-
-**Trabajo académico.** Jornada 3 · 20 %; avance del proyecto.
-:::::
-
-
-:::::{div}
-:class: calendar-week-card
-
-### Semana 19
-
-**Proyecto integrador**
-
-::::{div}
-:class: calendar-classes
-
-:::{div}
-:class: calendar-class
-
-**Clase 1**
-
-Comparación de predicción, incertidumbre y sensibilidad.
-:::
-
-:::{div}
-:class: calendar-class
-
-**Clase 2**
-
-Comunicación de resultados y límites del modelo.
-:::
-::::
-
-**Trabajo académico.** Proyecto · 10 %.
-:::::
-
-
-:::::{div}
-:class: calendar-week-card
-
-### Semana 20
-
-**Cierre del curso**
-
-::::{div}
-:class: calendar-classes
-
-:::{div}
-:class: calendar-class
-
-**Clase 1**
-
-Síntesis de modelos, métodos y estabilidad.
-:::
-
-:::{div}
-:class: calendar-class
-
-**Clase 2**
-
-Presentación final y reflexión sobre evidencia y alcance.
-:::
-::::
-
-**Trabajo académico.** Cierre del proyecto integrador.
-:::::
-
-
-La evaluación conserva la ponderación oficial del syllabus. Las entregas se realizan después de estudiar los conceptos necesarios; sus títulos y orden coinciden con la secuencia de cuadernos.
 
 
 ## Organización curricular
@@ -632,7 +507,7 @@ La evaluación conserva la ponderación oficial del syllabus. Las entregas se re
 
 **Unidad 1. EDO de primer orden y problemas de valor inicial**
 
-**Semanas.** 1–5
+**Semanas.** 1–6
 
 **Cuadernos.** 1–4
 ::::
@@ -642,7 +517,7 @@ La evaluación conserva la ponderación oficial del syllabus. Las entregas se re
 
 **Unidad 2. Sistemas lineales y métodos numéricos**
 
-**Semanas.** 6–11
+**Semanas.** 7–11
 
 **Cuadernos.** 5–8
 ::::
@@ -652,9 +527,47 @@ La evaluación conserva la ponderación oficial del syllabus. Las entregas se re
 
 **Unidad 3. Sistemas no lineales y calibración dinámica**
 
-**Semanas.** 12–17
+**Semanas.** 12–16
 
 **Cuadernos.** 9–12
+::::
+
+## Jornadas de Solución de Problemas
+
+::::{div}
+:class: academic-card
+
+**Jornada 1**
+
+**Fecha.** Semana 6, clase 2.
+
+**Contenido.** Unidad 1. EDO de primer orden y problemas de valor inicial.
+
+**Modalidad.** Resolución individual.
+::::
+
+::::{div}
+:class: academic-card
+
+**Jornada 2**
+
+**Fecha.** Semana 11, clase 2.
+
+**Contenido.** Unidad 2. Sistemas lineales y métodos numéricos.
+
+**Modalidad.** Resolución individual.
+::::
+
+::::{div}
+:class: academic-card
+
+**Jornada 3**
+
+**Fecha.** Semana 16, clase 2.
+
+**Contenido.** Unidad 3. Sistemas no lineales y calibración dinámica.
+
+**Modalidad.** Resolución individual.
 ::::
 
 ## Entregas por unidad

@@ -1,13 +1,15 @@
 # Calendario académico
 
-Calendario de Matemáticas Aplicadas III. Cada semana distingue los contenidos de Clase 1 y Clase 2 y señala el trabajo académico correspondiente. La distribución de horas entre sesiones depende del horario asignado.
+## Distribución del trabajo
+
+El semestre tiene 16 semanas y dos clases por semana, con 5 horas de clase semanales; el horario institucional fija la duración de cada clase. Tres clases quedan reservadas para las Jornadas de Solución de Problemas, una al cierre de cada unidad, y no tienen temas nuevos. Cada cuaderno se estudia antes de la clase en que se discute y la entrega correspondiente se trabaja en grupo durante la semana indicada; las preguntas que surjan se traen a la siguiente sesión.
 
 :::::{div}
 :class: calendar-week-card
 
 ### Semana 1
 
-**1. Sistemas lineales**
+**Unidad 1. Sistemas lineales, subespacios y ortogonalidad**
 
 ::::{div}
 :class: calendar-classes
@@ -17,7 +19,7 @@ Calendario de Matemáticas Aplicadas III. Cada semana distingue los contenidos d
 
 **Clase 1**
 
-Formulación de $A\mathbf{x}=\mathbf{b}$; clasificación y significado de una solución.
+De un modelo físico a un sistema lineal. Existencia y unicidad. La matriz inversa.
 :::
 
 :::{div}
@@ -25,11 +27,11 @@ Formulación de $A\mathbf{x}=\mathbf{b}$; clasificación y significado de una so
 
 **Clase 2**
 
-Rango, compatibilidad e interpretación de las columnas de la matriz.
+La factorización $A=PLU$. Aprovechar la estructura.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 1. Sistemas lineales y matrices.
+**Trabajo académico.** Cuaderno 1.
 :::::
 
 
@@ -38,7 +40,7 @@ Rango, compatibilidad e interpretación de las columnas de la matriz.
 
 ### Semana 2
 
-**1. Sistemas lineales**
+**Unidad 1. Sistemas lineales, subespacios y ortogonalidad**
 
 ::::{div}
 :class: calendar-classes
@@ -48,7 +50,7 @@ Rango, compatibilidad e interpretación de las columnas de la matriz.
 
 **Clase 1**
 
-Eliminación gaussiana, pivoteo y factorización LU/PLU.
+Residuo, error y condicionamiento. Una red eléctrica: el análisis nodal. Sistemas grandes: métodos iterativos.
 :::
 
 :::{div}
@@ -56,11 +58,11 @@ Eliminación gaussiana, pivoteo y factorización LU/PLU.
 
 **Clase 2**
 
-Residuo, resolución con varios términos independientes y lectura de una solución.
+Subespacios y conjuntos generados. Independencia lineal. Bases, dimensión y coordenadas.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 1. Entrega 1: sistemas lineales, factorización y condicionamiento.
+**Trabajo académico.** Cuadernos 1 y 2. Entrega 1.
 :::::
 
 
@@ -69,7 +71,7 @@ Residuo, resolución con varios términos independientes y lectura de una soluci
 
 ### Semana 3
 
-**1. Subespacios**
+**Unidad 1. Sistemas lineales, subespacios y ortogonalidad**
 
 ::::{div}
 :class: calendar-classes
@@ -79,7 +81,7 @@ Residuo, resolución con varios términos independientes y lectura de una soluci
 
 **Clase 1**
 
-Combinaciones lineales, conjunto generado e independencia.
+Rango y la factorización $A=CR$. Los cuatro subespacios fundamentales.
 :::
 
 :::{div}
@@ -87,11 +89,11 @@ Combinaciones lineales, conjunto generado e independencia.
 
 **Clase 2**
 
-Espacios columna, fila y nulo; bases, dimensión y rango-nulidad.
+Dos aplicaciones del espacio nulo. Rango exacto y rango numérico. El color y el espacio nulo: metamerismo.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 2. Entrega 2: subespacios, bases y los cuatro subespacios fundamentales.
+**Trabajo académico.** Cuaderno 2. Entrega 2.
 :::::
 
 
@@ -100,7 +102,7 @@ Espacios columna, fila y nulo; bases, dimensión y rango-nulidad.
 
 ### Semana 4
 
-**1. Ortogonalidad**
+**Unidad 1. Sistemas lineales, subespacios y ortogonalidad**
 
 ::::{div}
 :class: calendar-classes
@@ -110,7 +112,7 @@ Espacios columna, fila y nulo; bases, dimensión y rango-nulidad.
 
 **Clase 1**
 
-Producto interno, norma, ortogonalidad y proyección.
+Conjuntos ortogonales y ortonormales. Proyección ortogonal. El proceso de Gram–Schmidt.
 :::
 
 :::{div}
@@ -118,11 +120,11 @@ Producto interno, norma, ortogonalidad y proyección.
 
 **Clase 2**
 
-Gram–Schmidt, factorización QR y comprobación de ortogonalidad.
+La factorización QR. Estabilidad: clásico, modificado y Householder.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 3. Entrega 3: ortogonalidad, proyecciones y factorización QR.
+**Trabajo académico.** Cuaderno 3. Laboratorio 1 (práctica formativa).
 :::::
 
 
@@ -131,7 +133,7 @@ Gram–Schmidt, factorización QR y comprobación de ortogonalidad.
 
 ### Semana 5
 
-**Cierre de Unidad 1**
+**Unidad 1. Sistemas lineales, subespacios y ortogonalidad**
 
 ::::{div}
 :class: calendar-classes
@@ -141,19 +143,19 @@ Gram–Schmidt, factorización QR y comprobación de ortogonalidad.
 
 **Clase 1**
 
-Síntesis de sistemas, subespacios y ortogonalidad.
+Ortogonalidad en espacios de funciones. Comprimir con una base ortonormal: la transformada de coseno. La transformada discreta de Fourier y la convolución.
 :::
 
 :::{div}
-:class: calendar-class
+:class: calendar-class calendar-jornada
 
 **Clase 2**
 
-Jornada de Solución de Problemas 1.
+Jornada de Solución de Problemas 1. Evaluación individual de la Unidad 1; esta clase no tiene temas nuevos.
 :::
 ::::
 
-**Trabajo académico.** Jornada 1 · 20 %.
+**Trabajo académico.** Cuaderno 3. Entrega 3. Cierre del Cuaderno Colab 1 (Entregas 1 a 3). Jornada 1.
 :::::
 
 
@@ -162,7 +164,7 @@ Jornada de Solución de Problemas 1.
 
 ### Semana 6
 
-**2. Mínimos cuadrados**
+**Unidad 2. Mínimos cuadrados y análisis espectral**
 
 ::::{div}
 :class: calendar-classes
@@ -172,7 +174,7 @@ Jornada de Solución de Problemas 1.
 
 **Clase 1**
 
-Sistemas incompatibles y mejor aproximación por proyección.
+Un sistema sin solución. Las ecuaciones normales. Resolver con QR.
 :::
 
 :::{div}
@@ -180,11 +182,11 @@ Sistemas incompatibles y mejor aproximación por proyección.
 
 **Clase 2**
 
-Ecuaciones normales, QR y análisis del residuo.
+Lectura geométrica. Mediciones de distinta precisión e incertidumbre de los parámetros. Modelos que se vuelven lineales.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 4. Inicio de Entrega 4.
+**Trabajo académico.** Cuaderno 4.
 :::::
 
 
@@ -193,7 +195,7 @@ Ecuaciones normales, QR y análisis del residuo.
 
 ### Semana 7
 
-**2. Ajuste de datos**
+**Unidad 2. Mínimos cuadrados y análisis espectral**
 
 ::::{div}
 :class: calendar-classes
@@ -203,7 +205,7 @@ Ecuaciones normales, QR y análisis del residuo.
 
 **Clase 1**
 
-Regresión y ajuste lineal en parámetros.
+Sistemas subdeterminados y solución de norma mínima. Localización por trilateración. Columnas dependientes: cuando las ecuaciones normales fallan.
 :::
 
 :::{div}
@@ -211,11 +213,11 @@ Regresión y ajuste lineal en parámetros.
 
 **Clase 2**
 
-Validación, extrapolación y análisis de residuos.
+Modelos lineales en los parámetros. Medir la calidad del ajuste.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 5. Entrega 4: mínimos cuadrados, ajuste de datos y validación.
+**Trabajo académico.** Cuadernos 4 y 5.
 :::::
 
 
@@ -224,7 +226,7 @@ Validación, extrapolación y análisis de residuos.
 
 ### Semana 8
 
-**2. Valores propios**
+**Unidad 2. Mínimos cuadrados y análisis espectral**
 
 ::::{div}
 :class: calendar-classes
@@ -234,7 +236,7 @@ Validación, extrapolación y análisis de residuos.
 
 **Clase 1**
 
-Valores y vectores propios; subespacios propios.
+Sobreajuste y validación. Sesgo, varianza y validación cruzada. Series de tiempo: un modelo autorregresivo.
 :::
 
 :::{div}
@@ -242,11 +244,11 @@ Valores y vectores propios; subespacios propios.
 
 **Clase 2**
 
-Diagonalización y potencias de matrices.
+Valores y vectores propios. Diagonalización. Multiplicidades y matrices no diagonalizables. Aplicación: crecimiento de una población estructurada.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 6. Aplicaciones espectrales.
+**Trabajo académico.** Cuadernos 5 y 6. Entrega 4.
 :::::
 
 
@@ -255,7 +257,7 @@ Diagonalización y potencias de matrices.
 
 ### Semana 9
 
-**2. Diagonalización y SVD**
+**Unidad 2. Mínimos cuadrados y análisis espectral**
 
 ::::{div}
 :class: calendar-classes
@@ -265,7 +267,7 @@ Diagonalización y potencias de matrices.
 
 **Clase 1**
 
-Matrices simétricas, formas cuadráticas y ejes principales.
+Valores propios complejos: rotar y escalar. Modos normales de vibración. Sensibilidad del crecimiento: ¿qué etapa conviene proteger?
 :::
 
 :::{div}
@@ -273,11 +275,11 @@ Matrices simétricas, formas cuadráticas y ejes principales.
 
 **Clase 2**
 
-Descomposición SVD y aproximación de bajo rango.
+El teorema espectral. Formas cuadráticas y ejes principales. La descomposición en valores singulares. Aproximación de rango bajo.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 7. Comparación de espectro y SVD.
+**Trabajo académico.** Cuadernos 6 y 7.
 :::::
 
 
@@ -286,7 +288,7 @@ Descomposición SVD y aproximación de bajo rango.
 
 ### Semana 10
 
-**2. Métodos espectrales**
+**Unidad 2. Mínimos cuadrados y análisis espectral**
 
 ::::{div}
 :class: calendar-classes
@@ -296,7 +298,7 @@ Descomposición SVD y aproximación de bajo rango.
 
 **Clase 1**
 
-Discos de Gershgorin y método de potencias.
+Aplicación: factores latentes en calificaciones. Ajustar un plano a una nube de puntos. Alinear dos nubes de puntos: el problema de Procrustes.
 :::
 
 :::{div}
@@ -304,11 +306,11 @@ Discos de Gershgorin y método de potencias.
 
 **Clase 2**
 
-Potencia inversa, iteración QR y diagnóstico de convergencia.
+Discos de Gershgorin. El método de potencias. Iteración inversa con desplazamiento. La iteración QR.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 8. Entrega 5: valores propios, diagonalización y SVD.
+**Trabajo académico.** Cuadernos 7 y 8. Laboratorio 2 (práctica formativa).
 :::::
 
 
@@ -317,7 +319,7 @@ Potencia inversa, iteración QR y diagnóstico de convergencia.
 
 ### Semana 11
 
-**Cierre de Unidad 2**
+**Unidad 2. Mínimos cuadrados y análisis espectral**
 
 ::::{div}
 :class: calendar-classes
@@ -327,19 +329,19 @@ Potencia inversa, iteración QR y diagnóstico de convergencia.
 
 **Clase 1**
 
-Síntesis de mínimos cuadrados, ajuste, espectro y SVD.
+Aplicación: importancia en una red. Matrices grandes y dispersas. Partir una red en dos: el vector de Fiedler.
 :::
 
 :::{div}
-:class: calendar-class
+:class: calendar-class calendar-jornada
 
 **Clase 2**
 
-Jornada de Solución de Problemas 2.
+Jornada de Solución de Problemas 2. Evaluación individual de la Unidad 2; esta clase no tiene temas nuevos.
 :::
 ::::
 
-**Trabajo académico.** Jornada 2 · 20 %; Colab 2 · 10 %.
+**Trabajo académico.** Cuaderno 8. Entrega 5. Cierre del Cuaderno Colab 2 (Entregas 4 a 5). Jornada 2.
 :::::
 
 
@@ -348,7 +350,7 @@ Jornada de Solución de Problemas 2.
 
 ### Semana 12
 
-**3. Problemas inversos**
+**Unidad 3. Problemas inversos, datos y cálculo vectorial**
 
 ::::{div}
 :class: calendar-classes
@@ -358,7 +360,7 @@ Jornada de Solución de Problemas 2.
 
 **Clase 1**
 
-Problemas mal condicionados y no identificables.
+Problemas mal planteados. Regularización de Tikhonov. Un problema de desenfoque. Elegir el parámetro.
 :::
 
 :::{div}
@@ -366,11 +368,11 @@ Problemas mal condicionados y no identificables.
 
 **Clase 2**
 
-Regularización de Tikhonov y selección del parámetro.
+Resolver los sistemas regularizados. Regresión de cresta e información previa. Desenfoque de una imagen. Tomografía: ver dentro sin abrir.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 9. Inicio de Entrega 6.
+**Trabajo académico.** Cuaderno 9. Inicio del proyecto.
 :::::
 
 
@@ -379,7 +381,7 @@ Regularización de Tikhonov y selección del parámetro.
 
 ### Semana 13
 
-**3. Ajuste no lineal**
+**Unidad 3. Problemas inversos, datos y cálculo vectorial**
 
 ::::{div}
 :class: calendar-classes
@@ -389,7 +391,7 @@ Regularización de Tikhonov y selección del parámetro.
 
 **Clase 1**
 
-Modelos no lineales y función objetivo.
+El problema. Gauss–Newton. Levenberg–Marquardt.
 :::
 
 :::{div}
@@ -397,11 +399,11 @@ Modelos no lineales y función objetivo.
 
 **Clase 2**
 
-Gauss–Newton, Levenberg–Marquardt e identificabilidad.
+Identificabilidad. Ajuste geométrico de una circunferencia. Datos atípicos y pérdidas robustas.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 10. Entrega 6: problemas inversos, regularización y ajuste no lineal.
+**Trabajo académico.** Cuaderno 10.
 :::::
 
 
@@ -410,7 +412,7 @@ Gauss–Newton, Levenberg–Marquardt e identificabilidad.
 
 ### Semana 14
 
-**3. Análisis de datos**
+**Unidad 3. Problemas inversos, datos y cálculo vectorial**
 
 ::::{div}
 :class: calendar-classes
@@ -420,7 +422,7 @@ Gauss–Newton, Levenberg–Marquardt e identificabilidad.
 
 **Clase 1**
 
-Covarianza y componentes principales.
+Mínimos locales y puntos iniciales. Localizar una fuente por los tiempos de llegada. Estimar mientras llegan los datos: el filtro de Kalman.
 :::
 
 :::{div}
@@ -428,11 +430,11 @@ Covarianza y componentes principales.
 
 **Clase 2**
 
-Validación, varianza explicada y detección de observaciones atípicas.
+Covarianza y varianza en una dirección. Componentes principales. ¿Centrar y estandarizar?
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 11. Análisis reproducible de datos.
+**Trabajo académico.** Cuadernos 10 y 11. Entrega 6.
 :::::
 
 
@@ -441,7 +443,7 @@ Validación, varianza explicada y detección de observaciones atípicas.
 
 ### Semana 15
 
-**3. Cálculo vectorial**
+**Unidad 3. Problemas inversos, datos y cálculo vectorial**
 
 ::::{div}
 :class: calendar-classes
@@ -451,7 +453,7 @@ Validación, varianza explicada y detección de observaciones atípicas.
 
 **Clase 1**
 
-Campos conservativos, parametrización e integral de línea.
+Detección de anomalías con la distancia de Mahalanobis. Validación sin fuga de información. Nivel, pendiente y curvatura: componentes principales de las tasas de interés.
 :::
 
 :::{div}
@@ -459,11 +461,11 @@ Campos conservativos, parametrización e integral de línea.
 
 **Clase 2**
 
-Flujo, integrales de superficie y teoremas integrales.
+Integrales de línea. Campos conservativos. Superficies e integrales de flujo. Los teoremas integrales.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 12. Entrega 7: componentes principales y cálculo vectorial; Colab 3 · 10 %.
+**Trabajo académico.** Cuadernos 11 y 12. Laboratorio 3 (práctica formativa).
 :::::
 
 
@@ -472,7 +474,7 @@ Flujo, integrales de superficie y teoremas integrales.
 
 ### Semana 16
 
-**Cierre de Unidad 3**
+**Unidad 3. Problemas inversos, datos y cálculo vectorial**
 
 ::::{div}
 :class: calendar-classes
@@ -482,23 +484,20 @@ Flujo, integrales de superficie y teoremas integrales.
 
 **Clase 1**
 
-Síntesis de problemas inversos, datos y cálculo vectorial.
+Ley de Gauss. De un principio de conservación a una ecuación diferencial. El flujo de calor a través de una frontera.
 :::
 
 :::{div}
-:class: calendar-class
+:class: calendar-class calendar-jornada
 
 **Clase 2**
 
-Jornada de Solución de Problemas 3; presentación del proyecto.
+Jornada de Solución de Problemas 3. Evaluación individual de la Unidad 3; esta clase no tiene temas nuevos.
 :::
 ::::
 
-**Trabajo académico.** Jornada 3 · 20 %; proyecto · 10 %.
+**Trabajo académico.** Cuaderno 12. Entrega 7. Cierre del Cuaderno Colab 3 (Entregas 6 a 7). Jornada 3. Entrega del proyecto.
 :::::
-
-
-La evaluación conserva la ponderación oficial del syllabus. Las entregas se realizan después de estudiar los conceptos necesarios; sus títulos y orden coinciden con la secuencia de cuadernos.
 
 
 ## Organización curricular
@@ -531,6 +530,44 @@ La evaluación conserva la ponderación oficial del syllabus. Las entregas se re
 **Semanas.** 12–16
 
 **Cuadernos.** 9–12
+::::
+
+## Jornadas de Solución de Problemas
+
+::::{div}
+:class: academic-card
+
+**Jornada 1**
+
+**Fecha.** Semana 5, clase 2.
+
+**Contenido.** Unidad 1. Sistemas lineales, subespacios y ortogonalidad.
+
+**Modalidad.** Resolución individual.
+::::
+
+::::{div}
+:class: academic-card
+
+**Jornada 2**
+
+**Fecha.** Semana 11, clase 2.
+
+**Contenido.** Unidad 2. Mínimos cuadrados y análisis espectral.
+
+**Modalidad.** Resolución individual.
+::::
+
+::::{div}
+:class: academic-card
+
+**Jornada 3**
+
+**Fecha.** Semana 16, clase 2.
+
+**Contenido.** Unidad 3. Problemas inversos, datos y cálculo vectorial.
+
+**Modalidad.** Resolución individual.
 ::::
 
 ## Entregas por unidad

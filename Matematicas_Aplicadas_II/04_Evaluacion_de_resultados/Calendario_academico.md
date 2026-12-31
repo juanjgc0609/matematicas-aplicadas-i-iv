@@ -1,13 +1,15 @@
 # Calendario académico
 
-Secuencia de trabajo para las 16 semanas del curso. Cada semana se desarrolla en dos clases; la distribución de temas puede ajustarse al ritmo del grupo sin alterar los resultados previstos ni la secuencia conceptual.
+## Distribución del trabajo
+
+El semestre tiene 16 semanas y dos clases por semana, con 4 horas de clase semanales; el horario institucional fija la duración de cada clase. Tres clases quedan reservadas para las Jornadas de Solución de Problemas, una al cierre de cada unidad, y no tienen temas nuevos. Cada cuaderno se estudia antes de la clase en que se discute y la entrega correspondiente se trabaja en grupo durante la semana indicada; las preguntas que surjan se traen a la siguiente sesión.
 
 :::::{div}
 :class: calendar-week-card
 
 ### Semana 1
 
-**1. Vectores y matrices**
+**Unidad 1. Vectores, matrices, datos y funciones de varias variables**
 
 ::::{div}
 :class: calendar-classes
@@ -17,7 +19,7 @@ Secuencia de trabajo para las 16 semanas del curso. Cada semana se desarrolla en
 
 **Clase 1**
 
-Vectores como estados; componentes, coordenadas, suma y producto por escalar.
+El vector como estado y como flecha. Producto interno, normas y ángulos. Proyecciones y trabajo.
 :::
 
 :::{div}
@@ -25,11 +27,11 @@ Vectores como estados; componentes, coordenadas, suma y producto por escalar.
 
 **Clase 2**
 
-Producto interno, normas y similitud coseno; efecto de las unidades y la escala.
+El producto cruz en $\mathbb R^3$. Rectas y planos. Similitud coseno.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 1. Práctica de operaciones y comparación de estados.
+**Trabajo académico.** Cuaderno 1.
 :::::
 
 
@@ -38,7 +40,7 @@ Producto interno, normas y similitud coseno; efecto de las unidades y la escala.
 
 ### Semana 2
 
-**1. Vectores y matrices**
+**Unidad 1. Vectores, matrices, datos y funciones de varias variables**
 
 ::::{div}
 :class: calendar-classes
@@ -48,7 +50,7 @@ Producto interno, normas y similitud coseno; efecto de las unidades y la escala.
 
 **Clase 1**
 
-Combinaciones lineales y lectura de una matriz como arreglo de coeficientes.
+Escalas y distancias. Combinaciones lineales y convexas. Fuerzas en equilibrio: una lámpara colgada de dos cables.
 :::
 
 :::{div}
@@ -56,11 +58,11 @@ Combinaciones lineales y lectura de una matriz como arreglo de coeficientes.
 
 **Clase 2**
 
-Producto matriz-vector; transformaciones lineales, imágenes de los vectores coordenados y composición.
+Matrices y transformaciones lineales. Producto de matrices y composición. Matrices como modelos: el modelo de insumo–producto.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 2. Entrega 1: formulación y análisis de una transformación aplicada.
+**Trabajo académico.** Cuadernos 1 y 2.
 :::::
 
 
@@ -69,7 +71,7 @@ Producto matriz-vector; transformaciones lineales, imágenes de los vectores coo
 
 ### Semana 3
 
-**1. Datos y sistemas**
+**Unidad 1. Vectores, matrices, datos y funciones de varias variables**
 
 ::::{div}
 :class: calendar-classes
@@ -79,7 +81,7 @@ Producto matriz-vector; transformaciones lineales, imágenes de los vectores coo
 
 **Clase 1**
 
-Matrices de datos; centrado, covarianza, correlación y lectura de asociaciones.
+El determinante. Invertibilidad. Cifrar con matrices: el cifrado de Hill.
 :::
 
 :::{div}
@@ -87,11 +89,11 @@ Matrices de datos; centrado, covarianza, correlación y lectura de asociaciones.
 
 **Clase 2**
 
-Sistemas lineales $Ax=b$; eliminación y factorización LU con pivoteo.
+Matrices de datos y covarianza. Sistemas lineales a partir de balances.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 3. Entrega 1. Inicio de Entrega 2.
+**Trabajo académico.** Cuadernos 2 y 3. Entrega 1.
 :::::
 
 
@@ -100,7 +102,7 @@ Sistemas lineales $Ax=b$; eliminación y factorización LU con pivoteo.
 
 ### Semana 4
 
-**1. Datos y sistemas**
+**Unidad 1. Vectores, matrices, datos y funciones de varias variables**
 
 ::::{div}
 :class: calendar-classes
@@ -110,7 +112,7 @@ Sistemas lineales $Ax=b$; eliminación y factorización LU con pivoteo.
 
 **Clase 1**
 
-Sensibilidad y condicionamiento; residuo y selección de un método numérico.
+Factorización LU. Condicionamiento. Métodos iterativos: Jacobi y Gauss–Seidel.
 :::
 
 :::{div}
@@ -118,11 +120,11 @@ Sensibilidad y condicionamiento; residuo y selección de un método numérico.
 
 **Clase 2**
 
-Jacobi y Gauss–Seidel; cadenas de Markov y distribuciones estacionarias.
+Cadenas de Markov. Calificar equipos con un sistema lineal: el método de Massey.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 3. Entrega 2: comparación reproducible de métodos.
+**Trabajo académico.** Cuaderno 3. Entrega 2.
 :::::
 
 
@@ -131,7 +133,7 @@ Jacobi y Gauss–Seidel; cadenas de Markov y distribuciones estacionarias.
 
 ### Semana 5
 
-**1. Funciones multivariables**
+**Unidad 1. Vectores, matrices, datos y funciones de varias variables**
 
 ::::{div}
 :class: calendar-classes
@@ -141,7 +143,7 @@ Jacobi y Gauss–Seidel; cadenas de Markov y distribuciones estacionarias.
 
 **Clase 1**
 
-Dominio y representación de funciones de dos variables; superficies.
+Modelos que dependen de varias variables. Dominio y conjuntos del plano. Gráficas, curvas de nivel y superficies de nivel.
 :::
 
 :::{div}
@@ -149,11 +151,11 @@ Dominio y representación de funciones de dos variables; superficies.
 
 **Clase 2**
 
-Curvas de nivel, secciones, límites y continuidad; interpretación de funciones vectoriales.
+Límites. Continuidad.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 4. Entrega 3. Jornada 1.
+**Trabajo académico.** Cuaderno 4. Laboratorio 1 (práctica formativa).
 :::::
 
 
@@ -162,7 +164,7 @@ Curvas de nivel, secciones, límites y continuidad; interpretación de funciones
 
 ### Semana 6
 
-**2. Cambio local**
+**Unidad 1. Vectores, matrices, datos y funciones de varias variables**
 
 ::::{div}
 :class: calendar-classes
@@ -172,19 +174,19 @@ Curvas de nivel, secciones, límites y continuidad; interpretación de funciones
 
 **Clase 1**
 
-Derivadas parciales como variación de una coordenada.
+Curvas parametrizadas. Campos vectoriales. Funciones de dos variables que vienen en tablas: la interpolación bilineal.
 :::
 
 :::{div}
-:class: calendar-class
+:class: calendar-class calendar-jornada
 
 **Clase 2**
 
-Diferenciabilidad, aproximación lineal y plano tangente.
+Jornada de Solución de Problemas 1. Evaluación individual de la Unidad 1; esta clase no tiene temas nuevos.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 5. Inicio de Entrega 4.
+**Trabajo académico.** Cuaderno 4. Entrega 3. Cierre del Cuaderno Colab 1 (Entregas 1 a 3). Jornada 1.
 :::::
 
 
@@ -193,7 +195,7 @@ Diferenciabilidad, aproximación lineal y plano tangente.
 
 ### Semana 7
 
-**2. Cambio local**
+**Unidad 2. Operadores diferenciales y optimización multivariable**
 
 ::::{div}
 :class: calendar-classes
@@ -203,7 +205,7 @@ Diferenciabilidad, aproximación lineal y plano tangente.
 
 **Clase 1**
 
-Gradiente y derivadas direccionales; dirección y rapidez del cambio.
+Derivadas parciales. Diferenciabilidad. Plano tangente y aproximación lineal.
 :::
 
 :::{div}
@@ -211,11 +213,11 @@ Gradiente y derivadas direccionales; dirección y rapidez del cambio.
 
 **Clase 2**
 
-Regla de la cadena; Jacobiano de una composición y propagación de incertidumbre.
+Derivadas direccionales y gradiente. Verificar un gradiente. Por dónde corre el agua: el gradiente de un terreno.
 :::
 ::::
 
-**Trabajo académico.** Cuadernos 5–6. Entrega 4.
+**Trabajo académico.** Cuaderno 5. Entrega 4.
 :::::
 
 
@@ -224,7 +226,7 @@ Regla de la cadena; Jacobiano de una composición y propagación de incertidumbr
 
 ### Semana 8
 
-**2. Derivadas de orden superior**
+**Unidad 2. Operadores diferenciales y optimización multivariable**
 
 ::::{div}
 :class: calendar-classes
@@ -234,7 +236,7 @@ Regla de la cadena; Jacobiano de una composición y propagación de incertidumbr
 
 **Clase 1**
 
-Derivadas mixtas y matriz Hessiana; interpretación de la curvatura local.
+La matriz Jacobiana. Regla de la cadena. Funciones implícitas. Retropropagación.
 :::
 
 :::{div}
@@ -242,11 +244,11 @@ Derivadas mixtas y matriz Hessiana; interpretación de la curvatura local.
 
 **Clase 2**
 
-Taylor multivariable como extensión de la aproximación de Taylor de una variable.
+El Hessiano y la aproximación de segundo orden. Propagación de incertidumbre. El brazo robótico y sus singularidades.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 6. Jacobiano, regla de la cadena y Hessiano.
+**Trabajo académico.** Cuaderno 6.
 :::::
 
 
@@ -255,7 +257,7 @@ Taylor multivariable como extensión de la aproximación de Taylor de una variab
 
 ### Semana 9
 
-**2. Optimización**
+**Unidad 2. Operadores diferenciales y optimización multivariable**
 
 ::::{div}
 :class: calendar-classes
@@ -265,7 +267,7 @@ Taylor multivariable como extensión de la aproximación de Taylor de una variab
 
 **Clase 1**
 
-Puntos críticos y clasificación con el Hessiano.
+Puntos críticos. Clasificación mediante el Hessiano. Convexidad y mínimos globales.
 :::
 
 :::{div}
@@ -273,11 +275,11 @@ Puntos críticos y clasificación con el Hessiano.
 
 **Clase 2**
 
-Restricciones, multiplicadores de Lagrange y lectura geométrica de las condiciones.
+Mínimos cuadrados como problema de optimización. Extremos absolutos en regiones cerradas y acotadas.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 7. Extremos y optimización multivariable.
+**Trabajo académico.** Cuaderno 7.
 :::::
 
 
@@ -286,7 +288,7 @@ Restricciones, multiplicadores de Lagrange y lectura geométrica de las condicio
 
 ### Semana 10
 
-**2. Métodos numéricos**
+**Unidad 2. Operadores diferenciales y optimización multivariable**
 
 ::::{div}
 :class: calendar-classes
@@ -296,7 +298,7 @@ Restricciones, multiplicadores de Lagrange y lectura geométrica de las condicio
 
 **Clase 1**
 
-Newton para sistemas no lineales; descenso de gradiente y búsqueda lineal.
+Restricciones de igualdad y multiplicadores de Lagrange. Descenso del gradiente. La sección más eficiente de un canal.
 :::
 
 :::{div}
@@ -304,11 +306,11 @@ Newton para sistemas no lineales; descenso de gradiente y búsqueda lineal.
 
 **Clase 2**
 
-Comparación de métodos, condiciones de parada y sensibilidad al punto inicial.
+Newton para sistemas no lineales. Búsqueda lineal.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 8. Newton multivariable y optimización numérica; Entrega 5.
+**Trabajo académico.** Cuadernos 7 y 8. Laboratorio 2 (práctica formativa).
 :::::
 
 
@@ -317,7 +319,7 @@ Comparación de métodos, condiciones de parada y sensibilidad al punto inicial.
 
 ### Semana 11
 
-**3. Integración doble**
+**Unidad 2. Operadores diferenciales y optimización multivariable**
 
 ::::{div}
 :class: calendar-classes
@@ -327,19 +329,19 @@ Comparación de métodos, condiciones de parada y sensibilidad al punto inicial.
 
 **Clase 1**
 
-Integral sobre rectángulos; acumulación y volumen.
+Newton para minimizar y métodos cuasi-Newton. Restricciones de desigualdad. Newton en la red eléctrica: el flujo de potencia.
 :::
 
 :::{div}
-:class: calendar-class
+:class: calendar-class calendar-jornada
 
 **Clase 2**
 
-Sumas de Riemann bidimensionales; regla del punto medio y estimación del error.
+Jornada de Solución de Problemas 2. Evaluación individual de la Unidad 2; esta clase no tiene temas nuevos.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 9. Inicio de Entrega 6.
+**Trabajo académico.** Cuaderno 8. Entrega 5. Cierre del Cuaderno Colab 2 (Entregas 4 a 5). Jornada 2.
 :::::
 
 
@@ -348,7 +350,7 @@ Sumas de Riemann bidimensionales; regla del punto medio y estimación del error.
 
 ### Semana 12
 
-**3. Integración doble**
+**Unidad 3. Integración en varias variables**
 
 ::::{div}
 :class: calendar-classes
@@ -358,7 +360,7 @@ Sumas de Riemann bidimensionales; regla del punto medio y estimación del error.
 
 **Clase 1**
 
-Describir regiones generales y expresar límites de integración.
+Sumas de Riemann en dos variables. Reglas de producto y el costo de la dimensión.
 :::
 
 :::{div}
@@ -366,7 +368,38 @@ Describir regiones generales y expresar límites de integración.
 
 **Clase 2**
 
-Teorema de Fubini, cambio del orden e interpretación de secciones.
+Integrales iteradas y teorema de Fubini. Propiedades e interpretaciones. Cuánta tierra mover: integrar un terreno medido.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 9. Inicio del proyecto.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 13
+
+**Unidad 3. Integración en varias variables**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+La integral sobre una región acotada. Regiones de tipo I y de tipo II. Cambio del orden de integración. Regiones que se parten en piezas.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Probabilidades sobre regiones. Aplicación: centro de masa de una placa con borde curvo. La fuerza del agua sobre una compuerta.
 :::
 ::::
 
@@ -377,40 +410,9 @@ Teorema de Fubini, cambio del orden e interpretación de secciones.
 :::::{div}
 :class: calendar-week-card
 
-### Semana 13
-
-**3. Integración triple**
-
-::::{div}
-:class: calendar-classes
-
-:::{div}
-:class: calendar-class
-
-**Clase 1**
-
-Regiones espaciales y cortes; principio de Cavalieri.
-:::
-
-:::{div}
-:class: calendar-class
-
-**Clase 2**
-
-Coordenadas cilíndricas y esféricas; Jacobiano como factor local de volumen.
-:::
-::::
-
-**Trabajo académico.** Cuaderno 11. Preparación de Entrega 7.
-:::::
-
-
-:::::{div}
-:class: calendar-week-card
-
 ### Semana 14
 
-**3. Integración numérica**
+**Unidad 3. Integración en varias variables**
 
 ::::{div}
 :class: calendar-classes
@@ -420,7 +422,7 @@ Coordenadas cilíndricas y esféricas; Jacobiano como factor local de volumen.
 
 **Clase 1**
 
-Monte Carlo como esperanza y estimador; error estándar e intervalo de confianza.
+Integrales triples. Cambio de variables en el plano.
 :::
 
 :::{div}
@@ -428,11 +430,11 @@ Monte Carlo como esperanza y estimador; error estándar e intervalo de confianza
 
 **Clase 2**
 
-Muestreo en dominios transformados; secuencias de baja discrepancia.
+Coordenadas cilíndricas y esféricas. Aplicación: centro de masa y momento de inercia. La Tierra por dentro: masa y momento de inercia.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 12. Inicio del proyecto aplicado.
+**Trabajo académico.** Cuaderno 11.
 :::::
 
 
@@ -441,7 +443,7 @@ Muestreo en dominios transformados; secuencias de baja discrepancia.
 
 ### Semana 15
 
-**3. Integración numérica**
+**Unidad 3. Integración en varias variables**
 
 ::::{div}
 :class: calendar-classes
@@ -451,7 +453,7 @@ Muestreo en dominios transformados; secuencias de baja discrepancia.
 
 **Clase 1**
 
-Comparar Monte Carlo, cuasi-Monte Carlo y cuadratura determinista.
+La integral como un valor esperado. Regiones que no son cubos.
 :::
 
 :::{div}
@@ -459,11 +461,11 @@ Comparar Monte Carlo, cuasi-Monte Carlo y cuadratura determinista.
 
 **Clase 2**
 
-Presentar y discutir resultados del proyecto aplicado.
+Densidades conjuntas. Cuasi-Monte Carlo. Reducción de varianza.
 :::
 ::::
 
-**Trabajo académico.** Entrega 7. Entrega del proyecto aplicado.
+**Trabajo académico.** Cuaderno 12. Laboratorio 3 (práctica formativa).
 :::::
 
 
@@ -472,7 +474,7 @@ Presentar y discutir resultados del proyecto aplicado.
 
 ### Semana 16
 
-**Cierre**
+**Unidad 3. Integración en varias variables**
 
 ::::{div}
 :class: calendar-classes
@@ -482,23 +484,20 @@ Presentar y discutir resultados del proyecto aplicado.
 
 **Clase 1**
 
-Síntesis de integración doble y triple, Jacobianos y estimación de error.
+Una aplicación: propagar incertidumbre a través de un modelo no lineal. El precio de una opción financiera.
 :::
 
 :::{div}
-:class: calendar-class
+:class: calendar-class calendar-jornada
 
 **Clase 2**
 
-Jornada 3 y reflexión sobre los métodos usados durante el curso.
+Jornada de Solución de Problemas 3. Evaluación individual de la Unidad 3; esta clase no tiene temas nuevos.
 :::
 ::::
 
-**Trabajo académico.** Jornada 3.
+**Trabajo académico.** Cuaderno 12. Entrega 7. Cierre del Cuaderno Colab 3 (Entregas 6 a 7). Jornada 3. Entrega del proyecto.
 :::::
-
-
-Las entregas se desarrollan después de los conceptos requeridos. Los ejercicios computacionales deben documentar datos, supuestos, código, resultados, gráficas e interpretación.
 
 
 ## Organización curricular
@@ -508,7 +507,7 @@ Las entregas se desarrollan después de los conceptos requeridos. Los ejercicios
 
 **Unidad 1. Vectores, matrices, datos y funciones de varias variables**
 
-**Semanas.** 1–5
+**Semanas.** 1–6
 
 **Cuadernos.** 1–4
 ::::
@@ -518,7 +517,7 @@ Las entregas se desarrollan después de los conceptos requeridos. Los ejercicios
 
 **Unidad 2. Operadores diferenciales y optimización multivariable**
 
-**Semanas.** 6–10
+**Semanas.** 7–11
 
 **Cuadernos.** 5–8
 ::::
@@ -528,9 +527,47 @@ Las entregas se desarrollan después de los conceptos requeridos. Los ejercicios
 
 **Unidad 3. Integración en varias variables**
 
-**Semanas.** 11–15
+**Semanas.** 12–16
 
 **Cuadernos.** 9–12
+::::
+
+## Jornadas de Solución de Problemas
+
+::::{div}
+:class: academic-card
+
+**Jornada 1**
+
+**Fecha.** Semana 6, clase 2.
+
+**Contenido.** Unidad 1. Vectores, matrices, datos y funciones de varias variables.
+
+**Modalidad.** Resolución individual.
+::::
+
+::::{div}
+:class: academic-card
+
+**Jornada 2**
+
+**Fecha.** Semana 11, clase 2.
+
+**Contenido.** Unidad 2. Operadores diferenciales y optimización multivariable.
+
+**Modalidad.** Resolución individual.
+::::
+
+::::{div}
+:class: academic-card
+
+**Jornada 3**
+
+**Fecha.** Semana 16, clase 2.
+
+**Contenido.** Unidad 3. Integración en varias variables.
+
+**Modalidad.** Resolución individual.
 ::::
 
 ## Entregas por unidad
