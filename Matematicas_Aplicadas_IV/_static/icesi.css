@@ -227,6 +227,18 @@ button,
 .geogebra-fallback { margin: .25rem 0 1.5rem; color: var(--icesi-muted); font-size: .9rem; }
 @media (max-width: 600px) { .geogebra-embed iframe { height: 72vh; min-height: 380px; } }
 
-/* logo-cuaderno-oculto: el logo de la primera celda solo se ve en Colab; en la web lo muestra el encabezado */
-article img[alt="Universidad Icesi"]:not([class*="logo"]),
-img[src$="7219fff0c7ac2db3f96445b801841d81.png"] { display: none !important; }
+/* Logo institucional de cuadernos y entregas: grande y centrado, antes del título */
+article img[alt="Universidad Icesi"] {
+  display: block;
+  width: min(100%, 360px);
+  height: auto;
+  margin: 0 auto 1.5rem;
+}
+
+article p:has(> img[alt="Universidad Icesi"]) {
+  text-align: center;
+}
+
+article:has(img[alt="Universidad Icesi"]) .myst-fm-block-title {
+  display: none;
+}
