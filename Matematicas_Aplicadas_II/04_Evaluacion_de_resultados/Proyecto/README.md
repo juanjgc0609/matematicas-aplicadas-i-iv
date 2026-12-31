@@ -4,10 +4,10 @@ El proyecto integra herramientas de Matemáticas Aplicadas II en un problema de 
 
 ## Líneas posibles
 
-- **Sistema de estados o flujo:** representar cambios entre estados mediante una cadena de Markov y analizar escenarios de equilibrio.
+- **Red o campo discretizado:** plantear un sistema lineal grande a partir de balances, como una red de distribución o una placa discretizada, y comparar métodos de solución.
 - **Decisión con varias variables:** formular una función objetivo, condiciones o restricciones, y comparar métodos de optimización.
-- **Acumulación espacial:** calcular una masa, carga, volumen o probabilidad mediante integrales dobles o triples.
-- **Estimación de alta dimensión:** aproximar una integral con Monte Carlo o cuasi-Monte Carlo y cuantificar su incertidumbre.
+- **Acumulación espacial:** calcular una masa, carga, volumen o área mediante integrales dobles, triples o de superficie.
+- **Cubatura con control del error:** calcular una integral sin primitiva con reglas de Gauss o adaptativas y acotar su error.
 
 También se acepta otra propuesta si incluye una pregunta verificable y métodos del curso. No se requiere un conjunto de datos externo: puede usarse un conjunto abierto citado o datos sintéticos cuya generación sea reproducible.
 
@@ -23,8 +23,8 @@ También se acepta otra propuesta si incluye una pregunta verificable y métodos
 
 El proyecto incluye un simulador construido por el equipo, con `ipywidgets` en el cuaderno de Colab o como un applet de GeoGebra enlazado públicamente. Su propósito es que una persona que no conoce el código pueda explorar el modelo y comprobar por sí misma la conclusión del proyecto. El simulador debe incluir al menos un caso de prueba con resultado conocido, que demuestre que calcula lo que dice calcular, y el informe debe explicar qué controles se eligieron y por qué. Un simulador que solo dibuja, sin mostrar las cantidades que sostienen la decisión, no cumple el requisito.
 
-En este curso el simulador permite cambiar los parámetros del modelo, como las probabilidades de transición, los coeficientes de la función objetivo o la región de integración, y muestra la cantidad que responde la pregunta junto con su sensibilidad o su incertidumbre.
+En este curso el simulador permite cambiar los parámetros del modelo, como los coeficientes de un balance, los coeficientes de la función objetivo o la región de integración, y muestra la cantidad que responde la pregunta junto con su sensibilidad o su incertidumbre.
 
 ## Criterios de valoración
 
-Se consideran la pertinencia de la pregunta, la corrección del modelo, la reproducibilidad del código, la verificación numérica, la calidad de las visualizaciones, la interpretación de incertidumbre o sensibilidad y la claridad de la comunicación. Una ejecución correcta sin interpretación no basta.
+Se consideran la pertinencia de la pregunta, la corrección del modelo, la reproducibilidad del código, la verificación numérica, la calidad de las visualizaciones, la interpretación de errores o sensibilidad y la claridad de la comunicación. Una ejecución correcta sin interpretación no basta.

@@ -120,7 +120,7 @@ Factorización LU. Condicionamiento. Métodos iterativos: Jacobi y Gauss–Seide
 
 **Clase 2**
 
-Cadenas de Markov. Calificar equipos con un sistema lineal: el método de Massey.
+Sistemas con estructura: la temperatura en una aleta. Calificar equipos con un sistema lineal: el método de Massey.
 :::
 ::::
 
@@ -244,7 +244,7 @@ La matriz Jacobiana. Regla de la cadena. Funciones implícitas. Retropropagació
 
 **Clase 2**
 
-El Hessiano y la aproximación de segundo orden. Propagación de incertidumbre. El brazo robótico y sus singularidades.
+El Hessiano y la aproximación de segundo orden. Propagación de errores con la matriz jacobiana. El brazo robótico y sus singularidades.
 :::
 ::::
 
@@ -399,7 +399,7 @@ La integral sobre una región acotada. Regiones de tipo I y de tipo II. Cambio d
 
 **Clase 2**
 
-Probabilidades sobre regiones. Aplicación: centro de masa de una placa con borde curvo. La fuerza del agua sobre una compuerta.
+Valores promedio sobre regiones. Aplicación: centro de masa de una placa con borde curvo. La fuerza del agua sobre una compuerta.
 :::
 ::::
 
@@ -453,7 +453,7 @@ Coordenadas cilíndricas y esféricas. Aplicación: centro de masa y momento de 
 
 **Clase 1**
 
-La integral como un valor esperado. Regiones que no son cubos.
+Superficies parametrizadas. El área de una superficie.
 :::
 
 :::{div}
@@ -461,7 +461,7 @@ La integral como un valor esperado. Regiones que no son cubos.
 
 **Clase 2**
 
-Densidades conjuntas. Cuasi-Monte Carlo. Reducción de varianza.
+Integrales de funciones sobre superficies.
 :::
 ::::
 
@@ -484,7 +484,7 @@ Densidades conjuntas. Cuasi-Monte Carlo. Reducción de varianza.
 
 **Clase 1**
 
-Una aplicación: propagar incertidumbre a través de un modelo no lineal. El precio de una opción financiera.
+Integración numérica en varias dimensiones. Aplicación: la radiación solar sobre una cúpula.
 :::
 
 :::{div}
@@ -579,7 +579,7 @@ Jornada de Solución de Problemas 3. Evaluación individual de la Unidad 3; esta
 
 - Entrega 1. Vectores, matrices y transformaciones
 
-- Entrega 2. Datos, sistemas lineales y cadenas de Markov
+- Entrega 2. Datos, sistemas lineales y métodos de solución
 
 - Entrega 3. Funciones de varias variables y geometría de nivel
 ::::
@@ -601,5 +601,5 @@ Jornada de Solución de Problemas 3. Evaluación individual de la Unidad 3; esta
 
 - Entrega 6. Integrales dobles
 
-- Entrega 7. Integrales triples, cambio de variables y Monte Carlo
+- Entrega 7. Integrales triples, cambio de variables y área de superficies
 ::::

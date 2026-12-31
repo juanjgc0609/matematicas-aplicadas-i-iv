@@ -38,8 +38,8 @@ project:
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_01_vectores_operaciones.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_02_matrices_transformaciones_determinantes.ipynb
         - file: 04_Evaluacion_de_resultados/Entregas/Entrega_01_vectores_matrices_transformaciones.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_03_datos_covarianza_sistemas_markov.ipynb
-        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_02_sistemas_iterativos_markov.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_03_datos_covarianza_sistemas_lineales.ipynb
+        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_02_datos_sistemas_lineales.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_04_funciones_varias_variables.ipynb
         - file: 04_Evaluacion_de_resultados/Entregas/Entrega_03_funciones_multivariables.ipynb
     - title: Unidad 2. Operadores diferenciales y optimización multivariable
@@ -56,15 +56,15 @@ project:
         - file: 04_Evaluacion_de_resultados/Entregas/Entrega_06_integrales_dobles.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_10_integrales_dobles_regiones_generales.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_11_integrales_triples_mapeos_geometricos.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_12_monte_carlo_integracion_multiple.ipynb
-        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_07_integrales_triples_monte_carlo.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_12_area_de_superficies_e_integracion_numerica.ipynb
+        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_07_integrales_triples_superficies.ipynb
     - file: 04_Evaluacion_de_resultados/Proyecto/README.md
     - title: Laboratorios
       children:
         - file: 03_Experimentos_de_aprendizaje/Laboratorios/README.md
-        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_01_transformaciones_y_Markov.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_01_sistemas_lineales_placa.ipynb
         - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_02_geometria_gradiente_optimizacion.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_03_integracion_multiple_MonteCarlo.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_03_integracion_multiple_cubatura.ipynb
 site:
   template: book-theme
   options:

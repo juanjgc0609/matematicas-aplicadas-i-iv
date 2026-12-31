@@ -12,7 +12,7 @@ El curso dispone de **siete Entregas integradoras calificables**, consolidadas a
 
 | 1 | Vectores, matrices y transformaciones | 1 + 2 |
 
-| 2 | Datos, sistemas lineales y cadenas de Markov | 4 |
+| 2 | Datos, sistemas lineales y métodos de solución | 4 |
 
 | 3 | Funciones de varias variables y geometría de nivel | 3 |
 
@@ -22,7 +22,7 @@ El curso dispone de **siete Entregas integradoras calificables**, consolidadas a
 
 | 6 | Integrales dobles | 9 + 10 |
 
-| 7 | Integrales triples, cambio de variables y Monte Carlo | 11 |
+| 7 | Integrales triples, cambio de variables y área de superficies | 11 |
 
 
 
@@ -42,7 +42,7 @@ Las entregas se resuelven en grupos de cuatro personas. Cada una tiene cuatro pu
 
 1. `Entrega_01_vectores_matrices_transformaciones.ipynb` — vectores y matrices.
 
-2. `Entrega_02_sistemas_iterativos_markov.ipynb` — sistemas iterativos y Markov.
+2. `Entrega_02_datos_sistemas_lineales.ipynb` — datos, sistemas lineales y métodos de solución.
 
 3. `Entrega_03_funciones_multivariables.ipynb` — funciones de varias variables.
 
@@ -52,7 +52,7 @@ Las entregas se resuelven en grupos de cuatro personas. Cada una tiene cuatro pu
 
 6. `Entrega_06_integrales_dobles.ipynb` — integrales dobles.
 
-7. `Entrega_07_integrales_triples_monte_carlo.ipynb` — integrales triples y Monte Carlo.
+7. `Entrega_07_integrales_triples_superficies.ipynb` — integrales triples y área de superficies.
 
 
 
