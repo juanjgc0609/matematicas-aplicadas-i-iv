@@ -19,9 +19,9 @@ El exceso exacto final es `T(12)−T_a≈0.869743 °C`; por eso el error de 0.82
 
 El factor para el exceso en cada paso es `1−hk`. Para esta ecuación, estabilidad lineal exige `0<hk<2`; acercamiento monótono desde arriba exige `0<hk≤1`. Los valores de laboratorio (`hk=0.7, 0.35, 0.175, 0.0875`) son monótonos.
 
-## Ajuste exploratorio del Cuaderno 20
+## Ajuste exploratorio del Cuaderno 12
 
-Ocho observaciones sintéticas, semilla 7; generadores `T0=85`, `k=0.32`, `Ta=22`, ruido normal `σ=0.8`. Cinco puntos ajustan tres parámetros; los tres tiempos siguientes se reservan para validación temporal. Ajustes reproducidos: `T0≈85.0984`, `k≈0.312665`, `Ta≈20.4282`; RMSE entrenamiento `≈0.2132 °C`, RMSE temporal reservado `≈1.3325 °C`; residuos de validación `≈+0.05, −0.95, −2.10 °C` (residuo = predicción − observación, convención del Cuaderno 20). Es una demostración pequeña con potencial compensación de parámetros, no validación experimental robusta. Redondear en voz y pantalla.
+Ocho observaciones sintéticas, semilla 7; generadores `T0=85`, `k=0.32`, `Ta=22`, ruido normal `σ=0.8`. Cinco puntos ajustan tres parámetros; los tres tiempos siguientes se reservan para validación temporal. Ajustes reproducidos: `T0≈85.0984`, `k≈0.312665`, `Ta≈20.4282`; RMSE entrenamiento `≈0.2132 °C`, RMSE temporal reservado `≈1.3325 °C`; residuos de validación `≈+0.05, −0.95, −2.10 °C` (residuo = predicción − observación, convención del Cuaderno 12). Es una demostración pequeña con potencial compensación de parámetros, no validación experimental robusta. Redondear en voz y pantalla.
 
 ## Conexión con V001
 

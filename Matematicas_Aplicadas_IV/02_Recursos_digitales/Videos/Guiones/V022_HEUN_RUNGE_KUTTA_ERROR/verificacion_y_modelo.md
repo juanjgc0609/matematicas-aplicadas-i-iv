@@ -1,6 +1,6 @@
 # Verificación numérica — V022
 
-Problema de referencia del Cuaderno 05 (`03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_05_aplicaciones_de_edo_y_metodos_de_orden_superior.ipynb`, celda `-011`): `y′=−10y`, `y(0)=1`, `0≤t≤0.5`; solución exacta `e^(−5)=0.006737946999`. Reproducción en `verificacion_numerica/verificar_guiones_IV.py` (en la carpeta de guiones del curso) (NumPy 2.5.3, SciPy 1.18.1).
+Problema de referencia del Cuaderno 4 (`03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_04_metodos_de_un_paso_euler_heun_runge_kutta.ipynb`, sección 3): `y′=−10y`, `y(0)=1`, `0≤t≤0.5`; solución exacta `e^(−5)=0.006737946999`. Reproducción en `verificacion_numerica/verificar_guiones_IV.py` (en la carpeta de guiones del curso) (NumPy 2.5.3, SciPy 1.18.1).
 
 | n | Heun | Error Heun | RK4 | Error RK4 |
 |---:|---:|---:|---:|---:|
@@ -25,7 +25,7 @@ Heun evalúa `f` dos veces por paso y RK4 cuatro veces: con `n=5`, 10 y 20 evalu
 
 ## Control adaptativo y eventos (Escena 7)
 
-Cuaderno 05, celda `-008`: `y′=−2y+sin 3t`, `y(0)=1`, `solve_ivp` (RK45) con `rtol=1e−7`, `atol=1e−9` y evento terminal `y=0.5`; salida con SciPy 1.18.1: evento en `t≈0.85486`, 74 evaluaciones. Las tolerancias controlan el error local estimado; no certifican el error global.
+Cuaderno 4, sección 4: `y′=−2y+sin 3t`, `y(0)=1`, `solve_ivp` (RK45) con `rtol=1e−7`, `atol=1e−9` y evento terminal `y=0.5`; salida con SciPy 1.18.1: evento en `t≈0.85486`, 74 evaluaciones. Las tolerancias controlan el error local estimado; no certifican el error global.
 
 ## Simulador
 

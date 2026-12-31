@@ -1,3 +1,5 @@
+> **Numeración histórica.** Este documento describe la versión 6, con veinte cuadernos. La correspondencia con los doce cuadernos vigentes está en `REORGANIZACION_CUADERNOS_2026-12.md`.
+
 # Índice actualizado de lecturas — Matemáticas Aplicadas I · v6
 
 > **Organización vigente de entregas:** siete entregas calificables, Entrega 1–7, con igual participación en el 30 % total. Las rúbricas de cada notebook se expresan sobre 100 puntos. Cualquier encabezado histórico que aún use “formativa” o “Colab 1/2/3” pertenece a la clasificación anterior y no debe reutilizarse para la versión pública v6.
@@ -5,12 +7,12 @@
 | Entrega | Archivo vigente | Lectura principal |
 |---|---|---|
 | Entrega 1 | `Entregas/Entrega_01_sucesiones_series_convergencia.ipynb` | Sloughter cap. 1; Heath cap. 1; MIT 18.330 conferencias iniciales. |
-| Entrega 2 | `Entregas/Entrega_02_raices_interpolacion.ipynb` | Burden caps. 2–3; Heath caps. 5 y 7; Trefethen caps. 2–3 y 5. |
-| Entrega 3 | `Entregas/Entrega_03_aproximaciones_sucesiones_raices.ipynb` | Sloughter cap. 1; Burden cap. 2; Heath cap. 5. |
-| Entrega 4 | `Entregas/Entrega_04_diferenciacion_optimizacion.ipynb` | Burden cap. 4; Heath caps. 6 y 8. |
-| Entrega 5 | `Entregas/Entrega_05_derivadas_aproximacion_optimizacion.ipynb` | Sloughter cap. 3; Burden cap. 4; Heath caps. 6 y 8. |
-| Entrega 6 | `Entregas/Entrega_06_cuadratura_calibracion_modelos.ipynb` | Burden caps. 4–5; Heath caps. 8–9; Boyce cap. 2; Nocedal y Wright cap. 10. |
-| Entrega 7 | `Entregas/Entrega_07_integracion_modelos_EDO.ipynb` | Burden caps. 4–5; Heath caps. 8–9; Boyce cap. 2. |
+| Entrega 2 | `Entregas/Entrega_02_funciones_error_raices_interpolacion.ipynb` | Burden caps. 2–3; Heath caps. 5 y 7; Trefethen caps. 2–3 y 5. |
+| Entrega 3 | `Entregas/Entrega_03_derivada_taylor_newton.ipynb` | Sloughter cap. 1; Burden cap. 2; Heath cap. 5. |
+| Entrega 4 | `Entregas/Entrega_04_diferenciacion_numerica.ipynb` | Burden cap. 4; Heath caps. 6 y 8. |
+| Entrega 5 | `Entregas/Entrega_05_optimizacion.ipynb` | Sloughter cap. 3; Burden cap. 4; Heath caps. 6 y 8. |
+| Entrega 6 | `Entregas/Entrega_06_integral_cuadratura.ipynb` | Burden caps. 4–5; Heath caps. 8–9; Boyce cap. 2; Nocedal y Wright cap. 10. |
+| Entrega 7 | `Entregas/Entrega_07_edo_separables_euler_calibracion.ipynb` | Burden caps. 4–5; Heath caps. 8–9; Boyce cap. 2. |
 
 ---
 
@@ -38,7 +40,7 @@ Entregue el cuaderno ejecutado. La conclusión debe comparar la convergencia de 
 
 ## Entrega formativa: Entrega 2. Resolución de raíces e interpolación
 
-Archivo: `Entregas/MA_I-Entrega_02_raices_interpolacion.ipynb`
+Archivo: `Entregas/MA_I-Entrega_02_funciones_error_raices_interpolacion.ipynb`
 
 ## Producto y criterios de valoración
 
@@ -249,13 +251,13 @@ Se valoran: formulación de las dos preguntas (20 %), comparación de reglas de 
 
 **Boyce, W. E., DiPrima, R. C., & Meade, D. B. (2017).** *Elementary Differential Equations and Boundary Value Problems* (11th ed.). Wiley. Lectura dirigida: capítulo 2, modelos de primer orden, separación de variables y ley de enfriamiento.
 
-## Cuaderno de contenido: Cuaderno 1: Celdas de texto y Markdown
+## Cuaderno de contenido: Cuaderno 1: El cuaderno de trabajo: Markdown, LaTeX y Python
 
 Archivo: `Notebooks/Cuaderno_01_celdas_de_texto_y_markdown.ipynb`
 
 ## Referencias bibliográficas y lectura orientada
 
-Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 1: Celdas de texto y Markdown». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
+Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 1: El cuaderno de trabajo: Markdown, LaTeX y Python». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
 
 **Lectura dirigida.** Python Software Foundation. (s. f.). *The Python Tutorial*. https://docs.python.org/3/tutorial/. Tutorial, §§1–3: intérprete, organización de instrucciones y celdas Markdown; lectura de apoyo para el entorno de trabajo.
 
@@ -263,13 +265,13 @@ Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en
 
 **Lectura dirigida.** Matplotlib Development Team. (s. f.). *Matplotlib User Guide*. https://matplotlib.org/stable/users/index.html. User Guide, «Quick start» y «Pyplot tutorial»: creación y rotulación de figuras cuando el cuaderno introduce visualización.
 
-## Cuaderno de contenido: Cuaderno 13: Optimización
+## Cuaderno de contenido: Cuaderno 9: Optimización en una variable
 
 Archivo: `Notebooks/Cuaderno_13_optimizacion.ipynb`
 
 ## Referencias bibliográficas y lectura orientada
 
-Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 13: Optimización». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
+Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 9: Optimización en una variable». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
 
 **Lectura dirigida.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA Textbooks. American Mathematical Society. ISBN 978-1-4704-5588-0. Capítulo 3: aplicaciones de la derivada y extremos de funciones.
 
@@ -281,25 +283,25 @@ Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en
 NumPy Developers. (s. f.). *NumPy User Guide*. https://numpy.org/doc/stable/user/.
 Matplotlib Development Team. (s. f.). *Matplotlib User Guide*. https://matplotlib.org/stable/users/index.html.
 
-## Cuaderno de contenido: Cuaderno 09: La integral definida
+## Cuaderno de contenido: Cuaderno 06: La derivada
 
 Archivo: `Notebooks/Cuaderno_15_la_integral_definida.ipynb`
 
 ## Referencias bibliográficas y lectura orientada
 
-Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 09: La integral definida». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
+Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 06: La derivada». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
 
 **Lectura dirigida.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA Textbooks. American Mathematical Society. ISBN 978-1-4704-5588-0. Capítulo 4, «Integrals»: construcción de la integral definida, acumulación y teorema fundamental.
 
 **Lectura dirigida.** Heath, M. T. (2018). *Scientific Computing: An Introductory Survey* (Revised 2nd ed.). Society for Industrial and Applied Mathematics. ISBN 978-1-61197-557-4. Capítulos 8.1–8.2: integral, existencia, unicidad y condicionamiento de problemas de integración.
 
-## Cuaderno de contenido: Cuaderno 16: Sumas de Riemann
+## Cuaderno de contenido: Cuaderno 10: La integral definida y el teorema fundamental del cálculo
 
 Archivo: `Notebooks/Cuaderno_16_sumas_de_riemann.ipynb`
 
 ## Referencias bibliográficas y lectura orientada
 
-Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 16: Sumas de Riemann». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
+Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 10: La integral definida y el teorema fundamental del cálculo». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
 
 **Lectura dirigida.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA Textbooks. American Mathematical Society. ISBN 978-1-4704-5588-0. Capítulo 4: sumas de Riemann, integral definida y paso de sumas a límite.
 
@@ -310,13 +312,13 @@ Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en
 **Documentación técnica complementaria.**
 NumPy Developers. (s. f.). *NumPy User Guide*. https://numpy.org/doc/stable/user/.
 
-## Cuaderno de contenido: Cuaderno 17: Aproximación numérica de integrales
+## Cuaderno de contenido: Cuaderno 11: Cuadratura numérica
 
 Archivo: `Notebooks/Cuaderno_17_aproximacion_numerica_de_integrales.ipynb`
 
 ## Referencias bibliográficas y lectura orientada
 
-Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 17: Aproximación numérica de integrales». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
+Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 11: Cuadratura numérica». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
 
 **Lectura dirigida.** Burden, R. L., Faires, J. D., & Burden, A. M. (2016). *Numerical Analysis* (10th ed.). Cengage Learning. ISBN 978-1-305-25366-7. Capítulo 4, «Numerical Differentiation and Integration»: reglas compuestas del punto medio, trapecio y Simpson y análisis de error.
 
@@ -329,13 +331,13 @@ Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en
 **Documentación técnica complementaria.**
 NumPy Developers. (s. f.). *NumPy User Guide*. https://numpy.org/doc/stable/user/.
 
-## Cuaderno de contenido: Cuaderno 19: Teorema fundamental del cálculo
+## Cuaderno de contenido: Cuaderno 10: La integral definida y el teorema fundamental del cálculo
 
 Archivo: `Notebooks/Cuaderno_19_teorema_fundamental_del_calculo.ipynb`
 
 ## Referencias bibliográficas y lectura orientada
 
-Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 19: Teorema fundamental del cálculo». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
+Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 10: La integral definida y el teorema fundamental del cálculo». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
 
 **Lectura dirigida.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA Textbooks. American Mathematical Society. ISBN 978-1-4704-5588-0. Capítulo 4: teorema fundamental del cálculo y técnicas elementales de integración.
 
@@ -348,13 +350,13 @@ NumPy Developers. (s. f.). *NumPy User Guide*. https://numpy.org/doc/stable/user
 Matplotlib Development Team. (s. f.). *Matplotlib User Guide*. https://matplotlib.org/stable/users/index.html.
 Python Software Foundation. (s. f.). *The Python Tutorial*. https://docs.python.org/3/tutorial/.
 
-## Cuaderno de contenido: Cuaderno 07. Error, convergencia y estabilidad numérica
+## Cuaderno de contenido: Cuaderno 04. Error, convergencia y estabilidad
 
 Archivo: `Notebooks/Cuaderno_07_error_convergencia_estabilidad.ipynb`
 
 ## Referencias bibliográficas y lectura orientada
 
-Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 07. Error, convergencia y estabilidad numérica». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
+Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 04. Error, convergencia y estabilidad». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
 
 **Lectura dirigida.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA Textbooks. American Mathematical Society. ISBN 978-1-4704-5588-0. Capítulo 1: sucesiones y límites secuenciales; capítulo 5: series de Taylor y error de truncamiento.
 
@@ -376,13 +378,13 @@ Matplotlib Development Team. (s. f.). *Matplotlib User Guide*. https://matplotli
 ipywidgets Developers. (s. f.). *ipywidgets Documentation*. https://ipywidgets.readthedocs.io/.
 Python Software Foundation. (s. f.). *The Python Tutorial*. https://docs.python.org/3/tutorial/.
 
-## Cuaderno de contenido: Cuaderno 08. Búsqueda de raíces e interpolación
+## Cuaderno de contenido: Cuaderno 05. Raíces de ecuaciones e interpolación
 
 Archivo: `Notebooks/Cuaderno_08_raices_interpolacion.ipynb`
 
 ## Referencias bibliográficas y lectura orientada
 
-Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 08. Búsqueda de raíces e interpolación». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
+Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 05. Raíces de ecuaciones e interpolación». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
 
 **Lectura dirigida.** Burden, R. L., Faires, J. D., & Burden, A. M. (2016). *Numerical Analysis* (10th ed.). Cengage Learning. ISBN 978-1-305-25366-7. Capítulo 2: métodos para ecuaciones no lineales en una variable; capítulo 3: interpolación y aproximación polinómica.
 
@@ -404,13 +406,13 @@ SciPy Developers. (s. f.). *SciPy User Guide*. https://docs.scipy.org/doc/scipy/
 Matplotlib Development Team. (s. f.). *Matplotlib User Guide*. https://matplotlib.org/stable/users/index.html.
 ipywidgets Developers. (s. f.). *ipywidgets Documentation*. https://ipywidgets.readthedocs.io/.
 
-## Cuaderno de contenido: Cuaderno 12. Diferenciación numérica y extrapolación de Richardson
+## Cuaderno de contenido: Cuaderno 8. Diferenciación numérica
 
 Archivo: `Notebooks/Cuaderno_12_diferenciacion_numerica.ipynb`
 
 ## Referencias bibliográficas y lectura orientada
 
-Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 12. Diferenciación numérica y extrapolación de Richardson». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
+Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 8. Diferenciación numérica». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
 
 **Lectura dirigida.** Burden, R. L., Faires, J. D., & Burden, A. M. (2016). *Numerical Analysis* (10th ed.). Cengage Learning. ISBN 978-1-305-25366-7. Capítulo 4: diferenciación numérica y estimación del error.
 
@@ -432,13 +434,13 @@ SciPy Developers. (s. f.). *SciPy User Guide*. https://docs.scipy.org/doc/scipy/
 Matplotlib Development Team. (s. f.). *Matplotlib User Guide*. https://matplotlib.org/stable/users/index.html.
 ipywidgets Developers. (s. f.). *ipywidgets Documentation*. https://ipywidgets.readthedocs.io/.
 
-## Cuaderno de contenido: Cuaderno 14. Optimización numérica en una variable
+## Cuaderno de contenido: Cuaderno 9. Optimización en una variable
 
 Archivo: `Notebooks/Cuaderno_14_optimizacion_numerica_1d.ipynb`
 
 ## Referencias bibliográficas y lectura orientada
 
-Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 14. Optimización numérica en una variable». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
+Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 9. Optimización en una variable». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
 
 **Lectura dirigida.** Heath, M. T. (2018). *Scientific Computing: An Introductory Survey* (Revised 2nd ed.). Society for Industrial and Applied Mathematics. ISBN 978-1-61197-557-4. Capítulo 6: optimización, formulación y métodos de búsqueda.
 
@@ -458,13 +460,13 @@ SciPy Developers. (s. f.). *SciPy User Guide*. https://docs.scipy.org/doc/scipy/
 Matplotlib Development Team. (s. f.). *Matplotlib User Guide*. https://matplotlib.org/stable/users/index.html.
 ipywidgets Developers. (s. f.). *ipywidgets Documentation*. https://ipywidgets.readthedocs.io/.
 
-## Cuaderno de contenido: Cuaderno 18. Cuadratura gaussiana, Romberg y métodos adaptativos
+## Cuaderno de contenido: Cuaderno 11. Cuadratura numérica
 
 Archivo: `Notebooks/Cuaderno_18_cuadratura_avanzada.ipynb`
 
 ## Referencias bibliográficas y lectura orientada
 
-Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 18. Cuadratura gaussiana, Romberg y métodos adaptativos». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
+Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 11. Cuadratura numérica». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
 
 **Lectura dirigida.** Burden, R. L., Faires, J. D., & Burden, A. M. (2016). *Numerical Analysis* (10th ed.). Cengage Learning. ISBN 978-1-305-25366-7. Capítulo 4: diferenciación e integración numéricas.
 
@@ -490,13 +492,13 @@ SciPy Developers. (s. f.). *SciPy User Guide*. https://docs.scipy.org/doc/scipy/
 Matplotlib Development Team. (s. f.). *Matplotlib User Guide*. https://matplotlib.org/stable/users/index.html.
 ipywidgets Developers. (s. f.). *ipywidgets Documentation*. https://ipywidgets.readthedocs.io/.
 
-## Cuaderno de contenido: Cuaderno 2: Celdas de código y primeros pasos con Python
+## Cuaderno de contenido: Cuaderno 1: El cuaderno de trabajo: Markdown, LaTeX y Python
 
 Archivo: `Notebooks/Cuaderno_02_celdas_de_codigo_y_primeros_pasos_con_python.ipynb`
 
 ## Referencias bibliográficas y lectura orientada
 
-Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 2: Celdas de código y primeros pasos con Python». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
+Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 1: El cuaderno de trabajo: Markdown, LaTeX y Python». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
 
 **Lectura dirigida.** Python Software Foundation. (s. f.). *The Python Tutorial*. https://docs.python.org/3/tutorial/. Tutorial, §§3–5: tipos de datos, estructuras de control y funciones; lectura de apoyo para los primeros programas.
 
@@ -509,13 +511,13 @@ NumPy Developers. (s. f.). *NumPy User Guide*. https://numpy.org/doc/stable/user
 Matplotlib Development Team. (s. f.). *Matplotlib User Guide*. https://matplotlib.org/stable/users/index.html.
 Python Software Foundation. (s. f.). *The Python Tutorial*. https://docs.python.org/3/tutorial/.
 
-## Cuaderno de contenido: Cuaderno 20. Calibración de modelos y ecuaciones diferenciales separables
+## Cuaderno de contenido: Cuaderno 12. Ecuaciones diferenciales separables, método de Euler y calibración
 
 Archivo: `Notebooks/Cuaderno_20_calibracion_modelos_separables.ipynb`
 
 ## Referencias bibliográficas y lectura orientada
 
-Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 20. Calibración de modelos y ecuaciones diferenciales separables». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
+Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 12. Ecuaciones diferenciales separables, método de Euler y calibración». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
 
 **Lectura dirigida.** Boyce, W. E., DiPrima, R. C., & Meade, D. B. (2017). *Elementary Differential Equations and Boundary Value Problems* (11th ed.). Wiley. ISBN 978-1-119-32063-0. Capítulo 2: construcción de modelos mediante EDO de primer orden, ecuaciones separables y problemas de valor inicial.
 
@@ -530,13 +532,13 @@ NumPy Developers. (s. f.). *NumPy User Guide*. https://numpy.org/doc/stable/user
 SciPy Developers. (s. f.). *SciPy User Guide*. https://docs.scipy.org/doc/scipy/tutorial/.
 Matplotlib Development Team. (s. f.). *Matplotlib User Guide*. https://matplotlib.org/stable/users/index.html.
 
-## Cuaderno de contenido: Cuaderno 3: sucesiónes y límites de sucesiónes
+## Cuaderno de contenido: Cuaderno 2: sucesiónes y límites de sucesiónes
 
 Archivo: `Notebooks/Cuaderno_03_sucesiones_y_limites_de_sucesiones.ipynb`
 
 ## Referencias bibliográficas y lectura orientada
 
-Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 3: sucesiónes y límites de sucesiónes». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
+Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 2: sucesiónes y límites de sucesiónes». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
 
 **Lectura dirigida.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA Textbooks. American Mathematical Society. ISBN 978-1-4704-5588-0. Capítulo 1: sucesiónes, límites secuenciales y series básicas; lectura principal para sucesiónes, sumas parciales, convergencia y cotas.
 
@@ -546,13 +548,13 @@ Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en
 NumPy Developers. (s. f.). *NumPy User Guide*. https://numpy.org/doc/stable/user/.
 Matplotlib Development Team. (s. f.). *Matplotlib User Guide*. https://matplotlib.org/stable/users/index.html.
 
-## Cuaderno de contenido: Cuaderno 4: funciones
+## Cuaderno de contenido: Cuaderno 3: funciones
 
 Archivo: `Notebooks/Cuaderno_04_funciones.ipynb`
 
 ## Referencias bibliográficas y lectura orientada
 
-Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 4: funciones». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
+Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 3: funciones». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
 
 **Lectura dirigida.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA Textbooks. American Mathematical Society. ISBN 978-1-4704-5588-0. Capítulo 2, «Functions»: dominio, rango, composición, inversas y descripción de funciones reales.
 
@@ -562,13 +564,13 @@ Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en
 NumPy Developers. (s. f.). *NumPy User Guide*. https://numpy.org/doc/stable/user/.
 Matplotlib Development Team. (s. f.). *Matplotlib User Guide*. https://matplotlib.org/stable/users/index.html.
 
-## Cuaderno de contenido: Cuaderno 5: Límites y continuidad de funciones
+## Cuaderno de contenido: Cuaderno 3: Funciones, límites y continuidad
 
 Archivo: `Notebooks/Cuaderno_05_limites_y_continuidad_de_funciones.ipynb`
 
 ## Referencias bibliográficas y lectura orientada
 
-Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 5: Límites y continuidad de funciones». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
+Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 3: Funciones, límites y continuidad». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
 
 **Lectura dirigida.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA Textbooks. American Mathematical Society. ISBN 978-1-4704-5588-0. Capítulo 2: límites y continuidad de funciones; lectura principal para la interpretación de continuidad.
 
@@ -579,49 +581,49 @@ NumPy Developers. (s. f.). *NumPy User Guide*. https://numpy.org/doc/stable/user
 Matplotlib Development Team. (s. f.). *Matplotlib User Guide*. https://matplotlib.org/stable/users/index.html.
 Python Software Foundation. (s. f.). *The Python Tutorial*. https://docs.python.org/3/tutorial/.
 
-## Cuaderno de contenido: Cuaderno 6: Teoremas sobre límites
+## Cuaderno de contenido: Cuaderno 3: Funciones, límites y continuidad
 
 Archivo: `Notebooks/Cuaderno_06_teoremas_sobre_limites.ipynb`
 
 ## Referencias bibliográficas y lectura orientada
 
-Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 6: Teoremas sobre límites». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
+Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 3: Funciones, límites y continuidad». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
 
 **Lectura dirigida.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA Textbooks. American Mathematical Society. ISBN 978-1-4704-5588-0. Capítulo 2: leyes de límites, continuidad y comportamiento de funciones.
 
 **Lectura dirigida.** Burden, R. L., Faires, J. D., & Burden, A. M. (2016). *Numerical Analysis* (10th ed.). Cengage Learning. ISBN 978-1-305-25366-7. Capítulo 1: preliminares matemáticos y fundamentos de análisis que se utilizan en algoritmos numéricos.
 
-## Cuaderno de contenido: Cuaderno 9: La derivada
+## Cuaderno de contenido: Cuaderno 6: La derivada
 
 Archivo: `Notebooks/Cuaderno_09_la_derivada.ipynb`
 
 ## Referencias bibliográficas y lectura orientada
 
-Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 9: La derivada». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
+Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 6: La derivada». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
 
 **Lectura dirigida.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA Textbooks. American Mathematical Society. ISBN 978-1-4704-5588-0. Capítulo 3, «Derivatives»: definición, interpretación local y reglas de derivación.
 
 **Lectura dirigida.** Lax, P. D., & Terrell, M. S. (2017). *Multivariable Calculus with Applications*. Springer. https://doi.org/10.1007/978-3-319-74073-7. Capítulo 4, «Differentiation»: derivación como aproximación local y conexión con problemas de movimiento.
 
-## Cuaderno de contenido: Cuaderno 11: Derivación implícita
+## Cuaderno de contenido: Cuaderno 6: La derivada
 
 Archivo: `Notebooks/Cuaderno_11_derivacion_implicita.ipynb`
 
 ## Referencias bibliográficas y lectura orientada
 
-Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 11: Derivación implícita». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
+Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 6: La derivada». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
 
 **Lectura dirigida.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA Textbooks. American Mathematical Society. ISBN 978-1-4704-5588-0. Capítulo 3: derivación de relaciones implícitas y aproximación local.
 
 **Lectura dirigida.** Lax, P. D., & Terrell, M. S. (2017). *Multivariable Calculus with Applications*. Springer. https://doi.org/10.1007/978-3-319-74073-7. Capítulo 4, «Differentiation»: derivación de relaciones definidas implícitamente.
 
-## Cuaderno de contenido: Cuaderno 10: Aproximaciones de primer orden
+## Cuaderno de contenido: Cuaderno 7: Aproximaciones de primer orden
 
 Archivo: `Notebooks/Cuaderno_10_aproximaciones_de_primer_orden.ipynb`
 
 ## Referencias bibliográficas y lectura orientada
 
-Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 10: Aproximaciones de primer orden». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
+Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en «Cuaderno 7: Aproximaciones de primer orden». La referencia bibliográfica identifica la obra completa y la lectura dirigida delimita el capítulo o la sección pertinente. Las obras se proponen como consulta matemática; la documentación técnica se reserva para las herramientas de cómputo.
 
 **Lectura dirigida.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA Textbooks. American Mathematical Society. ISBN 978-1-4704-5588-0. Capítulos 3 y 5: linealización y polinomios de Taylor.
 

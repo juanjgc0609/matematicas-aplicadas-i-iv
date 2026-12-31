@@ -10,4 +10,16 @@ El syllabus define **tres Cuadernos Colab**, cada uno con un valor de 10 %. Las 
 
 Las tres Jornadas de Solución de Problemas suman el 60 % (20 % cada una). El proyecto integrador aporta el 10 % y se desarrolla transversalmente; su cierre ocurre en las semanas 14–16. Los hitos del proyecto sirven para retroalimentar el trabajo y forman parte de su evaluación única.
 
-Las guías integran resolución analítica, modelación, justificación del integrador, visualización, comparación numérica e interpretación de resultados. Los instrumentos de Jornadas y las claves docentes están en el paquete docente restringido.
+Las entregas se resuelven en grupos de cuatro personas. Cada una tiene cuatro puntos con su puntaje, que suman 100: tres puntos de problemas, tomados de los temas de los cuadernos correspondientes, y un punto de propuesta en el que se analiza y se modifica un código. Cada respuesta debe tener al menos un argumento geométrico o numérico y uno algebraico o en lenguaje natural, citar por su nombre los teoremas que use y comprobar sus hipótesis. Algunas gráficas se piden como applets de GeoGebra y otras con Python. La entrega solo se acepta como cuaderno de Python en Colab. Los instrumentos de Jornadas y las claves docentes están en el paquete docente restringido.
+
+## Temas
+
+| Entrega | Cuadernos | Tema |
+|---|---|---|
+| 1 | 1, 2 y 3 | Modelos de primer orden, existencia y ecuaciones lineales |
+| 2 | 4 | Métodos de un paso, orden y control del error |
+| 3 | 5 y 6 | Sistemas lineales, espectro y retratos de fase |
+| 4 | 7 y 8 | Oscilaciones, estabilidad numérica y rigidez |
+| 5 | 9 y 10 | Sistemas no lineales y modelos poblacionales |
+| 6 | 11 | Energía, Lyapunov y bifurcaciones |
+| 7 | 12 | Calibración y validación de modelos dinámicos |

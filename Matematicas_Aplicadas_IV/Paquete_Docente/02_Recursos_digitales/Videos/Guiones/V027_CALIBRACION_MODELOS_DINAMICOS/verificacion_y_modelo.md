@@ -1,6 +1,6 @@
 # Verificación del modelo — V027
 
-Reproducción en `verificacion_numerica/verificar_guiones_IV.py` (sección V027). Cifras de la celda `-014` de `03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_16_calibracion_modelos_dinamicos.ipynb`, re-ejecutada completa con SciPy 1.18.1 y NumPy 2.5.3.
+Reproducción en `verificacion_numerica/verificar_guiones_IV.py` (sección V027). Cifras de las secciones 2 y 3 de `03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_12_calibracion_y_validacion_de_modelos_dinamicos.ipynb`, re-ejecutada completa con SciPy 1.18.1 y NumPy 2.5.3.
 
 ## Modelo y datos
 

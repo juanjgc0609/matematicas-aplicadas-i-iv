@@ -9,9 +9,9 @@
 | Componente | Archivos o instrumentos | Peso | Nota de administración |
 |---|---|---:|---|
 | **Entregas 1–7** | Siete notebooks reunidos en el repositorio público `Entregas/` | **30 % total** | Las siete son calificables y tienen igual ponderación relativa. La plataforma de ejecución no crea subcategorías. |
-| Jornada 1 | `Entregas/Entrega_03_aproximaciones_sucesiones_raices.ipynb` | Entrega 3 · Unidad 1 | 11 | 3 | PASS | Entrega calificable integradora de aproximaciones, sucesiones y raíces; rúbrica de 100 puntos. |
-| `Entregas/Entrega_05_derivadas_aproximacion_optimizacion.ipynb` | Entrega 5 · Unidad 2 | 13 | 4 | PASS | Entrega calificable de derivadas, aproximación y optimización; rúbrica de 100 puntos. |
-| `Entregas/Entrega_07_integracion_modelos_EDO.ipynb` | Entrega 7 · Unidad 3 | 13 | 4 | PASS | Entrega calificable de integración y modelos; rúbrica de 100 puntos. |
+| Jornada 1 | `Entregas/Entrega_03_derivada_taylor_newton.ipynb` | Entrega 3 · Unidad 1 | 11 | 3 | PASS | Entrega calificable integradora de aproximaciones, sucesiones y raíces; rúbrica de 100 puntos. |
+| `Entregas/Entrega_05_optimizacion.ipynb` | Entrega 5 · Unidad 2 | 13 | 4 | PASS | Entrega calificable de derivadas, aproximación y optimización; rúbrica de 100 puntos. |
+| `Entregas/Entrega_07_edo_separables_euler_calibracion.ipynb` | Entrega 7 · Unidad 3 | 13 | 4 | PASS | Entrega calificable de integración y modelos; rúbrica de 100 puntos. |
 | `Jornadas/MA_I-1raJRP_redisenada.ipynb` | 20 % | Instrumento reservado; aplicación presencial individual. |
 | Jornada 2 | `Jornadas/MA_I-2daJRP_redisenada.ipynb` | 20 % | Instrumento reservado; aplicación presencial individual. |
 | Jornada 3 | `Jornadas/MA_I-3raJRP_redisenada.ipynb` | 20 % | Instrumento reservado; aplicación presencial individual. |
@@ -82,12 +82,12 @@ La siguiente tabla registra los 33 archivos activos. `PASS` indica ejecución lo
 | `Notebooks/Cuaderno_11_derivacion_implicita.ipynb` | Cuaderno de contenido · Unidad 2 | 7 | 1 | PASS | Derivación implícita y condición local de despeje; ejecución limpia aprobada. |
 | `Notebooks/Cuaderno_10_aproximaciones_de_primer_orden.ipynb` | Cuaderno de contenido · Unidad 2 | 37 | 15 | PASS | Aproximación de primer orden, Newton y diferencias finitas; las visualizaciones externas se hicieron locales. |
 | `Entregas/Entrega_01_sucesiones_series_convergencia.ipynb` | Entrega 1 · Unidad 1 | 11 | 3 | PASS | Entrega calificable de sucesiones, series, convergencia, error y métodos iterativos; rúbrica de 100 puntos. |
-| `Entregas/Entrega_02_raices_interpolacion.ipynb` | Entrega 2 · Unidad 1 | 8 | 2 | PASS | Entrega calificable de raíces e interpolación; rúbrica de 100 puntos. |
-| `Entregas/Entrega_04_diferenciacion_optimizacion.ipynb` | Entrega 4 · Unidad 2 | 10 | 3 | PASS | Entrega calificable de diferencias finitas, Richardson y optimización; rúbrica de 100 puntos. |
-| `Entregas/Entrega_06_cuadratura_calibracion_modelos.ipynb` | Entrega 6 · Unidad 3 | 11 | 3 | PASS | Entrega calificable de cuadratura, calibración y modelos; rúbrica de 100 puntos. |
-| `Entregas/Entrega_03_aproximaciones_sucesiones_raices.ipynb` | Entrega 3 · Unidad 1 | 11 | 3 | PASS | Entrega calificable integradora de aproximaciones, sucesiones y raíces; rúbrica de 100 puntos. |
-| `Entregas/Entrega_05_derivadas_aproximacion_optimizacion.ipynb` | Entrega 5 · Unidad 2 | 13 | 4 | PASS | Entrega calificable de derivadas, aproximación y optimización; rúbrica de 100 puntos. |
-| `Entregas/Entrega_07_integracion_modelos_EDO.ipynb` | Entrega 7 · Unidad 3 | 13 | 4 | PASS | Entrega calificable de integración y modelos; rúbrica de 100 puntos. |
+| `Entregas/Entrega_02_funciones_error_raices_interpolacion.ipynb` | Entrega 2 · Unidad 1 | 8 | 2 | PASS | Entrega calificable de raíces e interpolación; rúbrica de 100 puntos. |
+| `Entregas/Entrega_04_diferenciacion_numerica.ipynb` | Entrega 4 · Unidad 2 | 10 | 3 | PASS | Entrega calificable de diferencias finitas, Richardson y optimización; rúbrica de 100 puntos. |
+| `Entregas/Entrega_06_integral_cuadratura.ipynb` | Entrega 6 · Unidad 3 | 11 | 3 | PASS | Entrega calificable de cuadratura, calibración y modelos; rúbrica de 100 puntos. |
+| `Entregas/Entrega_03_derivada_taylor_newton.ipynb` | Entrega 3 · Unidad 1 | 11 | 3 | PASS | Entrega calificable integradora de aproximaciones, sucesiones y raíces; rúbrica de 100 puntos. |
+| `Entregas/Entrega_05_optimizacion.ipynb` | Entrega 5 · Unidad 2 | 13 | 4 | PASS | Entrega calificable de derivadas, aproximación y optimización; rúbrica de 100 puntos. |
+| `Entregas/Entrega_07_edo_separables_euler_calibracion.ipynb` | Entrega 7 · Unidad 3 | 13 | 4 | PASS | Entrega calificable de integración y modelos; rúbrica de 100 puntos. |
 | `Jornadas/MA_I-1raJRP_redisenada.ipynb` | Jornada escrita · Unidad 1 | 7 | 0 | Documento | Evaluación escrita sin código; 50 puntos (15+15+20), centrada en Unidad 1. |
 | `Jornadas/MA_I-2daJRP_redisenada.ipynb` | Jornada escrita · Unidad 2 | 7 | 0 | Documento | Evaluación escrita sin código; 50 puntos (15+15+20), centrada en Unidad 2. |
 | `Jornadas/MA_I-3raJRP_redisenada.ipynb` | Jornada escrita · Unidad 3 | 7 | 0 | Documento | Evaluación escrita sin código; 50 puntos (15+15+20), centrada en Unidad 3; Tarea C se alinea con Euler escalar enseñado en I. |

@@ -4,7 +4,7 @@
 **Unidad:** U2  
 **ID curricular:** `VID-MAI-U2-02`  
 **Resultado de aprendizaje:** RA3  
-**Cuadernos:** Cuaderno 13 — Optimización; Cuaderno 14 — Optimización numérica en una variable  
+**Cuadernos:** Cuaderno 9 — Optimización en una variable  
 **Laboratorio:** Laboratorio 2 — Optimización de un parámetro operativo  
 **Entregas:** Entrega 4 — Diferenciación numérica y optimización en una variable; Entrega 5 — Derivadas, aproximación y optimización  
 **Simuladores:** `simulador_optimizacion_1d.html`; `simulador_seccion_dorada.html`  
@@ -19,7 +19,7 @@ El Laboratorio 2 propone ajustar el caudal de una bomba para procesar un volumen
 
 ## Propósito didáctico
 
-Que el estudiante formule una función objetivo en una variable, justifique su mínimo con la condición de primer orden y la convexidad, reconozca cuándo una restricción cambia la decisión y distinga la búsqueda acotada del Laboratorio 2 de la sección áurea manual y del descenso por gradiente del Cuaderno 14.
+Que el estudiante formule una función objetivo en una variable, justifique su mínimo con la condición de primer orden y la convexidad, reconozca cuándo una restricción cambia la decisión y distinga la búsqueda acotada del Laboratorio 2 de la sección áurea manual y del descenso por gradiente del Cuaderno 9.
 
 ## Escena 1 — Los extremos no son la respuesta
 
@@ -161,11 +161,11 @@ Comparar tres piezas claramente separadas: candidato analítico; método acotado
 
 **Formulación y datos en pantalla**
 
-`q*=3.9685026299`, `J(q*)≈18.8988157484`. Laboratorio 2: `minimize_scalar(..., method="bounded")`. Cuaderno 14: sección áurea manual y descenso por gradiente.
+`q*=3.9685026299`, `J(q*)≈18.8988157484`. Laboratorio 2: `minimize_scalar(..., method="bounded")`. Cuaderno 9: sección áurea manual y descenso por gradiente.
 
 **Fidelidad**
 
-`q*=3.9685026299`, `J(q*)≈18.8988157484`, `J(1)=50.4`, `J(10)=45`. El Laboratorio 2 usa `minimize_scalar(..., method="bounded")`. En SciPy 1.17.0, la implementación acotada combina pasos de sección áurea con interpolación parabólica. El Cuaderno 14 presenta además una implementación didáctica manual de sección áurea y descenso por gradiente en una cuadrática. No identificar las dos implementaciones como si fueran el mismo código.
+`q*=3.9685026299`, `J(q*)≈18.8988157484`, `J(1)=50.4`, `J(10)=45`. El Laboratorio 2 usa `minimize_scalar(..., method="bounded")`. En SciPy 1.17.0, la implementación acotada combina pasos de sección áurea con interpolación parabólica. El Cuaderno 9 presenta además una implementación didáctica manual de sección áurea y descenso por gradiente en una cuadrática. No identificar las dos implementaciones como si fueran el mismo código.
 
 ## Escena 8 — Un tamaño de paso también es una decisión
 
@@ -177,7 +177,7 @@ En una función cuadrática sencilla, el comportamiento se puede describir con u
 
 **Dirección visual**
 
-Usar el ejemplo cuadrático del Cuaderno 14, con coeficiente `c` —no `a`, para no confundirlo con el parámetro del costo— y mostrar tres trayectorias: paso pequeño, paso cercano al límite estable y paso excesivo. Fórmula visible `x_(k+1)=(1−αc)x_k`.
+Usar el ejemplo cuadrático del Cuaderno 9, con coeficiente `c` —no `a`, para no confundirlo con el parámetro del costo— y mostrar tres trayectorias: paso pequeño, paso cercano al límite estable y paso excesivo. Fórmula visible `x_(k+1)=(1−αc)x_k`.
 
 **Formulación y datos en pantalla**
 

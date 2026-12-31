@@ -12,17 +12,17 @@ El curso dispone de **siete Entregas integradoras calificables**, consolidadas a
 
 | 1 | Vectores, matrices y transformaciones | 1 + 2 |
 
-| 2 | Sistemas iterativos y cadenas de Markov | 4 |
+| 2 | Datos, sistemas lineales y cadenas de Markov | 4 |
 
 | 3 | Funciones de varias variables y geometría de nivel | 3 |
 
-| 4 | Derivadas parciales, Jacobiano, regla de la cadena y Hessiano | 5 + 6 |
+| 4 | Derivadas parciales, diferencial y gradiente | 5 + 6 |
 
-| 5 | Optimización multivariable y método de Newton | 7 + 8 |
+| 5 | Regla de la cadena, optimización multivariable y método de Newton | 7 + 8 |
 
-| 6 | Integrales dobles y cambio de variables | 9 + 10 |
+| 6 | Integrales dobles | 9 + 10 |
 
-| 7 | Integrales triples, Monte Carlo y cuasi-Monte Carlo | 11 |
+| 7 | Integrales triples, cambio de variables y Monte Carlo | 11 |
 
 
 
@@ -34,7 +34,7 @@ Las once fuentes permanecen preservadas en `_archivo/Entregas_version_3_pre_cons
 
 
 
-Cada problema integra cuatro evidencias: desarrollo matemático analítico, razonamiento con hipótesis y contexto, una representación gráfica o tabla pertinente, y comprobación numérica con código ejecutado. La respuesta conecta esos elementos; una cifra, una gráfica o una demostración aislada no basta.
+Las entregas se resuelven en grupos de cuatro personas. Cada una tiene cuatro puntos con su puntaje, que suman 100: tres puntos de problemas, tomados de los temas de los cuadernos correspondientes, y un punto de propuesta en el que se analiza y se modifica un código. Cada respuesta debe tener al menos un argumento geométrico o numérico y uno algebraico o en lenguaje natural, citar por su nombre los teoremas que use y comprobar sus hipótesis. Algunas gráficas se piden como applets de GeoGebra y otras con Python. La entrega solo se acepta como cuaderno de Python en Colab.
 
 ## Archivos activos en orden cronológico
 
@@ -50,7 +50,7 @@ Cada problema integra cuatro evidencias: desarrollo matemático analítico, razo
 
 5. `Entrega_05_optimizacion_newton.ipynb` — optimización y Newton.
 
-6. `Entrega_06_integrales_dobles_cambio_variables.ipynb` — integrales dobles.
+6. `Entrega_06_integrales_dobles.ipynb` — integrales dobles.
 
 7. `Entrega_07_integrales_triples_monte_carlo.ipynb` — integrales triples y Monte Carlo.
 

@@ -2,10 +2,10 @@
 
 ## Materiales primarios
 
-- `03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_01_introduccion_a_las_ecuaciones_diferenciales_ordinarias.ipynb` (problema y′=y², celda `-019`).
-- `03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_02_modelos_de_edo_de_primer_orden_y_problemas_de_valor_inicial.ipynb` (enfriamiento de Newton, celda `-004`; existencia y unicidad, celda `-009`).
-- `03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_03_campos_de_direcciones.ipynb` (campo de direcciones, celda `-007`).
-- Puente: Cuaderno 05 y Cuaderno 06 (sistemas de primer orden).
+- `03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_01_ecuaciones_diferenciales_y_problemas_de_valor_inicial.ipynb` (problema y′=y², sección 6).
+- `03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_01_ecuaciones_diferenciales_y_problemas_de_valor_inicial.ipynb` (enfriamiento de Newton, sección 1).
+- `03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_02_campos_de_direcciones_existencia_y_unicidad.ipynb` (campo de direcciones, sección 1; existencia y unicidad, sección 3).
+- Puente: Cuaderno 5 (sistemas de primer orden).
 - `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_01_EDO_y_metodos_de_orden_superior.ipynb` (paracaidista con apertura: Euler, Heun y RK4, eventos y Richardson; el video no le atribuye actividades concretas).
 - `04_Evaluacion_de_resultados/Evaluaciones/Entrega_01_modelacion_EDO_lineales.ipynb` (T(0)=85 °C, Ta=22 °C, k=0.08 min⁻¹).
 - `02_Recursos_digitales/Simuladores_y_herramientas/simulador_modelos_pvi.html` (modelo de Newton; T0 y Ta entre 5 y 50 °C, k entre 0.05 y 1.5 min⁻¹).

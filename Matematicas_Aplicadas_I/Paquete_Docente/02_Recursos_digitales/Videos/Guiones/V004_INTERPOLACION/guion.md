@@ -4,7 +4,7 @@
 **Unidad:** U1  
 **ID curricular:** `VID-MAI-U1-03`  
 **Resultado de aprendizaje:** RA2  
-**Cuadernos:** Cuaderno 08 — Raíces e interpolación  
+**Cuadernos:** Cuaderno 05 — Raíces de ecuaciones e interpolación  
 **Laboratorio:** Laboratorio 1 — Calibración de un sensor e incertidumbre de medición (contraste: interpolar frente a ajustar)  
 **Entregas:** Entrega 2 — Resolución de raíces e interpolación  
 **Simuladores:** `simulador_interpolacion.html`  
@@ -31,11 +31,11 @@ La tabla no contiene esa respuesta. Podríamos unir los puntos con segmentos rec
 
 **Dirección visual**
 
-Mostrar la tabla académica del Cuaderno 08 como siete puntos aislados, sin curva inicial. Un cursor se detiene en `V=2.5` y deja un hueco entre dos nodos. El rótulo «ejercicio académico» permanece visible.
+Mostrar la tabla académica del Cuaderno 05 como siete puntos aislados, sin curva inicial. Un cursor se detiene en `V=2.5` y deja un hueco entre dos nodos. El rótulo «ejercicio académico» permanece visible.
 
 **Formulación y datos en pantalla**
 
-Tabla del Cuaderno 08: `x=[0,1,2,3,4,5,6]`, `y=[0.2,1.5,3.8,6.3,8.9,11.7,14.8]`; consulta en `2.5`. Rótulo «ejercicio académico».
+Tabla del Cuaderno 05: `x=[0,1,2,3,4,5,6]`, `y=[0.2,1.5,3.8,6.3,8.9,11.7,14.8]`; consulta en `2.5`. Rótulo «ejercicio académico».
 
 **Fidelidad**
 
@@ -127,7 +127,7 @@ Mostrar en una franja inferior el producto nodal `ω(x)=∏(x−x_i)` para nodos
 
 **Fidelidad**
 
-El Cuaderno 08 usa `numpy.polynomial.chebyshev.chebpts2`, que produce nodos Chebyshev-Lobatto. En una malla uniforme de 200001 puntos, para `n=11`, error muestreado: equiespaciados ≈1.91566, Chebyshev-Lobatto ≈0.13220; para `n=21`, equiespaciados ≈59.82231, Chebyshev-Lobatto ≈0.01774. No usar 0.0153 ni 0.109: corresponden a otra implementación/convención o cálculo, no al código exacto del cuaderno. Con N nodos (polinomio de grado ≤N−1) el resto es `f^(N)(ξ)/N! · ∏_{i=1}^{N}(x−x_i)`, con N=11 o 21 en este episodio, bajo las hipótesis de suavidad correspondientes.
+El Cuaderno 05 usa `numpy.polynomial.chebyshev.chebpts2`, que produce nodos Chebyshev-Lobatto. En una malla uniforme de 200001 puntos, para `n=11`, error muestreado: equiespaciados ≈1.91566, Chebyshev-Lobatto ≈0.13220; para `n=21`, equiespaciados ≈59.82231, Chebyshev-Lobatto ≈0.01774. No usar 0.0153 ni 0.109: corresponden a otra implementación/convención o cálculo, no al código exacto del cuaderno. Con N nodos (polinomio de grado ≤N−1) el resto es `f^(N)(ξ)/N! · ∏_{i=1}^{N}(x−x_i)`, con N=11 o 21 en este episodio, bajo las hipótesis de suavidad correspondientes.
 
 ## Escena 6 — Otra estrategia: splines cúbicos
 
@@ -193,7 +193,7 @@ En `x=7.5`: Lagrange ≈20.5696, not-a-knot ≈20.2273, natural ≈19.3221. En `
 
 **Fidelidad**
 
-Con la tabla del Cuaderno 08, en x=7.5: Lagrange≈20.5696, not-a-knot≈20.2273 y natural≈19.3221; en x=−0.5: 0.5571, 0.2291 y −0.3544, respectivamente. Son salidas de modelos extrapolados, no valores conocidos de una función real.
+Con la tabla del Cuaderno 05, en x=7.5: Lagrange≈20.5696, not-a-knot≈20.2273 y natural≈19.3221; en x=−0.5: 0.5571, 0.2291 y −0.3544, respectivamente. Son salidas de modelos extrapolados, no valores conocidos de una función real.
 
 ## Escena 9 — Interpolar no es ajustar
 
@@ -213,7 +213,7 @@ Interpolación: la curva pasa por todos los puntos. Mínimos cuadrados: parámet
 
 **Fidelidad**
 
-La tabla del Cuaderno 08 es un ejercicio matemático; la calibración del Laboratorio 1 es un conjunto sintético con ruido y un dato atípico introducido de forma controlada. No confundir ambos conjuntos ni afirmar que el Laboratorio 1 ejecuta los métodos de interpolación.
+La tabla del Cuaderno 05 es un ejercicio matemático; la calibración del Laboratorio 1 es un conjunto sintético con ruido y un dato atípico introducido de forma controlada. No confundir ambos conjuntos ni afirmar que el Laboratorio 1 ejecuta los métodos de interpolación.
 
 Mínimos cuadrados minimiza `Σ r_i²`; la suma con signo de los residuos no está acotada inferiormente y no sirve como criterio.
 
@@ -241,11 +241,11 @@ No mostrar una «curva verdadera» salvo en el experimento sintético de Runge, 
 
 ### Cierre editorial
 
-Las cifras de Runge son máximos muestreados con la implementación exacta del Cuaderno 08. La tabla de siete datos se identifica como ejercicio académico. El spline principal es `not-a-knot`; el spline natural se presenta únicamente como contraste de condiciones de borde. No usar la diferencia entre interpolantes como error verdadero.
+Las cifras de Runge son máximos muestreados con la implementación exacta del Cuaderno 05. La tabla de siete datos se identifica como ejercicio académico. El spline principal es `not-a-knot`; el spline natural se presenta únicamente como contraste de condiciones de borde. No usar la diferencia entre interpolantes como error verdadero.
 
 ### Ubicación curricular
 
-El episodio pertenece a la Unidad 1, junto al Cuaderno 08. El mapa general de Manim no enumera una entrada explícita de interpolación; se conserva la ubicación del catálogo.
+El episodio pertenece a la Unidad 1, junto al Cuaderno 05. El mapa general de Manim no enumera una entrada explícita de interpolación; se conserva la ubicación del catálogo.
 
 ### Guía de pronunciación
 

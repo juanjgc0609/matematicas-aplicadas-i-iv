@@ -60,7 +60,7 @@ Residuo, resolución con varios términos independientes y lectura de una soluci
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 1. Entrega 1: sistemas lineales, rango y condicionamiento.
+**Trabajo académico.** Cuaderno 1. Entrega 1: sistemas lineales, factorización y condicionamiento.
 :::::
 
 
@@ -91,7 +91,7 @@ Espacios columna, fila y nulo; bases, dimensión y rango-nulidad.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 2. Entrega 2: subespacios, independencia y bases.
+**Trabajo académico.** Cuaderno 2. Entrega 2: subespacios, bases y los cuatro subespacios fundamentales.
 :::::
 
 
@@ -122,7 +122,7 @@ Gram–Schmidt, factorización QR y comprobación de ortogonalidad.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 3. Entrega 3: ortogonalidad, proyecciones y QR.
+**Trabajo académico.** Cuaderno 3. Entrega 3: ortogonalidad, proyecciones y factorización QR.
 :::::
 
 
@@ -215,7 +215,7 @@ Validación, extrapolación y análisis de residuos.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 5. Entrega 4: mínimos cuadrados, ajuste y validación.
+**Trabajo académico.** Cuaderno 5. Entrega 4: mínimos cuadrados, ajuste de datos y validación.
 :::::
 
 
@@ -401,7 +401,7 @@ Gauss–Newton, Levenberg–Marquardt e identificabilidad.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 10. Entrega 6: problemas inversos y ajuste no lineal.
+**Trabajo académico.** Cuaderno 10. Entrega 6: problemas inversos, regularización y ajuste no lineal.
 :::::
 
 
@@ -463,7 +463,7 @@ Flujo, integrales de superficie y teoremas integrales.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 12. Entrega 7: PCA, análisis de datos y cálculo vectorial aplicado; Colab 3 · 10 %.
+**Trabajo académico.** Cuaderno 12. Entrega 7: componentes principales y cálculo vectorial; Colab 3 · 10 %.
 :::::
 
 
@@ -540,11 +540,11 @@ La evaluación conserva la ponderación oficial del syllabus. Las entregas se re
 
 ### Unidad 1. Sistemas lineales, subespacios y ortogonalidad
 
-- Entrega 1. Sistemas lineales, rango y condicionamiento
+- Entrega 1. Sistemas lineales, factorización y condicionamiento
 
-- Entrega 2. Subespacios, independencia y bases
+- Entrega 2. Subespacios, bases y los cuatro subespacios fundamentales
 
-- Entrega 3. Ortogonalidad, proyecciones y QR
+- Entrega 3. Ortogonalidad, proyecciones y factorización QR
 ::::
 
 ::::{div}
@@ -552,7 +552,7 @@ La evaluación conserva la ponderación oficial del syllabus. Las entregas se re
 
 ### Unidad 2. Mínimos cuadrados y análisis espectral
 
-- Entrega 4. Mínimos cuadrados, ajuste y validación
+- Entrega 4. Mínimos cuadrados, ajuste de datos y validación
 
 - Entrega 5. Valores propios, diagonalización y SVD
 ::::
@@ -564,5 +564,5 @@ La evaluación conserva la ponderación oficial del syllabus. Las entregas se re
 
 - Entrega 6. Problemas inversos, regularización y ajuste no lineal
 
-- Entrega 7. PCA, análisis de datos y cálculo vectorial aplicado
+- Entrega 7. Componentes principales y cálculo vectorial
 ::::

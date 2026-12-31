@@ -5,7 +5,7 @@
 - **ID curricular:** `VID-MAIV-U1-01`
 - **Resultado de aprendizaje:** RA1
 - **Bloque conceptual:** EDO como modelos dinámicos y problemas de valor inicial
-- **Cuadernos:** Cuaderno 01 (introducción, problema de valor inicial y explosión de y′=y²); Cuaderno 02 (enfriamiento de Newton, existencia y unicidad); Cuaderno 03 (campos de direcciones); Cuaderno 05 y Cuaderno 06 como puente
+- **Cuadernos:** Cuaderno 1 (modelos de primer orden, enfriamiento de Newton, problema de valor inicial y explosión de y′=y²); Cuaderno 2 (campos de direcciones, existencia y unicidad); Cuaderno 5 como puente hacia los sistemas de primer orden
 - **Laboratorio:** Laboratorio 1 — EDO y métodos numéricos de orden superior
 - **Entregas:** Entrega 1 — EDO lineales de primer orden y modelación
 - **Simuladores:** `simulador_modelos_pvi.html`; `simulador_edo_campos.html`
@@ -23,4 +23,4 @@ Introducir la formulación de EDO y problemas de valor inicial desde una variabl
 
 ## Restricción de alcance
 
-El video prepara el trabajo de los Cuadernos 01 a 03 y de la Entrega 1 y sintetiza un bloque conceptual; no reemplaza cuadernos, entregas ni actividades. No se ha producido voz, animación, animatic ni render.
+El video prepara el trabajo de los Cuadernos 1–2 y de la Entrega 1 y sintetiza un bloque conceptual; no reemplaza cuadernos, entregas ni actividades. No se ha producido voz, animación, animatic ni render.

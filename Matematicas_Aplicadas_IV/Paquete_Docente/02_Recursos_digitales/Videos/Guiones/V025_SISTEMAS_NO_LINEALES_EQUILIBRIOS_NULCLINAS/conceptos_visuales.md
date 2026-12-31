@@ -47,13 +47,13 @@ La visualización debe construir la idea, no decorar la narración. Los siguient
 ## S07 — Local no significa global
 - **Ancla de voz:** La linealización responde cómo se comportan las trayectorias suficientemente cerca de un equilibrio hiperbólico.
 - **Entrada de la acción visual:** «No determina por sí sola»
-- **Idea visual:** Comparar el acercamiento local alrededor del equilibrio con el plano completo. Dibujar una trayectoria cercana y otra que parte lejos; mostrar que la aproximación lineal pierde fidelidad al alejarse. Para los fenómenos globales (separatrices, varios equilibrios) usar como ilustración el modelo de competencia del Cuaderno 14, rotulado «otro sistema». Rótulos «local», «global», «dominio físico» y «supuestos del modelo».
+- **Idea visual:** Comparar el acercamiento local alrededor del equilibrio con el plano completo. Dibujar una trayectoria cercana y otra que parte lejos; mostrar que la aproximación lineal pierde fidelidad al alejarse. Para los fenómenos globales (separatrices, varios equilibrios) usar como ilustración el modelo de competencia del Cuaderno 10, rotulado «otro sistema». Rótulos «local», «global», «dominio físico» y «supuestos del modelo».
 - **Inferencia matemática:** La linealización es una herramienta local; no sustituye el análisis global ni la validación del modelo.
-- **Datos/fórmulas:** Cuaderno 13: teorema de linealización aplicable bajo hipótesis de hiperbolicidad; en Lotka–Volterra el primer cuadrante es invariante.
+- **Datos/fórmulas:** Cuaderno 9: teorema de linealización aplicable bajo hipótesis de hiperbolicidad; en Lotka–Volterra el primer cuadrante es invariante.
 
 ## S08 — Explorar un sistema exige mirar más de una gráfica
-- **Ancla de voz:** En el simulador de sistemas no lineales y en el Cuaderno catorce podrás cambiar condiciones iniciales y parámetros y observar cómo se mueven las nulclinas, los equilibrios y las trayectorias.
+- **Ancla de voz:** En el simulador de sistemas no lineales y en el Cuaderno diez podrás cambiar condiciones iniciales y parámetros y observar cómo se mueven las nulclinas, los equilibrios y las trayectorias.
 - **Entrada de la acción visual:** «El simulador usa otros parámetros»
 - **Idea visual:** Montaje de tres vistas sincronizadas: R(t), F(t), retrato de fase y nulclinas, con captura del simulador de sistemas no lineales (equilibrio de coexistencia en (γ/δ, α/β)=(20,10) con sus valores por defecto). Cambiar un parámetro y mostrar qué cambia y qué permanece. Cierre con la pregunta «¿qué puedes concluir del equilibrio y desde qué región de estados?»
 - **Inferencia matemática:** La exploración útil combina modelo, nulclinas, retrato de fase, condiciones iniciales y límites.
-- **Datos/fórmulas:** RA4; Cuaderno 14; Entrega 4 y Entrega 5; simulador_no_lineal.html (α=1, β=0.1, δ=0.075, γ=1.5; equilibrio (20,10)); simulador_modelos_poblacionales.html.
+- **Datos/fórmulas:** RA4; Cuaderno 10; Entrega 4 y Entrega 5; simulador_no_lineal.html (α=1, β=0.1, δ=0.075, γ=1.5; equilibrio (20,10)); simulador_modelos_poblacionales.html.

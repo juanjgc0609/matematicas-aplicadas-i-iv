@@ -31,7 +31,7 @@ Celdas de código, variables, operaciones y representaciones iniciales en Python
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 1. Cuaderno 2.
+**Trabajo académico.** Cuaderno 1.
 :::::
 
 
@@ -62,7 +62,7 @@ Límites de sucesiones, sumas parciales, series geométricas y criterios de conv
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 3; Entrega 1.
+**Trabajo académico.** Cuaderno 2; Entrega 1.
 :::::
 
 
@@ -93,7 +93,7 @@ Límite de una función y continuidad.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 4. Cuaderno 5.
+**Trabajo académico.** Cuaderno 3.
 :::::
 
 
@@ -124,7 +124,7 @@ Error absoluto y relativo, convergencia, estabilidad y precisión.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 6. Cuaderno 7.
+**Trabajo académico.** Cuaderno 3. Cuaderno 4.
 :::::
 
 
@@ -155,7 +155,7 @@ Secante, Brent e interpolación; síntesis de la Unidad 1.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 8; simulador de raíces. Cuaderno 8; Entrega 2; Jornada 1.
+**Trabajo académico.** Cuaderno 5; simulador de raíces. Cuaderno 5; Entrega 2; Jornada 1.
 :::::
 
 
@@ -186,7 +186,7 @@ Aproximación afín y método de Newton después de definir la derivada.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 9; video Derivadas y tasa de cambio. Cuaderno 10; Entrega 3.
+**Trabajo académico.** Cuaderno 6; video Derivadas y tasa de cambio. Cuaderno 7; Entrega 3.
 :::::
 
 
@@ -217,7 +217,7 @@ Diferencias finitas y estimación de tasas a partir de valores de una función.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 11. Cuaderno 12.
+**Trabajo académico.** Cuaderno 6. Cuaderno 8.
 :::::
 
 
@@ -248,7 +248,7 @@ Extremos locales, puntos críticos y formulación de problemas de optimización.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 12; Entrega 4. Cuaderno 13.
+**Trabajo académico.** Cuaderno 8; Entrega 4. Cuaderno 9.
 :::::
 
 
@@ -279,7 +279,7 @@ Sección áurea, búsqueda acotada y descenso de gradiente en una dimensión.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 13. Cuaderno 14; Entrega 5.
+**Trabajo académico.** Cuaderno 9; Entrega 5.
 :::::
 
 
@@ -310,7 +310,7 @@ Síntesis y evaluación de la Unidad 2.
 :::
 ::::
 
-**Trabajo académico.** Cuadernos 9–14; guía de repaso. Jornada 2.
+**Trabajo académico.** Cuadernos 6–9; guía de repaso. Jornada 2.
 :::::
 
 
@@ -329,7 +329,7 @@ Síntesis y evaluación de la Unidad 2.
 
 **Clase 1**
 
-Acumulación con signo y construcción de la integral definida.
+Acumulación con signo y construcción de la integral definida; particiones y cotas inferiores y superiores.
 :::
 
 :::{div}
@@ -337,11 +337,11 @@ Acumulación con signo y construcción de la integral definida.
 
 **Clase 2**
 
-Particiones, cotas inferiores y superiores; criterio de Darboux.
+Sumas de Riemann con extremos izquierdos, derechos y puntos medios.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 15.
+**Trabajo académico.** Cuaderno 10.
 :::::
 
 
@@ -360,7 +360,7 @@ Particiones, cotas inferiores y superiores; criterio de Darboux.
 
 **Clase 1**
 
-Sumas de Riemann y elección de puntos de muestra.
+Función acumulada, Teorema Fundamental del Cálculo y antiderivadas.
 :::
 
 :::{div}
@@ -368,11 +368,11 @@ Sumas de Riemann y elección de puntos de muestra.
 
 **Clase 2**
 
-Reglas izquierda, derecha y punto medio; interpretación del error.
+Sustitución e integración por partes.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 16; video Integrales y acumulación. Cuaderno 16.
+**Trabajo académico.** Cuaderno 10; video Integrales y acumulación.
 :::::
 
 
@@ -403,7 +403,7 @@ Orden de convergencia y selección de regla según suavidad e información.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 17; simulador de cuadratura. Cuaderno 17; Entrega 6.
+**Trabajo académico.** Cuaderno 11; simulador de cuadratura. Cuaderno 11; Entrega 6.
 :::::
 
 
@@ -434,7 +434,7 @@ Romberg, cuadratura adaptativa y comparación de costo y precisión.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 18.
+**Trabajo académico.** Cuaderno 11.
 :::::
 
 
@@ -453,7 +453,7 @@ Romberg, cuadratura adaptativa y comparación de costo y precisión.
 
 **Clase 1**
 
-Función acumulada, Teorema Fundamental del Cálculo y antiderivadas.
+Ecuaciones separables y problemas de valor inicial.
 :::
 
 :::{div}
@@ -461,11 +461,11 @@ Función acumulada, Teorema Fundamental del Cálculo y antiderivadas.
 
 **Clase 2**
 
-Ecuaciones separables, calibración y validación de un modelo.
+Método de Euler: orden, tamaño de paso y estabilidad.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 19. Cuaderno 20; simulador de EDO.
+**Trabajo académico.** Cuaderno 12; simulador de EDO.
 :::::
 
 
@@ -484,7 +484,7 @@ Ecuaciones separables, calibración y validación de un modelo.
 
 **Clase 1**
 
-Método de Euler, tamaño de paso e interpretación de la trayectoria.
+Calibración de un modelo con datos de ajuste y de validación.
 :::
 
 :::{div}
@@ -496,7 +496,7 @@ Síntesis y evaluación de la Unidad 3.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 20; Entrega 7. Jornada 3.
+**Trabajo académico.** Cuaderno 12; Entrega 7. Jornada 3.
 :::::
 
 
@@ -509,7 +509,7 @@ Síntesis y evaluación de la Unidad 3.
 
 **Semanas.** 1–5
 
-**Cuadernos.** 1–8
+**Cuadernos.** 1–5
 
 **Núcleo temático.** Fundamentos, sucesiones, funciones, límites, error, búsqueda de raíces e interpolación.
 ::::
@@ -521,7 +521,7 @@ Síntesis y evaluación de la Unidad 3.
 
 **Semanas.** 6–10
 
-**Cuadernos.** 9–14
+**Cuadernos.** 6–9
 
 **Núcleo temático.** Derivadas, aproximación local, Newton, diferenciación numérica y optimización.
 ::::
@@ -533,9 +533,9 @@ Síntesis y evaluación de la Unidad 3.
 
 **Semanas.** 11–16
 
-**Cuadernos.** 15–20
+**Cuadernos.** 10–12
 
-**Núcleo temático.** Integral definida, sumas de Riemann, cuadratura, Teorema Fundamental del Cálculo y EDO.
+**Núcleo temático.** Integral definida, sumas de Riemann, Teorema Fundamental del Cálculo, cuadratura, EDO separables, método de Euler y calibración.
 ::::
 
 
@@ -580,9 +580,9 @@ Las integrales se estudian en la Unidad 3 de Matemáticas Aplicadas I, de acuerd
 
 ### Unidad 1. Fundamentos, error, raíces e interpolación
 
-- Entrega 1. Sucesiones, series y convergencia de aproximaciones
+- Entrega 1. Sucesiones, series y convergencia
 
-- Entrega 2. Resolución de raíces e interpolación
+- Entrega 2. Funciones, error numérico, raíces e interpolación
 ::::
 
 ::::{div}
@@ -590,11 +590,11 @@ Las integrales se estudian en la Unidad 3 de Matemáticas Aplicadas I, de acuerd
 
 ### Unidad 2. Derivadas, aproximación y optimización
 
-- Entrega 3. Aproximaciones, sucesiones y raíces
+- Entrega 3. La derivada, la aproximación local y el método de Newton
 
-- Entrega 4. Diferenciación numérica y optimización en una variable
+- Entrega 4. Diferenciación numérica
 
-- Entrega 5. Derivadas, aproximación y optimización
+- Entrega 5. Optimización en una variable
 ::::
 
 ::::{div}
@@ -602,7 +602,7 @@ Las integrales se estudian en la Unidad 3 de Matemáticas Aplicadas I, de acuerd
 
 ### Unidad 3. Integración, cuadratura y modelos diferenciales
 
-- Entrega 6. Cuadratura, calibración y problemas de valor inicial
+- Entrega 6. La integral definida y la cuadratura numérica
 
-- Entrega 7. Integración y modelos con condición inicial
+- Entrega 7. Ecuaciones diferenciales separables, Euler y calibración
 ::::

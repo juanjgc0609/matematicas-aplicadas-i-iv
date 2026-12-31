@@ -5,7 +5,7 @@
 - **ID curricular:** `VID-MAIV-U3-03`
 - **Resultado de aprendizaje:** RA6
 - **Bloque conceptual:** Calibración de modelos dinámicos: parámetros, sensibilidad y validación
-- **Cuadernos:** Cuaderno 16 (calibración de dos compartimentos, Jacobiano de residuos, identificabilidad, incertidumbre y validación)
+- **Cuadernos:** Cuaderno 12 (calibración de dos compartimentos, Jacobiano de residuos, identificabilidad, incertidumbre y validación)
 - **Laboratorio:** Laboratorio 3 — Equilibrios no lineales y calibración
 - **Entregas:** Entrega 7 — Calibración, validación e identificabilidad dinámica; proyecto integrado del curso
 - **Simuladores:** `simulador_calibracion_dinamica.html`
@@ -23,4 +23,4 @@ Construir la calibración dinámica como problema inverso y explicar residuos, m
 
 ## Restricción de alcance
 
-El video prepara el trabajo del Cuaderno 16 y de la Entrega 7 y sintetiza un bloque conceptual; no reemplaza cuadernos, entregas ni actividades. No se ha producido voz, animación, animatic ni render.
+El video prepara el trabajo del Cuaderno 12 y de la Entrega 7 y sintetiza un bloque conceptual; no reemplaza cuadernos, entregas ni actividades. No se ha producido voz, animación, animatic ni render.

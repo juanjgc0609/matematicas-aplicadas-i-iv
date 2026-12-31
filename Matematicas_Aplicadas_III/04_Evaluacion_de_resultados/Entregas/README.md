@@ -5,12 +5,24 @@ Las siete guías de trabajo son partes de los **tres Cuadernos Colab evaluados p
 | Cuaderno Colab oficial | Guías de trabajo | Resultado evaluado | Peso |
 |---|---|---|---:|
 | Colab 1 | Entregas 1, 2 y 3 | Sistemas lineales, subespacios y ortogonalidad | 10 % |
-| Colab 2 | Entregas 4, 5 y 6 | Mínimos cuadrados, ajuste, valores propios y SVD | 10 % |
-| Colab 3 | Entrega 7 y actividades computacionales de la Unidad 3 | Problemas inversos, regularización, optimización y análisis de datos | 10 % |
+| Colab 2 | Entregas 4 y 5 | Mínimos cuadrados, ajuste, valores propios y SVD | 10 % |
+| Colab 3 | Entregas 6 y 7 | Problemas inversos, ajuste no lineal, componentes principales y cálculo vectorial | 10 % |
 
 Las entregas conservan su numeración para que el trabajo siga el orden de los cuadernos. El calendario las integra en tres calificaciones, según las categorías del syllabus. Las tres Jornadas de Solución de Problemas suman el 60 % (20 % cada una) y el proyecto integrador aporta el 10 %.
 
-Las tareas combinan, según el problema, formulación y resolución analítica, justificación del método, visualización, implementación reproducible e interpretación de error y límites. Las actividades de cálculo vectorial aplicado se trabajan en el Cuaderno 12 y se integran al Colab 3; no son contenido opcional.
+Las entregas se resuelven en grupos de cuatro personas. Cada una tiene cuatro puntos con su puntaje, que suman 100: tres puntos de problemas, tomados de los temas de los cuadernos correspondientes, y un punto de propuesta en el que se analiza y se modifica un código. Cada respuesta debe tener al menos un argumento geométrico o numérico y uno algebraico o en lenguaje natural, citar por su nombre los teoremas que use y comprobar sus hipótesis. Algunas gráficas se piden como applets de GeoGebra y otras con Python. La entrega solo se acepta como cuaderno de Python en Colab.
+
+## Temas
+
+| Entrega | Cuadernos | Tema |
+|---|---|---|
+| 1 | 1 | Sistemas lineales, factorización y condicionamiento |
+| 2 | 2 | Subespacios, bases y los cuatro subespacios fundamentales |
+| 3 | 3 | Ortogonalidad, proyecciones y factorización QR |
+| 4 | 4 y 5 | Mínimos cuadrados, ajuste de datos y validación |
+| 5 | 6, 7 y 8 | Valores propios, diagonalización y SVD |
+| 6 | 9 y 10 | Problemas inversos, regularización y ajuste no lineal |
+| 7 | 11 y 12 | Componentes principales y cálculo vectorial |
 
 ## Criterio de aplicación
 

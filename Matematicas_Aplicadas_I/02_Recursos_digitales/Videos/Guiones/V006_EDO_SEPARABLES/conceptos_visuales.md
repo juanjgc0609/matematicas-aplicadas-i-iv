@@ -24,7 +24,7 @@ La primera escena hace una predicción absurda al prolongar linealmente la pendi
 - El Euler explícito es de orden global uno.
 - La conexión con V001 solo aplica directamente al caso `y'=v(t)`; en enfriamiento la pendiente depende de T.
 - El modelo es concentrado (un solo valor de temperatura); no mostrar gradientes espaciales.
-- Cuaderno 20: datos sintéticos; no presentarlo como validación experimental.
+- Cuaderno 12: datos sintéticos; no presentarlo como validación experimental.
 
 ## Tecnología
 

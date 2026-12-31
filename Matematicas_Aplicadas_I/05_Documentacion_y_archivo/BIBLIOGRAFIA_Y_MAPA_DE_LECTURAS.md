@@ -12,6 +12,8 @@ Nocedal, J., & Wright, S. J. (2006). *Numerical optimization* (2nd ed.). Springe
 
 Sloughter, D. (2020). *Calculus from approximation to theory*. American Mathematical Society.
 
+Strang, G. (2017). *Calculus* (3rd ed.). Wellesley-Cambridge Press. Edición abierta en MIT OpenCourseWare.
+
 Trefethen, L. N. (2019). *Approximation theory and approximation practice: Extended edition*. Society for Industrial and Applied Mathematics. https://doi.org/10.1137/1.9781611975949
 
 Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerical analysis, Spring 2012* [Course materials]. MIT OpenCourseWare. https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/
@@ -21,203 +23,122 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 ::::{div}
 :class: academic-card
 
-**Cuaderno 1. Celdas de texto y Markdown**
+**Cuaderno 1. El cuaderno de trabajo: Markdown, LaTeX y Python**
 
-**Tema.** Entorno computacional, Markdown y notebooks
+**Lectura principal.** Project Jupyter. *Jupyter Notebook Documentation*, secciones «Notebook documents» y «User interface components». https://jupyter-notebook.readthedocs.io/
 
-**Lectura sugerida.** Documentación de Jupyter y Google Colab.
+**Complemento.** Python Software Foundation. *The Python Tutorial*, capítulos 3 y 4. https://docs.python.org/3/tutorial/ Harris, C. R. *et al.* (2020). Array programming with NumPy. *Nature*, 585, 357–362.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 2. Celdas de código y primeros pasos con Python**
+**Cuaderno 2. Sucesiones, series y convergencia**
 
-**Tema.** Python y primeras representaciones
+**Lectura principal.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA, capítulo 1.
 
-**Lectura sugerida.** Tutorial oficial de Python; guías de NumPy y Matplotlib.
+**Complemento.** Strang, G. (2017). *Calculus* (3.ª ed.). Wellesley-Cambridge Press, capítulo 10. Salgado, A. J. y Wise, S. M. (2022). *Classical Numerical Analysis*. Cambridge University Press, apéndice B.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 3. Sucesiones y límites de sucesiones**
+**Cuaderno 3. Funciones, límites y continuidad**
 
-**Tema.** Sucesiones, límites y series
+**Lectura principal.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA, capítulos 2 y 3.
 
-**Lectura sugerida.** Sloughter, cap. 1; Heath, cap. 1; MIT OpenCourseWare 18.330, conferencias sobre sucesiones y series.
+**Complemento.** Strang, G. (2017). *Calculus* (3.ª ed.). Wellesley-Cambridge Press, capítulos 1 y 2. Burden, R. L., Faires, J. D. y Burden, A. M. (2016). *Numerical Analysis* (10.ª ed.). Cengage, sección 1.1.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 4. Funciones**
+**Cuaderno 4. Error, convergencia y estabilidad**
 
-**Tema.** Funciones, dominio y transformaciones
+**Lectura principal.** Higham, N. J. (2002). *Accuracy and Stability of Numerical Algorithms* (2.ª ed.). SIAM, capítulos 1 y 2.
 
-**Lectura sugerida.** Sloughter, cap. 2.
+**Complemento.** Burden, R. L., Faires, J. D. y Burden, A. M. (2016). *Numerical Analysis* (10.ª ed.). Cengage, sección 1.2. Goldberg, D. (1991). What every computer scientist should know about floating-point arithmetic. *ACM Computing Surveys*, 23(1), 5–48.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 5. Límites y continuidad de funciones**
+**Cuaderno 5. Raíces de ecuaciones e interpolación**
 
-**Tema.** Límites, continuidad y valor intermedio
+**Lectura principal.** Burden, R. L., Faires, J. D. y Burden, A. M. (2016). *Numerical Analysis* (10.ª ed.). Cengage, secciones 2.1 a 2.3 y 3.1 a 3.5.
 
-**Lectura sugerida.** Sloughter, cap. 2; Burden et al., cap. 2, §§2.1–2.4.
+**Complemento.** Trefethen, L. N. (2019). *Approximation Theory and Approximation Practice* (ed. ampliada). SIAM, capítulos 5 y 13. Brent, R. P. (1973). *Algorithms for Minimization without Derivatives*. Prentice-Hall, capítulo 4.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 6. Teoremas sobre límites**
+**Cuaderno 6. La derivada**
 
-**Tema.** Propiedades de los límites
+**Lectura principal.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA, capítulo 4.
 
-**Lectura sugerida.** Sloughter, cap. 2.
+**Complemento.** Strang, G. (2017). *Calculus* (3.ª ed.). Wellesley-Cambridge Press, capítulos 2 a 4.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 7. Error, convergencia y estabilidad numérica**
+**Cuaderno 7. Aproximación local, polinomios de Taylor y método de Newton**
 
-**Tema.** Error, convergencia y estabilidad
+**Lectura principal.** Burden, R. L., Faires, J. D. y Burden, A. M. (2016). *Numerical Analysis* (10.ª ed.). Cengage, secciones 1.1 y 2.3 a 2.4.
 
-**Lectura sugerida.** Heath, cap. 1, §§1.2.1–1.2.7; Burden et al., cap. 1.
+**Complemento.** Süli, E. y Mayers, D. (2003). *An Introduction to Numerical Analysis*. Cambridge University Press, capítulo 1. Strang, G. (2017). *Calculus* (3.ª ed.). Wellesley-Cambridge Press, capítulos 3 y 10.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 8. Búsqueda de raíces e interpolación**
+**Cuaderno 8. Diferenciación numérica**
 
-**Tema.** Búsqueda de raíces e interpolación
+**Lectura principal.** Burden, R. L., Faires, J. D. y Burden, A. M. (2016). *Numerical Analysis* (10.ª ed.). Cengage, secciones 4.1 y 4.2.
 
-**Lectura sugerida.** Burden et al., caps. 2–3; Heath, caps. 5 y 7; Trefethen, caps. 2–3 y 5.
+**Complemento.** Sauer, T. (2018). *Numerical Analysis* (3.ª ed.). Pearson, sección 5.1. Griewank, A. y Walther, A. (2008). *Evaluating Derivatives* (2.ª ed.). SIAM, capítulo 1.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 9. La derivada**
+**Cuaderno 9. Optimización en una variable**
 
-**Tema.** Derivada y tasa instantánea de cambio
+**Lectura principal.** Strang, G. (2017). *Calculus* (3.ª ed.). Wellesley-Cambridge Press, capítulo 3.
 
-**Lectura sugerida.** Sloughter, cap. 3.
+**Complemento.** Nocedal, J. y Wright, S. J. (2006). *Numerical Optimization* (2.ª ed.). Springer, capítulos 2 y 3. Brent, R. P. (1973). *Algorithms for Minimization without Derivatives*. Prentice-Hall, capítulo 5.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 10. Aproximaciones de primer orden y método de Newton**
+**Cuaderno 10. La integral definida y el teorema fundamental del cálculo**
 
-**Tema.** Aproximación afín y método de Newton
+**Lectura principal.** Sloughter, D. (2020). *Calculus from Approximation to Theory*. AMS/MAA, capítulos 5 y 6.
 
-**Lectura sugerida.** Sloughter, cap. 3; Burden et al., cap. 2, §§2.2–2.5; Heath, cap. 5.
+**Complemento.** Strang, G. (2017). *Calculus* (3.ª ed.). Wellesley-Cambridge Press, capítulo 5.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 11. Derivación implícita**
+**Cuaderno 11. Cuadratura numérica**
 
-**Tema.** Derivación implícita
+**Lectura principal.** Burden, R. L., Faires, J. D. y Burden, A. M. (2016). *Numerical Analysis* (10.ª ed.). Cengage, secciones 4.3 a 4.7.
 
-**Lectura sugerida.** Sloughter, cap. 3.
+**Complemento.** Davis, P. J. y Rabinowitz, P. (1984). *Methods of Numerical Integration* (2.ª ed.). Academic Press, capítulos 2 y 6. Trefethen, L. N. y Weideman, J. A. C. (2014). The exponentially convergent trapezoidal rule. *SIAM Review*, 56(3), 385–458.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 12. Diferenciación numérica y extrapolación de Richardson**
+**Cuaderno 12. Ecuaciones diferenciales separables, método de Euler y calibración**
 
-**Tema.** Diferenciación numérica y Richardson
+**Lectura principal.** Boyce, W. E., DiPrima, R. C. y Meade, D. B. (2017). *Elementary Differential Equations and Boundary Value Problems* (11.ª ed.). Wiley, secciones 2.1 a 2.3, 2.5 y 2.7.
 
-**Lectura sugerida.** Burden et al., cap. 4, §§4.1–4.2; Heath, cap. 8, §§8.6–8.7.
+**Complemento.** Strogatz, S. H. (2015). *Nonlinear Dynamics and Chaos* (2.ª ed.). Westview Press, capítulo 2. Süli, E. y Mayers, D. (2003). *An Introduction to Numerical Analysis*. Cambridge University Press, sección 12.2.
 ::::
-
-::::{div}
-:class: academic-card
-
-**Cuaderno 13. Optimización**
-
-**Tema.** Optimización en una variable
-
-**Lectura sugerida.** Sloughter, cap. 3; Heath, cap. 6.
-::::
-
-::::{div}
-:class: academic-card
-
-**Cuaderno 14. Optimización numérica en una variable**
-
-**Tema.** Optimización numérica unidimensional
-
-**Lectura sugerida.** Heath, cap. 6; Burden et al., capítulos sobre optimización numérica.
-::::
-
-::::{div}
-:class: academic-card
-
-**Cuaderno 15. La integral definida**
-
-**Tema.** Integral definida y cotas de Darboux
-
-**Lectura sugerida.** Sloughter, cap. 4.
-::::
-
-::::{div}
-:class: academic-card
-
-**Cuaderno 16. Sumas de Riemann**
-
-**Tema.** Sumas de Riemann
-
-**Lectura sugerida.** Sloughter, cap. 4; MIT OpenCourseWare 18.330, conferencia sobre integrales como sumas.
-::::
-
-::::{div}
-:class: academic-card
-
-**Cuaderno 17. Aproximación numérica de integrales**
-
-**Tema.** Reglas de rectángulo, punto medio, trapecio y Simpson
-
-**Lectura sugerida.** Burden et al., cap. 4; Heath, cap. 8, §§8.3.1–8.3.6.
-::::
-
-::::{div}
-:class: academic-card
-
-**Cuaderno 18. Cuadratura gaussiana, Romberg y métodos adaptativos**
-
-**Tema.** Gauss–Legendre, Romberg y cuadratura adaptativa
-
-**Lectura sugerida.** Heath, cap. 8, §§8.3.1–8.3.6; Burden et al., cap. 4.
-::::
-
-::::{div}
-:class: academic-card
-
-**Cuaderno 19. Teorema fundamental del cálculo**
-
-**Tema.** Teorema Fundamental del Cálculo y acumulación
-
-**Lectura sugerida.** Sloughter, cap. 4.
-::::
-
-::::{div}
-:class: academic-card
-
-**Cuaderno 20. Calibración de modelos y ecuaciones diferenciales separables**
-
-**Tema.** Ecuaciones separables, calibración y Euler
-
-**Lectura sugerida.** Boyce et al., cap. 2, §§2.2–2.3 y §2.7; Heath, cap. 9, §9.3.
-::::
-
 
 ## Lecturas por entrega y laboratorio
 

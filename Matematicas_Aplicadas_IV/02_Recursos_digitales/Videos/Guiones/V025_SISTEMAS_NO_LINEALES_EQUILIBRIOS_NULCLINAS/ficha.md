@@ -5,7 +5,7 @@
 - **ID curricular:** `VID-MAIV-U3-01`
 - **Resultado de aprendizaje:** RA4
 - **Bloque conceptual:** Sistemas no lineales: equilibrios, nulclinas y estabilidad local
-- **Cuadernos:** Cuaderno 12 (sistemas autónomos y péndulo); Cuaderno 13 (Jacobiana y linealización); Cuaderno 14 (Lotka–Volterra y competencia)
+- **Cuadernos:** Cuaderno 9 (sistemas autónomos, péndulo, jacobiana y linealización); Cuaderno 10 (Lotka–Volterra y competencia)
 - **Laboratorio:** Laboratorio 3 — Equilibrios no lineales y calibración
 - **Entregas:** Entrega 4 — Retratos de fase, Euler vectorial y eventos (depredador–presa con Jacobiana); Entrega 5 — Sistemas no lineales, poblaciones y energía (equilibrios y linealización del péndulo)
 - **Simuladores:** `simulador_no_lineal.html`; `simulador_modelos_poblacionales.html`
@@ -23,4 +23,4 @@ Explicar sistemas autónomos no lineales en el plano, campos vectoriales, equili
 
 ## Restricción de alcance
 
-El video prepara el trabajo de los Cuadernos 12 a 14 y de las Entregas 4 y 5 y sintetiza un bloque conceptual; no reemplaza cuadernos, entregas ni actividades. No se ha producido voz, animación, animatic ni render.
+El video prepara el trabajo de los Cuadernos 9–10 y de las Entregas 4 y 5 y sintetiza un bloque conceptual; no reemplaza cuadernos, entregas ni actividades. No se ha producido voz, animación, animatic ni render.

@@ -26,14 +26,14 @@ La visualización debe construir la idea, no decorar la narración. Los siguient
 ## S04 — LaSalle examina el conjunto donde la energía deja de bajar
 - **Ancla de voz:** El principio de invariancia de LaSalle permite avanzar cuando la derivada es solo semidefinida.
 - **Entrada de la acción visual:** «Se identifica el conjunto donde la»
-- **Idea visual:** Mostrar V̇=−c v² en el oscilador x′=v, v′=−x−cv (c=0.4, como en el Cuaderno 15). Resaltar la recta v=0; una partícula que está allí con x≠0 sale de la recta porque v′=−x. La mayor parte invariante queda solo en (0,0). Señalar que los conjuntos de nivel de V son círculos acotados. No aplicar sin comentario el mismo argumento al péndulo completo con múltiples equilibrios.
+- **Idea visual:** Mostrar V̇=−c v² en el oscilador x′=v, v′=−x−cv (c=0.4, como en el Cuaderno 11). Resaltar la recta v=0; una partícula que está allí con x≠0 sale de la recta porque v′=−x. La mayor parte invariante queda solo en (0,0). Señalar que los conjuntos de nivel de V son círculos acotados. No aplicar sin comentario el mismo argumento al péndulo completo con múltiples equilibrios.
 - **Inferencia matemática:** Si las trayectorias permanecen en un compacto positivamente invariante (por ejemplo, un conjunto de nivel acotado de V), LaSalle permite inferir convergencia al mayor conjunto invariante contenido en {V̇=0}.
 - **Datos/fórmulas:** V=½(x²+v²), V̇=−c v²; conjunto invariante máximo en {V̇=0}: (0,0) para c>0; conjuntos de nivel de V acotados.
 
 ## S05 — Conservar energía no es lo mismo que calcularla sin error
 - **Ancla de voz:** En un sistema conservativo, la energía exacta permanece constante.
 - **Entrada de la acción visual:** «la energía de erre ka cuatro»
-- **Idea visual:** Reproducir la comparación del Cuaderno 15 para x′=v, v′=−x, con h=0.5 y T=1000 (2000 pasos). Graficar E−E0 y el retrato de fase para RK4 y Störmer–Verlet. RK4 desciende de forma monótona hasta ≈−0.17; Verlet oscila entre −0.031 y 0. No decir que Verlet conserva exactamente la energía. Inserto final: con h=0.1 y T=200 el error de RK4 (1.4e−5) es menor que el de Verlet (1.25e−3).
+- **Idea visual:** Reproducir la comparación del Cuaderno 11 para x′=v, v′=−x, con h=0.5 y T=1000 (2000 pasos). Graficar E−E0 y el retrato de fase para RK4 y Störmer–Verlet. RK4 desciende de forma monótona hasta ≈−0.17; Verlet oscila entre −0.031 y 0. No decir que Verlet conserva exactamente la energía. Inserto final: con h=0.1 y T=200 el error de RK4 (1.4e−5) es menor que el de Verlet (1.25e−3).
 - **Inferencia matemática:** Los integradores geométricos pueden preservar cualitativamente mejor la dinámica a largo plazo sin conservar exactamente la energía.
 - **Datos/fórmulas:** Oscilador x′=v, v′=−x; h=0.5; T=1000; E=½(x²+v²), E0=0.5; RK4: E−E0≈−0.17 (deriva monótona); Verlet: |E−E0|≤0.031 (acotado, ≈h²/8). Con h=0.1, T=200: RK4 1.4e−5, Verlet 1.25e−3.
 
@@ -63,4 +63,4 @@ La visualización debe construir la idea, no decorar la narración. Los siguient
 - **Entrada de la acción visual:** «Pero cada herramienta tiene condiciones»
 - **Idea visual:** Montaje con tres capas: retrato de fase, espectro local y función de Lyapunov. Colocar debajo «observación numérica», «criterio local», «argumento de estabilidad». Cerrar con una pregunta que obligue a identificar qué hipótesis falta.
 - **Inferencia matemática:** La conclusión de estabilidad debe indicar si es local o global, estable o asintótica y bajo qué hipótesis.
-- **Datos/fórmulas:** RA5; Cuaderno 15; Entrega 5; Entrega 6; simulador_lyapunov_bifurcaciones.html.
+- **Datos/fórmulas:** RA5; Cuaderno 11; Entrega 5; Entrega 6; simulador_lyapunov_bifurcaciones.html.

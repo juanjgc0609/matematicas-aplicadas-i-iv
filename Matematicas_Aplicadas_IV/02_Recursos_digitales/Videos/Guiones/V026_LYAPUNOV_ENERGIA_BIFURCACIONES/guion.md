@@ -4,7 +4,7 @@
 **Unidad:** U3  
 **ID curricular:** `VID-MAIV-U3-02`  
 **Resultado de aprendizaje:** RA5  
-**Cuadernos:** Cuaderno 15 (oscilador amortiguado, Lyapunov, LaSalle y Störmer–Verlet; SINDy como extensión); Cuaderno 12 y Cuaderno 13 (péndulo amortiguado)  
+**Cuadernos:** Cuaderno 11 (energía, Lyapunov, LaSalle, Störmer–Verlet, bifurcaciones y SINDy); Cuaderno 9 (péndulo amortiguado)  
 **Laboratorio:** Laboratorio 3 — Equilibrios no lineales y calibración  
 **Entregas:** Entrega 5 — Sistemas no lineales, poblaciones y energía (energía del péndulo); Entrega 6 — Lyapunov, bifurcaciones y rigidez (bifurcación de horquilla x′=μx−x³)  
 **Simuladores:** `simulador_lyapunov_bifurcaciones.html`; `simulador_linealizacion.html`  
@@ -41,7 +41,7 @@ Una función energía puede revelar conservación o disipación a lo largo de la
 
 **Fidelidad**
 
-El péndulo y los valores c=0 y c=0.25 son los de la Entrega 5; el Cuaderno 15 desarrolla el oscilador lineal, no el péndulo. simulador_linealizacion.html permite variar c entre 0 y 0.8.
+El péndulo y los valores c=0 y c=0.25 son los de la Entrega 5; el Cuaderno 11 desarrolla también su energía y la del oscilador lineal. simulador_linealizacion.html permite variar c entre 0 y 0.8.
 
 ## Escena 2 — La derivada de la energía muestra el mecanismo
 
@@ -85,7 +85,7 @@ V definida positiva y V̇≤0 dan estabilidad; para convergencia asintótica se 
 
 **Fidelidad**
 
-Enunciado del teorema directo de Lyapunov tal como en el Cuaderno 15 (celda -004), con V de clase C¹ en un entorno del equilibrio. La conclusión es local.
+Enunciado del teorema directo de Lyapunov tal como en el Cuaderno 11 (sección 2), con V de clase C¹ en un entorno del equilibrio. La conclusión es local.
 
 ## Escena 4 — LaSalle examina el conjunto donde la energía deja de bajar
 
@@ -95,7 +95,7 @@ El principio de invariancia de LaSalle permite avanzar cuando la derivada es sol
 
 **Dirección visual**
 
-Mostrar V̇=−c v² en el oscilador x′=v, v′=−x−cv (c=0.4, como en el Cuaderno 15). Resaltar la recta v=0; una partícula que está allí con x≠0 sale de la recta porque v′=−x. La mayor parte invariante queda solo en (0,0). Señalar que los conjuntos de nivel de V son círculos acotados. No aplicar sin comentario el mismo argumento al péndulo completo con múltiples equilibrios.
+Mostrar V̇=−c v² en el oscilador x′=v, v′=−x−cv (c=0.4, como en el Cuaderno 11). Resaltar la recta v=0; una partícula que está allí con x≠0 sale de la recta porque v′=−x. La mayor parte invariante queda solo en (0,0). Señalar que los conjuntos de nivel de V son círculos acotados. No aplicar sin comentario el mismo argumento al péndulo completo con múltiples equilibrios.
 
 **Formulación y datos en pantalla**
 
@@ -107,7 +107,7 @@ Si las trayectorias permanecen en un compacto positivamente invariante (por ejem
 
 **Fidelidad**
 
-El oscilador del Cuaderno 15 es x′=v, v′=−ω²x−cv; aquí ω=1. Se anuncia el cambio de modelo respecto del péndulo. LaSalle requiere un conjunto compacto positivamente invariante.
+El oscilador del Cuaderno 11 es x′=v, v′=−x−cv. Se anuncia el cambio de modelo respecto del péndulo. LaSalle requiere un conjunto compacto positivamente invariante.
 
 ## Escena 5 — Conservar energía no es lo mismo que calcularla sin error
 
@@ -117,7 +117,7 @@ En un sistema conservativo, la energía exacta permanece constante. Un integrado
 
 **Dirección visual**
 
-Reproducir la comparación del Cuaderno 15 para x′=v, v′=−x, con h=0.5 y T=1000 (2000 pasos). Graficar E−E0 y el retrato de fase para RK4 y Störmer–Verlet. RK4 desciende de forma monótona hasta ≈−0.17; Verlet oscila entre −0.031 y 0. No decir que Verlet conserva exactamente la energía. Inserto final: con h=0.1 y T=200 el error de RK4 (1.4e−5) es menor que el de Verlet (1.25e−3).
+Reproducir la comparación del Cuaderno 11 para x′=v, v′=−x, con h=0.5 y T=1000 (2000 pasos). Graficar E−E0 y el retrato de fase para RK4 y Störmer–Verlet. RK4 desciende de forma monótona hasta ≈−0.17; Verlet oscila entre −0.031 y 0. No decir que Verlet conserva exactamente la energía. Inserto final: con h=0.1 y T=200 el error de RK4 (1.4e−5) es menor que el de Verlet (1.25e−3).
 
 **Formulación y datos en pantalla**
 
@@ -129,7 +129,7 @@ Los integradores geométricos pueden preservar cualitativamente mejor la dinámi
 
 **Fidelidad**
 
-Cifras de la celda -010 del Cuaderno 15, reejecutado con SciPy 1.18.1 y NumPy 2.5.3. Con pasos pequeños y horizontes cortos RK4 tiene menor error de energía; la ventaja de Verlet aparece con h=0.5 y T=1000.
+Cifras de la sección 3 del Cuaderno 11, reejecutado con SciPy 1.18.1 y NumPy 2.5.3. Con pasos pequeños y horizontes cortos RK4 tiene menor error de energía; la ventaja de Verlet aparece con h=0.5 y T=1000.
 
 ## Escena 6 — Dos equilibrios se cruzan y cambian su estabilidad
 
@@ -209,7 +209,7 @@ Montaje con tres capas: retrato de fase, espectro local y función de Lyapunov. 
 
 **Formulación y datos en pantalla**
 
-`RA5; Cuaderno 15; Entrega 5; Entrega 6; simulador_lyapunov_bifurcaciones.html.`
+`RA5; Cuaderno 11; Entrega 5; Entrega 6; simulador_lyapunov_bifurcaciones.html.`
 
 **Qué debe comprenderse**
 
@@ -223,11 +223,11 @@ El Laboratorio 3 no trata Lyapunov ni bifurcaciones; el cierre remite a la Entre
 
 ### Alcance de esta versión
 
-Guion de narración para revisión editorial. La comparación de energía usa h=0.5 y T=1000, valores con los que la celda -010 del Cuaderno 15 muestra la deriva de RK4 frente al error acotado de Störmer–Verlet. La bifurcación transcrítica se desarrolla como ejemplo del video; la Entrega 6 del estudiante trabaja la bifurcación de horquilla, que el video presenta como segundo modelo.
+Guion de narración para revisión editorial. La comparación de energía usa h=0.5 y T=1000, valores con los que la sección 3 del Cuaderno 11 muestra la deriva de RK4 frente al error acotado de Störmer–Verlet. La bifurcación transcrítica se desarrolla como ejemplo del video; la Entrega 6 del estudiante trabaja la bifurcación de horquilla, que el video presenta como segundo modelo.
 
 ### Materiales y simuladores
 
-El Laboratorio 3 no trata Lyapunov ni bifurcaciones; el cierre remite a la Entrega 6. El péndulo amortiguado procede de la Entrega 5 y de los Cuadernos 12 y 13; `simulador_linealizacion.html` lo reproduce con c entre 0 y 0.8. `simulador_lyapunov_bifurcaciones.html` implementa x′=μx−x³ y rotula el potencial como V; en el video se llama W para no confundirlo con la función V de la transcrítica.
+El Laboratorio 3 no trata Lyapunov ni bifurcaciones; el cierre remite a la Entrega 6. El péndulo amortiguado procede de la Entrega 5 y del Cuaderno 9; `simulador_linealizacion.html` lo reproduce con c entre 0 y 0.8. `simulador_lyapunov_bifurcaciones.html` implementa x′=μx−x³ y rotula el potencial como V; en el video se llama W para no confundirlo con la función V de la transcrítica.
 
 ### Notas de locución
 

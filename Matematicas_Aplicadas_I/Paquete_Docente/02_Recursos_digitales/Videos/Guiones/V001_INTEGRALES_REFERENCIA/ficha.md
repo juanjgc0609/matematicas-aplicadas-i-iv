@@ -1,6 +1,6 @@
 # Ficha de producción — V001
 
-- **Cuadernos:** Cuaderno 15 — La integral definida; Cuaderno 16 — Sumas de Riemann; Cuaderno 17 — Aproximación numérica de integrales.
+- **Cuadernos:** Cuaderno 10 — La integral definida y el teorema fundamental del cálculo; Cuaderno 11 — Cuadratura numérica.
 - **Laboratorio:** Laboratorio 3 — Acumulación, cuadratura y simulación de un proceso de enfriamiento.
 - **Entregas:** Entrega 6 — Cuadratura, calibración y problemas de valor inicial; Entrega 7 — Integración y modelos con condición inicial.
 - **Simuladores:** `simulador_sumas_riemann.html`; `simulador_cuadratura_comparada.html`; `simulador_integral_definida.html`.
@@ -25,7 +25,7 @@
 6. Potencia y energía; reglas de cuadratura y elección de resolución.
 7. Caudal y volumen inicial.
 8. Población con tasa no monótona.
-9. Transferencia al Laboratorio 3: cuadratura de energía y simulación del enfriamiento de Newton con Euler. El Cuaderno 16 (sumas de Riemann) es un recurso separado.
+9. Transferencia al Laboratorio 3: cuadratura de energía y simulación del enfriamiento de Newton con Euler. El Cuaderno 10 (sumas de Riemann) es un recurso separado.
 
 ## Modelos y resultados documentados desde el código fuente Manim
 
@@ -62,7 +62,7 @@ Con seis intervalos, las sumas aproximadas del **incremento de volumen** son `L�
 
 La escena y storyboard usan el modelo sintético `r(t)=30t e^(−t/2)` entre 0 y 8 años. Su acumulación exacta es aproximadamente 109.011; los resultados de sumas izquierda/derecha se rotulan como aproximaciones del modelo. Mantener visible «modelo ilustrativo/sintético».
 
-### Cuaderno 16 (sumas de Riemann)
+### Cuaderno 10 (sumas de Riemann)
 
 Para `f(x)=x²+1` en `[-1,2]`, `n=6` y `Δx=0.5`: izquierda `5.375`, punto medio `5.9375`, exacto `6`, derecha `6.875`.
 

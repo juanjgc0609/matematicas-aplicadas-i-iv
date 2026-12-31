@@ -318,7 +318,7 @@ class E07BusquedaNumerica(V005):
         cols = VGroup(*[Rectangle(width=4.0, height=4.6, stroke_color=FAINT, fill_color=PANEL, fill_opacity=0.4) for _ in range(3)])
         cols.arrange(RIGHT, buff=0.3).shift(DOWN * 0.35)
         cabs = VGroup(txt("candidato analítico", 19, MINT), txt("Laboratorio 2: bounded", 19, CYAN),
-                      txt("Cuaderno 14", 19, VIOLET))
+                      txt("Cuaderno 9", 19, VIOLET))
         for c, t in zip(cols, cabs):
             t.next_to(c.get_top(), DOWN, buff=0.2)
         self.cue("la solución analítica")

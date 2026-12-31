@@ -1,12 +1,9 @@
 # Unidad 3. Integración, cuadratura y modelos diferenciales
 
-La unidad construye la integral definida como acumulación, desarrolla sumas de Riemann y cuadratura, y conecta el Teorema Fundamental del Cálculo con modelos de valor inicial.
+La unidad define la integral como límite de sumas, la conecta con la derivada mediante el teorema fundamental del cálculo, estudia las reglas de cuadratura para los casos sin antiderivada y cierra con ecuaciones diferenciales separables, el método de Euler y la calibración de modelos con datos.
 
 ## Cuadernos
 
-- [Cuaderno 15. La integral definida](Cuaderno_15_la_integral_definida.ipynb)
-- [Cuaderno 16. Sumas de Riemann](Cuaderno_16_sumas_de_riemann.ipynb)
-- [Cuaderno 17. Aproximación numérica de integrales](Cuaderno_17_aproximacion_numerica_de_integrales.ipynb)
-- [Cuaderno 18. Cuadratura avanzada](Cuaderno_18_cuadratura_avanzada.ipynb)
-- [Cuaderno 19. Teorema Fundamental del Cálculo](Cuaderno_19_teorema_fundamental_del_calculo.ipynb)
-- [Cuaderno 20. Calibración de modelos y ecuaciones diferenciales separables](Cuaderno_20_calibracion_modelos_separables.ipynb)
+- [Cuaderno 10. La integral definida y el teorema fundamental del cálculo](Cuaderno_10_integral_definida_teorema_fundamental.ipynb)
+- [Cuaderno 11. Cuadratura numérica](Cuaderno_11_cuadratura_numerica.ipynb)
+- [Cuaderno 12. Ecuaciones diferenciales separables, método de Euler y calibración](Cuaderno_12_edo_separables_euler_calibracion.ipynb)

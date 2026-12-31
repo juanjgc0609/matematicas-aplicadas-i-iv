@@ -4,7 +4,7 @@
 - **Unidad:** Matemáticas Aplicadas I — U1. La escena de Newton se presenta como adelanto de la Unidad 2, donde se formaliza la derivada.
 - **ID curricular:** `VID-MAI-U1-02` · **RA:** RA2.
 - **Bloque:** existencia y unicidad, bisección, punto fijo, Newton, secante y Brent.
-- **Cuadernos:** Cuaderno 05 — Límites y continuidad de funciones (teorema del valor intermedio); Cuaderno 08 — Raíces e interpolación; Cuaderno 10 — Aproximaciones de primer orden y Newton (adelanto de la Unidad 2).
+- **Cuadernos:** Cuaderno 03 — Funciones, límites y continuidad (teorema del valor intermedio); Cuaderno 05 — Raíces de ecuaciones e interpolación; Cuaderno 7 — Aproximación local, polinomios de Taylor y método de Newton (adelanto de la Unidad 2).
 - **Laboratorio:** Laboratorio 1 — Calibración de un sensor e incertidumbre de medición (contraste: calibración lineal).
 - **Entregas:** Entrega 2 — Resolución de raíces e interpolación; Entrega 3 — Aproximaciones, sucesiones y raíces.
 - **Simuladores:** `simulador_raices.html` (bisección y secante); `simulador_tangente_newton.html`.

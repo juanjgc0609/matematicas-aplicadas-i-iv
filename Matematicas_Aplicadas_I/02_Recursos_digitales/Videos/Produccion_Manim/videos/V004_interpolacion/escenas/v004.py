@@ -1,6 +1,6 @@
 """V004 — Interpolar: construir lo que falta entre los datos. Diez escenas.
 
-Guion canónico: ``Guiones/V004_INTERPOLACION``. Tabla del Cuaderno 08; los valores
+Guion canónico: ``Guiones/V004_INTERPOLACION``. Tabla del Cuaderno 05; los valores
 de Lagrange, splines (not-a-knot y natural), Runge y Chebyshev-Lobatto se calculan
 aquí con SciPy y coinciden con ``verificacion_y_modelo.md``.
 """

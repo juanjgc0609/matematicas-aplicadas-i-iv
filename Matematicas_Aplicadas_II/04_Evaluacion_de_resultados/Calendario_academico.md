@@ -542,7 +542,7 @@ Las entregas se desarrollan después de los conceptos requeridos. Los ejercicios
 
 - Entrega 1. Vectores, matrices y transformaciones
 
-- Entrega 2. Sistemas iterativos y cadenas de Markov
+- Entrega 2. Datos, sistemas lineales y cadenas de Markov
 
 - Entrega 3. Funciones de varias variables y geometría de nivel
 ::::
@@ -552,9 +552,9 @@ Las entregas se desarrollan después de los conceptos requeridos. Los ejercicios
 
 ### Unidad 2. Operadores diferenciales y optimización multivariable
 
-- Entrega 4. Derivadas parciales y operadores diferenciales
+- Entrega 4. Derivadas parciales, diferencial y gradiente
 
-- Entrega 5. Optimización multivariable y método de Newton
+- Entrega 5. Regla de la cadena, optimización multivariable y método de Newton
 ::::
 
 ::::{div}
@@ -562,7 +562,7 @@ Las entregas se desarrollan después de los conceptos requeridos. Los ejercicios
 
 ### Unidad 3. Integración en varias variables
 
-- Entrega 6. Integrales dobles y cambio de variables
+- Entrega 6. Integrales dobles
 
-- Entrega 7. Integrales triples y métodos Monte Carlo
+- Entrega 7. Integrales triples, cambio de variables y Monte Carlo
 ::::

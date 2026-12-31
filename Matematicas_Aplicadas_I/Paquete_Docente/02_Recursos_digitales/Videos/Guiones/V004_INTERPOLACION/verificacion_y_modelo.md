@@ -2,7 +2,7 @@
 
 ## Datos y modelos
 
-Tabla académica del Cuaderno 08: `x=[0,1,2,3,4,5,6]`, `y=[0.2,1.5,3.8,6.3,8.9,11.7,14.8]`. No se conocen las unidades de salida ni una función real generadora; presentarla como ejercicio académico, no como medición de un instrumento.
+Tabla académica del Cuaderno 05: `x=[0,1,2,3,4,5,6]`, `y=[0.2,1.5,3.8,6.3,8.9,11.7,14.8]`. No se conocen las unidades de salida ni una función real generadora; presentarla como ejercicio académico, no como medición de un instrumento.
 
 - Lagrange grado 6: `P(2.5)=5.040332`, `P(4.5)=10.268457`.
 - `CubicSpline` por defecto `not-a-knot`: `S(2.5)=5.042522`, `S(4.5)=10.268638`.
@@ -17,7 +17,7 @@ Para `f(x)=1/(1+25x²)` en `[-1,1]`, los errores máximos son muestreados sobre 
 | 11 | 1.91566 | 0.13220 |
 | 21 | 59.82231 | 0.01774 |
 
-Son máximos muestreados, no cotas analíticas ni máximos continuos exactos. El Cuaderno 08 utiliza `numpy.polynomial.chebyshev.chebpts2`; no sustituir estas cifras por resultados de otra convención de nodos. Con N nodos, el resto de interpolación es `f^(N)(ξ)/N!·ω(x)`, con `ω(x)=∏_{i=1}^{N}(x−x_i)`; el término nodal ayuda a explicar por qué los equiespaciados pueden amplificar oscilaciones cerca de los extremos.
+Son máximos muestreados, no cotas analíticas ni máximos continuos exactos. El Cuaderno 05 utiliza `numpy.polynomial.chebyshev.chebpts2`; no sustituir estas cifras por resultados de otra convención de nodos. Con N nodos, el resto de interpolación es `f^(N)(ξ)/N!·ω(x)`, con `ω(x)=∏_{i=1}^{N}(x−x_i)`; el término nodal ayuda a explicar por qué los equiespaciados pueden amplificar oscilaciones cerca de los extremos.
 
 ## Interpolación y extrapolación
 

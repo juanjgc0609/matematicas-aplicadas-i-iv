@@ -29,7 +29,7 @@ Solución explícita, interpretación de parámetros y pregunta de unicidad.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 1. Introducción a las ecuaciones diferenciales ordinarias.
+**Trabajo académico.** Cuaderno 1. Ecuaciones diferenciales y problemas de valor inicial, secciones 1 a 3.
 :::::
 
 
@@ -60,7 +60,7 @@ Formulación del modelo y traducción de datos a condiciones iniciales.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 2. Modelos de EDO de primer orden.
+**Trabajo académico.** Cuaderno 1. Ecuaciones separables, adimensionalización y explosión en tiempo finito.
 :::::
 
 
@@ -91,7 +91,7 @@ Equilibrios y comportamiento de soluciones autónomas.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 3. Campos de direcciones.
+**Trabajo académico.** Cuaderno 2. Campos de direcciones, existencia y unicidad.
 :::::
 
 
@@ -122,7 +122,7 @@ Factor integrante, respuesta forzada y problema de valor inicial.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 4. Entrega 1: EDO lineales y modelación.
+**Trabajo académico.** Cuaderno 3. Ecuaciones lineales de primer orden. Entrega 1: modelos de primer orden, existencia y ecuaciones lineales.
 :::::
 
 
@@ -153,7 +153,7 @@ Heun, Runge–Kutta de cuarto orden, error y convergencia.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 5. Entrega 2: Heun, RK4, error y convergencia · Colab 1 · 10 %.
+**Trabajo académico.** Cuaderno 4. Métodos de un paso. Entrega 2: métodos de un paso, orden y control del error · Colab 1 · 10 %.
 :::::
 
 
@@ -184,7 +184,7 @@ Sistemas homogéneos y forzados; interpretación de componentes.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 6. Sistemas de ecuaciones diferenciales de primer orden.
+**Trabajo académico.** Cuaderno 5. Sistemas de ecuaciones diferenciales de primer orden.
 :::::
 
 
@@ -215,7 +215,7 @@ Nodos, sillas, focos y centros en el plano de fase.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 7. Entrega 3: sistemas lineales y espectro.
+**Trabajo académico.** Cuaderno 6. Sistemas lineales planos. Entrega 3: sistemas lineales, espectro y retratos de fase.
 :::::
 
 
@@ -223,37 +223,6 @@ Nodos, sillas, focos y centros en el plano de fase.
 :class: calendar-week-card
 
 ### Semana 8
-
-**2. Euler vectorial**
-
-::::{div}
-:class: calendar-classes
-
-:::{div}
-:class: calendar-class
-
-**Clase 1**
-
-Actualización simultánea de las componentes del estado.
-:::
-
-:::{div}
-:class: calendar-class
-
-**Clase 2**
-
-Comparación de Euler y Runge–Kutta; error por componente.
-:::
-::::
-
-**Trabajo académico.** Cuaderno 8. Métodos numéricos para sistemas.
-:::::
-
-
-:::::{div}
-:class: calendar-week-card
-
-### Semana 9
 
 **2. Estabilidad lineal**
 
@@ -277,14 +246,14 @@ Límites de la linealización y separación entre dinámica y estabilidad numér
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 9. Análisis de estabilidad.
+**Trabajo académico.** Cuaderno 6. Estabilidad, exponencial matricial y control por realimentación.
 :::::
 
 
 :::::{div}
 :class: calendar-week-card
 
-### Semana 10
+### Semana 9
 
 **2. Modelos mecánicos**
 
@@ -308,7 +277,38 @@ Retrato de fase y efecto de masa, rigidez y amortiguamiento.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 10. Aplicación física de sistemas de EDO.
+**Trabajo académico.** Cuaderno 7. Sistemas masa–resorte.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 10
+
+**2. Euler vectorial**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Actualización simultánea de las componentes del estado.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Comparación de Euler y Runge–Kutta; error por componente.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 8. Métodos numéricos para sistemas y estabilidad absoluta.
 :::::
 
 
@@ -339,7 +339,7 @@ Euler implícito, BDF y Radau; costo y elección del integrador.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 11. Entrega 4: retratos de fase, Euler y eventos · Colab 2 · 10 %.
+**Trabajo académico.** Cuaderno 8. Rigidez y métodos implícitos. Entrega 4: oscilaciones, estabilidad numérica y rigidez · Colab 2 · 10 %.
 :::::
 
 
@@ -370,7 +370,7 @@ Clasificación local de sistemas autónomos planos.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 12. Sistemas de ecuaciones diferenciales no lineales.
+**Trabajo académico.** Cuaderno 9. Sistemas no lineales, equilibrios y nulclinas.
 :::::
 
 
@@ -401,7 +401,7 @@ Comparación de la trayectoria no lineal con la aproximación local.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 13. Linealización de sistemas no lineales.
+**Trabajo académico.** Cuaderno 9. Linealización, separatrices y ciclos límite.
 :::::
 
 
@@ -432,7 +432,7 @@ Equilibrios, estabilidad y límites de las predicciones del modelo.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 14. Inicio de Entrega 5.
+**Trabajo académico.** Cuaderno 10. Modelos poblacionales no lineales. Inicio de Entrega 5.
 :::::
 
 
@@ -463,7 +463,7 @@ Lyapunov, integradores geométricos y estabilidad no lineal.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 15. Entrega 5: sistemas no lineales, poblaciones y energía.
+**Trabajo académico.** Cuaderno 11. Energía y funciones de Lyapunov. Entrega 5: sistemas no lineales y modelos poblacionales.
 :::::
 
 
@@ -494,7 +494,7 @@ Bifurcaciones y comparación de modelos dinámicos.
 :::
 ::::
 
-**Trabajo académico.** Entrega 6: Lyapunov, bifurcaciones y rigidez.
+**Trabajo académico.** Cuaderno 11. Bifurcaciones. Entrega 6: energía, Lyapunov y bifurcaciones.
 :::::
 
 
@@ -525,7 +525,7 @@ Validación, sensibilidad e incertidumbre de predicción.
 :::
 ::::
 
-**Trabajo académico.** Cuaderno 16. Entrega 7: calibración, validación e identificabilidad · Colab 3 · 10 %.
+**Trabajo académico.** Cuaderno 12. Calibración y validación. Entrega 7: calibración y validación de modelos dinámicos · Colab 3 · 10 %.
 :::::
 
 
@@ -634,7 +634,7 @@ La evaluación conserva la ponderación oficial del syllabus. Las entregas se re
 
 **Semanas.** 1–5
 
-**Cuadernos.** 1–5
+**Cuadernos.** 1–4
 ::::
 
 ::::{div}
@@ -644,7 +644,7 @@ La evaluación conserva la ponderación oficial del syllabus. Las entregas se re
 
 **Semanas.** 6–11
 
-**Cuadernos.** 6–11
+**Cuadernos.** 5–8
 ::::
 
 ::::{div}
@@ -654,7 +654,7 @@ La evaluación conserva la ponderación oficial del syllabus. Las entregas se re
 
 **Semanas.** 12–17
 
-**Cuadernos.** 12–16
+**Cuadernos.** 9–12
 ::::
 
 ## Entregas por unidad
@@ -664,9 +664,9 @@ La evaluación conserva la ponderación oficial del syllabus. Las entregas se re
 
 ### Unidad 1. EDO de primer orden y problemas de valor inicial
 
-- Entrega 1. EDO lineales de primer orden y modelación
+- Entrega 1. Modelos de primer orden, existencia y ecuaciones lineales
 
-- Entrega 2. Heun, RK4, error y convergencia
+- Entrega 2. Métodos de un paso, orden y control del error
 ::::
 
 ::::{div}
@@ -674,9 +674,9 @@ La evaluación conserva la ponderación oficial del syllabus. Las entregas se re
 
 ### Unidad 2. Sistemas lineales y métodos numéricos
 
-- Entrega 3. Sistemas lineales, espectro y exponencial matricial
+- Entrega 3. Sistemas lineales, espectro y retratos de fase
 
-- Entrega 4. Retratos de fase, Euler vectorial y eventos
+- Entrega 4. Oscilaciones, estabilidad numérica y rigidez
 ::::
 
 ::::{div}
@@ -684,9 +684,9 @@ La evaluación conserva la ponderación oficial del syllabus. Las entregas se re
 
 ### Unidad 3. Sistemas no lineales y calibración dinámica
 
-- Entrega 5. Sistemas no lineales, poblaciones y energía
+- Entrega 5. Sistemas no lineales y modelos poblacionales
 
-- Entrega 6. Lyapunov, bifurcaciones y rigidez
+- Entrega 6. Energía, Lyapunov y bifurcaciones
 
-- Entrega 7. Calibración, validación e identificabilidad dinámica
+- Entrega 7. Calibración y validación de modelos dinámicos
 ::::

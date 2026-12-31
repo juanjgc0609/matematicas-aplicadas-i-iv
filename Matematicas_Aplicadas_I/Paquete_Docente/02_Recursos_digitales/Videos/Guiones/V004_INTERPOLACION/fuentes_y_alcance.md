@@ -2,7 +2,7 @@
 
 ## Fuentes curriculares primarias
 
-- Cuaderno 08; contexto comparativo con Laboratorio 1.
+- Cuaderno 05; contexto comparativo con Laboratorio 1.
 - Laboratorio 1 como contraste interpolación vs. ajuste lineal; no atribuirle la implementación de Lagrange/splines.
 - Catálogo de videos y matriz de resultados de aprendizaje del repositorio de Matemáticas Aplicadas I.
 
@@ -16,6 +16,6 @@ La tabla del cuaderno es un ejercicio académico sin unidades físicas para y. L
 
 ## Procedencia de datos
 
-Siete puntos del Cuaderno 08; función de Runge sintética para experimento comparativo; ajuste lineal sintético de Lab1.
+Siete puntos del Cuaderno 05; función de Runge sintética para experimento comparativo; ajuste lineal sintético de Lab1.
 
 Los ejemplos numéricos se identifican en pantalla como procedentes del cuaderno, del laboratorio o como construcción sintética. No se introducirán cifras externas ni se presentarán modelos didácticos como evidencia empírica real.

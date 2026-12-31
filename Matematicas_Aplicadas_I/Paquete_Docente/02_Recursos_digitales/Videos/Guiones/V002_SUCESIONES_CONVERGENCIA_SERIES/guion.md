@@ -4,7 +4,7 @@
 **Unidad:** U1  
 **ID curricular:** `VID-MAI-U1-01`  
 **Resultado de aprendizaje:** RA1  
-**Cuadernos:** Cuaderno 03 — Sucesiones y límites de sucesiones; Cuaderno 07 — Error, convergencia y estabilidad  
+**Cuadernos:** Cuaderno 02 — Sucesiones, series y convergencia; Cuaderno 04 — Error, convergencia y estabilidad  
 **Laboratorio:** Laboratorio 1 — Calibración de un sensor e incertidumbre de medición (conexión conceptual)  
 **Entregas:** Entrega 1 — Sucesiones, series y convergencia de aproximaciones  
 **Simuladores:** `simulador_sucesiones_series.html`; `simulador_convergencia_error.html`  
@@ -177,7 +177,7 @@ Tolerancia de iteración `ε=10⁻⁵` frente a dispersión de mediciones de cal
 
 **Fidelidad**
 
-No mezclar residuo y error verdadero con variabilidad de datos. La dispersión de calibración es sintética; no introducir aquí desarrollos extensos de condicionamiento o estabilidad que pertenecen al Cuaderno 07.
+No mezclar residuo y error verdadero con variabilidad de datos. La dispersión de calibración es sintética; no introducir aquí desarrollos extensos de condicionamiento o estabilidad que pertenecen al Cuaderno 04.
 
 ## Notas de fidelidad y límites
 
@@ -187,7 +187,7 @@ El episodio permanece en siete escenas y usa √2 como objeto persistente. La se
 
 ### Procedencia de los ejemplos
 
-La iteración de Herón para √2 desde x₀=1 está adaptada del ejemplo del Cuaderno 03, que ejecuta `heron_sqrt(3, 1.5, 5)` (√3 desde 1.5). La serie geométrica de razón 1/3 procede de los ejercicios del Cuaderno 03 y la serie armónica se añade en el guion. La nube de calibración es sintética.
+La iteración de Herón para √2 desde x₀=1 está adaptada del ejemplo del Cuaderno 02 (√3 desde 1.5). La serie geométrica de razón 1/3 procede de los ejercicios del Cuaderno 02 y la serie armónica se añade en el guion. La nube de calibración es sintética.
 
 ### Tiempos provisionales
 

@@ -39,163 +39,122 @@ La bibliografía distingue los textos recomendados por el syllabus institucional
 ::::{div}
 :class: academic-card
 
-**Cuaderno 1. Introducción a las ecuaciones diferenciales ordinarias**
+**Cuaderno 1. Ecuaciones diferenciales y problemas de valor inicial**
 
-**Lectura principal.** Blanchard, cap. 1, §§1.1–1.6
+**Lectura principal.** Strang, G. (2014). *Differential Equations and Linear Algebra*. Wellesley-Cambridge Press, capítulo 1.
 
-**Complemento.** Strogatz, cap. 2
+**Complemento.** Blanchard, P., Devaney, R. L. y Hall, G. R. (2012). *Differential Equations* (4.ª ed.). Brooks/Cole, secciones 1.1 a 1.2. Boyce, W. E., DiPrima, R. C. y Meade, D. B. (2017). *Elementary Differential Equations and Boundary Value Problems* (11.ª ed.). Wiley, capítulos 1 y 2.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 2. Modelos de EDO de primer orden y problemas de valor inicial**
+**Cuaderno 2. Campos de direcciones, existencia y unicidad**
 
-**Lectura principal.** Blanchard, cap. 1, §§1.1, 1.4–1.6
+**Lectura principal.** Boyce, W. E., DiPrima, R. C. y Meade, D. B. (2017). *Elementary Differential Equations and Boundary Value Problems* (11.ª ed.). Wiley, secciones 1.1, 2.4, 2.5 y 2.8.
 
-**Complemento.** Heath, cap. 9
+**Complemento.** Strogatz, S. H. (2015). *Nonlinear Dynamics and Chaos* (2.ª ed.). Westview Press, capítulos 2 y 3. Teschl, G. (2012). *Ordinary Differential Equations and Dynamical Systems*. American Mathematical Society, capítulo 2.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 3. Campos de direcciones**
+**Cuaderno 3. Ecuaciones lineales de primer orden**
 
-**Lectura principal.** Blanchard, cap. 1, §§1.3, 1.6
+**Lectura principal.** Boyce, W. E., DiPrima, R. C. y Meade, D. B. (2017). *Elementary Differential Equations and Boundary Value Problems* (11.ª ed.). Wiley, secciones 2.1 a 2.3.
 
-**Complemento.** Strogatz, cap. 2
+**Complemento.** Strang, G. (2014). *Differential Equations and Linear Algebra*. Wellesley-Cambridge Press, secciones 1.4 a 1.6. Åström, K. J. y Murray, R. M. (2021). *Feedback Systems* (2.ª ed.). Princeton University Press, capítulo 6.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 4. Ecuaciones diferenciales lineales de primer orden**
+**Cuaderno 4. Métodos de un paso: Euler, Heun y Runge–Kutta**
 
-**Lectura principal.** Blanchard, cap. 1, §§1.8–1.9
+**Lectura principal.** Burden, R. L., Faires, J. D. y Burden, A. M. (2016). *Numerical Analysis* (10.ª ed.). Cengage, secciones 5.2 a 5.5.
 
-**Complemento.** Boyce, cap. 2
+**Complemento.** Hairer, E., Nørsett, S. P. y Wanner, G. (1993). *Solving Ordinary Differential Equations I* (2.ª ed.). Springer, capítulo II. Butcher, J. C. (2016). *Numerical Methods for Ordinary Differential Equations* (3.ª ed.). Wiley, capítulo 3.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 5. Aplicaciones de EDO y métodos de orden superior**
+**Cuaderno 5. Sistemas de ecuaciones diferenciales de primer orden**
 
-**Lectura principal.** Blanchard, cap. 7
+**Lectura principal.** Strang, G. (2014). *Differential Equations and Linear Algebra*. Wellesley-Cambridge Press, capítulo 6.
 
-**Complemento.** Hairer et al., vol. I, cap. II; Heath, cap. 9
+**Complemento.** Boyce, W. E., DiPrima, R. C. y Meade, D. B. (2017). *Elementary Differential Equations and Boundary Value Problems* (11.ª ed.). Wiley, secciones 7.1 y 7.5. Brauer, F., Castillo-Chávez, C. y Feng, Z. (2019). *Mathematical Models in Epidemiology*. Springer, capítulo 2. Rowland, M. y Tozer, T. N. (2011). *Clinical Pharmacokinetics and Pharmacodynamics* (4.ª ed.). Lippincott Williams & Wilkins, capítulos 3 y 6.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 6. Sistemas de ecuaciones diferenciales de primer orden**
+**Cuaderno 6. Sistemas lineales planos y estabilidad**
 
-**Lectura principal.** Blanchard, cap. 2
+**Lectura principal.** Blanchard, P., Devaney, R. L. y Hall, G. R. (2012). *Differential Equations* (4.ª ed.). Cengage, capítulo 3.
 
-**Complemento.** Strang, cap. 6
+**Complemento.** Strogatz, S. H. (2015). *Nonlinear Dynamics and Chaos* (2.ª ed.). Westview Press, capítulo 5. Moler, C. y Van Loan, C. (2003). Nineteen dubious ways to compute the exponential of a matrix, twenty-five years later. *SIAM Review*, 45(1), 3–49. Åström, K. J. y Murray, R. M. (2021). *Feedback Systems* (2.ª ed.). Princeton University Press, capítulos 6 y 7.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 7. Sistemas lineales planos**
+**Cuaderno 7. Sistemas masa–resorte: oscilaciones libres y forzadas**
 
-**Lectura principal.** Blanchard, cap. 3
+**Lectura principal.** Blanchard, P., Devaney, R. L. y Hall, G. R. (2012). *Differential Equations* (4.ª ed.). Cengage, capítulo 4.
 
-**Complemento.** Strang, cap. 6
+**Complemento.** Boyce, W. E., DiPrima, R. C. y Meade, D. B. (2017). *Elementary Differential Equations and Boundary Value Problems* (11.ª ed.). Wiley, secciones 3.7 y 3.8. Rao, S. S. (2017). *Mechanical Vibrations* (6.ª ed.). Pearson, capítulos 2, 3 y 9. Den Hartog, J. P. (1985). *Mechanical Vibrations*. Dover, capítulo 3.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 8. Método de Euler para sistemas de ecuaciones diferenciales**
+**Cuaderno 8. Métodos numéricos para sistemas: estabilidad absoluta y rigidez**
 
-**Lectura principal.** Blanchard, cap. 7
+**Lectura principal.** Hairer, E. y Wanner, G. (1996). *Solving Ordinary Differential Equations II: Stiff and Differential-Algebraic Problems* (2.ª ed.). Springer, capítulo IV.1.
 
-**Complemento.** Hairer et al., vol. I, cap. II
+**Complemento.** LeVeque, R. J. (2007). *Finite Difference Methods for Ordinary and Partial Differential Equations*. SIAM, capítulos 7, 8 y 9. Shampine, L. F. y Reichelt, M. W. (1997). The MATLAB ODE Suite. *SIAM Journal on Scientific Computing*, 18(1), 1–22.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 9. Estabilidad de sistemas lineales canónicos**
+**Cuaderno 9. Sistemas no lineales y linealización**
 
-**Lectura principal.** Blanchard, cap. 3
+**Lectura principal.** Strogatz, S. H. (2015). *Nonlinear Dynamics and Chaos* (2.ª ed.). Westview Press, capítulos 6 y 7.
 
-**Complemento.** Strogatz, cap. 5
+**Complemento.** Hirsch, M. W., Smale, S. y Devaney, R. L. (2013). *Differential Equations, Dynamical Systems, and an Introduction to Chaos* (3.ª ed.). Academic Press, capítulos 8 a 10. Perko, L. (2001). *Differential Equations and Dynamical Systems* (3.ª ed.). Springer, secciones 2.6 a 2.8.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 10. Sistemas masa–resorte**
+**Cuaderno 10. Modelos poblacionales no lineales**
 
-**Lectura principal.** Blanchard, cap. 4
+**Lectura principal.** Murray, J. D. (2002). *Mathematical Biology I: An Introduction* (3.ª ed.). Springer, capítulo 3.
 
-**Complemento.** Strang, cap. 2, §2.5
+**Complemento.** Strogatz, S. H. (2015). *Nonlinear Dynamics and Chaos* (2.ª ed.). Westview Press, secciones 6.4 y 6.5. Rosenzweig, M. L. (1971). Paradox of enrichment: destabilization of exploitation ecosystems in ecological time. *Science*, 171(3969), 385–387.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 11. Estabilidad numérica, rigidez y métodos implícitos**
+**Cuaderno 11. Energía, Lyapunov y bifurcaciones**
 
-**Lectura principal.** Hairer y Wanner, vol. II, caps. IV–V
+**Lectura principal.** Strogatz, S. H. (2015). *Nonlinear Dynamics and Chaos* (2.ª ed.). Westview Press, capítulos 3, 7 y 8.
 
-**Complemento.** Heath, cap. 9; SciPy `solve_ivp`
+**Complemento.** Khalil, H. K. (2002). *Nonlinear Systems* (3.ª ed.). Prentice Hall, capítulo 4. Hairer, E., Lubich, C. y Wanner, G. (2006). *Geometric Numerical Integration* (2.ª ed.). Springer, capítulos I y IX. Kundur, P. (1994). *Power System Stability and Control*. McGraw-Hill, capítulo 13. Brunton, S. L., Proctor, J. L. y Kutz, J. N. (2016). Discovering governing equations from data by sparse identification of nonlinear dynamical systems. *Proceedings of the National Academy of Sciences*, 113(15), 3932–3937.
 ::::
 
 ::::{div}
 :class: academic-card
 
-**Cuaderno 12. Sistemas de ecuaciones diferenciales no lineales**
+**Cuaderno 12. Calibración y validación de modelos dinámicos**
 
-**Lectura principal.** Blanchard, cap. 5
+**Lectura principal.** Bates, D. M. y Watts, D. G. (1988). *Nonlinear Regression Analysis and Its Applications*. Wiley, capítulos 2 y 3.
 
-**Complemento.** Strogatz, cap. 6
+**Complemento.** Aster, R. C., Borchers, B. y Thurber, C. H. (2019). *Parameter Estimation and Inverse Problems* (3.ª ed.). Elsevier, capítulo 9. Burnham, K. P. y Anderson, D. R. (2002). *Model Selection and Multimodel Inference* (2.ª ed.). Springer, capítulo 2. Gabrielsson, J. y Weiner, D. (2016). *Pharmacokinetic and Pharmacodynamic Data Analysis* (5.ª ed.). Swedish Pharmaceutical Press, capítulo 3.
 ::::
-
-::::{div}
-:class: academic-card
-
-**Cuaderno 13. Linealización de sistemas no lineales planos**
-
-**Lectura principal.** Blanchard, cap. 5, §§5.1–5.2
-
-**Complemento.** Strogatz, cap. 6
-::::
-
-::::{div}
-:class: academic-card
-
-**Cuaderno 14. Modelos poblacionales no lineales**
-
-**Lectura principal.** Blanchard, cap. 5
-
-**Complemento.** Strogatz, caps. 2 y 6
-::::
-
-::::{div}
-:class: academic-card
-
-**Cuaderno 15. Sistemas hamiltonianos, disipativos y funciones de Lyapunov**
-
-**Lectura principal.** Blanchard, cap. 5, §§5.3–5.4
-
-**Complemento.** Khalil, cap. 4, §§4.1–4.3; Hairer–Wanner–Lubich, caps. 5, 7, 10 y 13
-::::
-
-::::{div}
-:class: academic-card
-
-**Cuaderno 16. Calibración y validación de modelos dinámicos**
-
-**Lectura principal.** Brunton y Kutz, caps. 4 y 7
-
-**Complemento.** Nocedal y Wright, cap. 10; Heath, cap. 6
-::::
-
 
 ## Correspondencia por entregas
 

@@ -25,7 +25,7 @@ La secuencia presenta cuadernos y evaluaciones en el orden de aprendizaje de la 
 </li>
 <li class="sequence-notebook">
 <p class="sequence-label">Cuaderno 7</p>
-<h2>Diagonalización ortogonal y descomposición SVD</h2>
+<h2>Diagonalización ortogonal y descomposición en valores singulares</h2>
 <a class="sequence-open" href="Cuaderno_07_diagonalizacion_ortogonal_SVD.ipynb">Abrir cuaderno</a>
 </li>
 <li class="sequence-notebook">

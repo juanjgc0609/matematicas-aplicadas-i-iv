@@ -3,7 +3,7 @@
 **Universidad Icesi · Curso 11354-CFT**
 Fundamentos de cálculo, aproximación y métodos numéricos para problemas de ingeniería y ciencias.
 
-Durante el semestre se estudian sucesiones y aproximaciones, métodos para raíces e interpolación, derivadas y optimización, integración y modelos diferenciales. Los veinte cuadernos presentan los contenidos en la secuencia de aprendizaje del curso.
+Durante el semestre se estudian sucesiones y aproximaciones, métodos para raíces e interpolación, derivadas y optimización, integración y modelos diferenciales. Los doce cuadernos presentan los contenidos en la secuencia de aprendizaje del curso.
 
 ## Resultados de aprendizaje
 

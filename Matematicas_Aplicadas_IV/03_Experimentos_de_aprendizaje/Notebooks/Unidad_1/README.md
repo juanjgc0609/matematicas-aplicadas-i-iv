@@ -5,23 +5,18 @@ La secuencia presenta cuadernos y evaluaciones en el orden de aprendizaje de la 
 <ol class="learning-sequence">
 <li class="sequence-notebook">
 <p class="sequence-label">Cuaderno 1</p>
-<h2>Introducción a las ecuaciones diferenciales ordinarias</h2>
-<a class="sequence-open" href="Cuaderno_01_introduccion_a_las_ecuaciones_diferenciales_ordinarias.ipynb">Abrir cuaderno</a>
+<h2>Ecuaciones diferenciales y problemas de valor inicial</h2>
+<a class="sequence-open" href="Cuaderno_01_ecuaciones_diferenciales_y_problemas_de_valor_inicial.ipynb">Abrir cuaderno</a>
 </li>
 <li class="sequence-notebook">
 <p class="sequence-label">Cuaderno 2</p>
-<h2>Modelos de EDO de primer orden y problemas de valor inicial</h2>
-<a class="sequence-open" href="Cuaderno_02_modelos_de_edo_de_primer_orden_y_problemas_de_valor_inicial.ipynb">Abrir cuaderno</a>
+<h2>Campos de direcciones, existencia y unicidad</h2>
+<a class="sequence-open" href="Cuaderno_02_campos_de_direcciones_existencia_y_unicidad.ipynb">Abrir cuaderno</a>
 </li>
 <li class="sequence-notebook">
 <p class="sequence-label">Cuaderno 3</p>
-<h2>Campos de direcciones</h2>
-<a class="sequence-open" href="Cuaderno_03_campos_de_direcciones.ipynb">Abrir cuaderno</a>
-</li>
-<li class="sequence-notebook">
-<p class="sequence-label">Cuaderno 4</p>
-<h2>Ecuaciones diferenciales lineales de primer orden</h2>
-<a class="sequence-open" href="Cuaderno_04_ecuaciones_diferenciales_lineales_de_primer_orden.ipynb">Abrir cuaderno</a>
+<h2>Ecuaciones lineales de primer orden</h2>
+<a class="sequence-open" href="Cuaderno_03_ecuaciones_lineales_de_primer_orden.ipynb">Abrir cuaderno</a>
 </li>
 <li class="sequence-assessment">
 <p class="sequence-label">Entrega 1</p>
@@ -29,9 +24,9 @@ La secuencia presenta cuadernos y evaluaciones en el orden de aprendizaje de la 
 <a class="sequence-open" href="../../../04_Evaluacion_de_resultados/Evaluaciones/Entrega_01_modelacion_EDO_lineales.ipynb">Abrir entrega</a>
 </li>
 <li class="sequence-notebook">
-<p class="sequence-label">Cuaderno 5</p>
-<h2>Aplicaciones de EDO y métodos de orden superior</h2>
-<a class="sequence-open" href="Cuaderno_05_aplicaciones_de_edo_y_metodos_de_orden_superior.ipynb">Abrir cuaderno</a>
+<p class="sequence-label">Cuaderno 4</p>
+<h2>Métodos de un paso: Euler, Heun y Runge–Kutta</h2>
+<a class="sequence-open" href="Cuaderno_04_metodos_de_un_paso_euler_heun_runge_kutta.ipynb">Abrir cuaderno</a>
 </li>
 <li class="sequence-assessment">
 <p class="sequence-label">Entrega 2</p>

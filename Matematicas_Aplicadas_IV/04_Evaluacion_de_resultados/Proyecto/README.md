@@ -26,6 +26,12 @@ El proyecto se desarrolla alrededor de un sistema dinámico de dos variables de 
 
 La entrega formal se realiza en semana 15. La Jornada 3 de semana 16 es un parcial separado; no se cuenta como tiempo de sustentación del proyecto.
 
+## Simulador del proyecto
+
+El proyecto incluye un simulador construido por el equipo, con `ipywidgets` en el cuaderno de Colab o como un applet de GeoGebra enlazado públicamente. Su propósito es que una persona que no conoce el código pueda explorar el modelo y comprobar por sí misma la conclusión del proyecto. El simulador debe incluir al menos un caso de prueba con resultado conocido, que demuestre que calcula lo que dice calcular, y el informe debe explicar qué controles se eligieron y por qué. Un simulador que solo dibuja, sin mostrar las cantidades que sostienen la decisión, no cumple el requisito.
+
+En este curso el simulador permite cambiar los parámetros del sistema y el estado inicial, y muestra el retrato de fase con los equilibrios y su clasificación, las trayectorias en el tiempo y la cantidad que sostiene la decisión del proyecto.
+
 ## Criterio de selección de métodos
 
 No se exige implementar todos los métodos vistos. El equipo selecciona los que necesita para contestar la pregunta aplicada. Las comparaciones (por ejemplo, Heun/RK4 o explícito/implícito) se utilizan para justificar una decisión concreta de precisión, estabilidad o costo. El rigor matemático importa: el código debe estar acompañado por la explicación de la EDO, del equilibrio, de la estabilidad y de lo que los resultados significan en el contexto.
