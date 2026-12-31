@@ -226,3 +226,7 @@ button,
 .geogebra-embed iframe { display: block; width: 100%; height: min(68vh, 620px); min-height: 430px; border: 0; }
 .geogebra-fallback { margin: .25rem 0 1.5rem; color: var(--icesi-muted); font-size: .9rem; }
 @media (max-width: 600px) { .geogebra-embed iframe { height: 72vh; min-height: 380px; } }
+
+/* logo-cuaderno-oculto: el logo de la primera celda solo se ve en Colab; en la web lo muestra el encabezado */
+article img[alt="Universidad Icesi"]:not([class*="logo"]),
+img[src$="7219fff0c7ac2db3f96445b801841d81.png"] { display: none !important; }

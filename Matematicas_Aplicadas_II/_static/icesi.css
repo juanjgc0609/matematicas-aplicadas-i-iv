@@ -232,3 +232,7 @@ button,
   .calendar-class { background: #293541; border-color: #435363; }
   .calendar-class.calendar-jornada { background: #3a3220; border-color: #8a6a2c; }
 }
+
+/* logo-cuaderno-oculto: el logo de la primera celda solo se ve en Colab; en la web lo muestra el encabezado */
+article img[alt="Universidad Icesi"]:not([class*="logo"]),
+img[src$="7219fff0c7ac2db3f96445b801841d81.png"] { display: none !important; }
