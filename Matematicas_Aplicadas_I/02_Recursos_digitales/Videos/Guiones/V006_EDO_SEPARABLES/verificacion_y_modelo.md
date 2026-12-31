@@ -2,7 +2,7 @@
 
 ## Ecuación y solución
 
-Laboratorio 3: `T'=-0.35(T−22)`, `T(0)=80 °C`, `t_f=12` (unidad temporal no especificada). `T(t)=22+58e^(−0.35t)` y `T(12)=22.8697434556 °C`.
+Caso de referencia del episodio: `T'=-0.35(T−22)`, `T(0)=80 °C`, `t_f=12` (unidad temporal no especificada). `T(t)=22+58e^(−0.35t)` y `T(12)=22.8697434556 °C`.
 
 La solución de equilibrio `T(t)=T_a` debe mantenerse antes de dividir por `T−T_a`. La fórmula exponencial no estacionaria se obtiene bajo `T_0≠T_a`. El lado derecho es afín en `T` y, por tanto, Lipschitz, por lo que el problema inicial tiene solución única.
 
@@ -17,7 +17,7 @@ La solución de equilibrio `T(t)=T_a` debe mantenerse antes de dividir por `T−
 
 El exceso exacto final es `T(12)−T_a≈0.869743 °C`; por eso el error de 0.82746 °C no es pequeño respecto del estado final aunque parezca pequeño frente a la caída inicial de 58 °C. Al reducir h a la mitad, las razones observadas entre errores son aproximadamente 1.53, 1.82 y 1.92, coherentes con el orden global uno de Euler explícito.
 
-El factor para el exceso en cada paso es `1−hk`. Para esta ecuación, estabilidad lineal exige `0<hk<2`; acercamiento monótono desde arriba exige `0<hk≤1`. Los valores de laboratorio (`hk=0.7, 0.35, 0.175, 0.0875`) son monótonos.
+El factor para el exceso en cada paso es `1−hk`. Para esta ecuación, estabilidad lineal exige `0<hk<2`; acercamiento monótono desde arriba exige `0<hk≤1`. Los valores del caso de referencia (`hk=0.7, 0.35, 0.175, 0.0875`) son monótonos.
 
 ## Ajuste exploratorio del Cuaderno 12
 

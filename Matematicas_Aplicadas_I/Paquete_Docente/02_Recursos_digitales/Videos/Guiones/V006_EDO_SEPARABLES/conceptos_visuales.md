@@ -13,12 +13,12 @@ La primera escena hace una predicción absurda al prolongar linealmente la pendi
 5. Solución exacta `T(t)=22+58e^(−0.35t)` y punto en t=12: 22.869743 °C.
 6. Euler como pasos sobre el mismo campo; barra del error absoluto frente al exceso final. El caso h=2 equivale a ≈95 % del exceso; h=.25 ≈18 %.
 7. Gráfico log-log y pendiente uno para el orden global de Euler; mostrar cocientes de errores al partir h por la mitad.
-8. Factor `1−hk` sobre el exceso: contracción monótona, alternancia amortiguada, amplificación. Separar los casos de laboratorio y diagnósticos.
+8. Factor `1−hk` sobre el exceso: contracción monótona, alternancia amortiguada, amplificación. Separar los casos de referencia y diagnósticos.
 9. Datos sintéticos: cinco de ajuste y tres tiempos posteriores de validación; revelar T_a estimada frente a la generadora y residuos (predicción − observación) +0.05, −0.95, −2.10 °C.
 
 ## Controles de fidelidad
 
-- No asignar unidad física al tiempo si el laboratorio no la define.
+- No asignar unidad física al tiempo si el modelo no la define.
 - La extrapolación −163.6 °C es una contradicción hipotética bajo tasa constante, no una predicción del modelo.
 - La separación requiere T≠T_a; conservar la solución de equilibrio.
 - El Euler explícito es de orden global uno.

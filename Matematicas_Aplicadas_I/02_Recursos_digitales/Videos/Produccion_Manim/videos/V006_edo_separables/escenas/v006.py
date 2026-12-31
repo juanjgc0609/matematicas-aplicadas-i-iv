@@ -1,6 +1,6 @@
 """V006 — Ecuaciones separables: el enfriamiento de Newton. Nueve escenas.
 
-Guion canónico: ``Guiones/V006_EDO_SEPARABLES``. Laboratorio 3: T'=-0.35(T-22),
+Guion canónico: ``Guiones/V006_EDO_SEPARABLES``. Caso de referencia: T'=-0.35(T-22),
 T(0)=80; Euler explícito y ajuste exploratorio del Cuaderno 12 (semilla 7).
 """
 
@@ -215,11 +215,11 @@ class E04Separar(V006):
         self.cierre()
 
 
-class E05CasoLaboratorio(V006):
+class E05CasoReferencia(V006):
     numero = 5
 
     def construct(self):
-        self.add(titulo("la solución exacta del caso de laboratorio"))
+        self.add(titulo("la solución exacta del caso de referencia"))
         ax = plano_temp(colocar=lambda a: a.to_edge(LEFT, buff=0.7).shift(DOWN * 0.35), ancho=7.6)
         self.add(ax, marcas(ax), rotulos(ax), ambiente(ax))
         self.cue("sustituyamos los valores")
@@ -394,8 +394,8 @@ class E08Estabilidad(V006):
                 rastro.add(arco, nuevo)
                 self.play(Create(arco), FadeIn(nuevo), run_time=0.28)
                 x = xn
-        self.cue("los cuatro pasos del laboratorio")
-        lab = VGroup(txt("laboratorio", 19, MINT), tex(r"hk=0.7,\ 0.35,\ 0.175,\ 0.0875", 0.55, MINT),
+        self.cue("los cuatro pasos de la tabla")
+        lab = VGroup(txt("caso de referencia", 19, MINT), tex(r"hk=0.7,\ 0.35,\ 0.175,\ 0.0875", 0.55, MINT),
                      tex(r"\text{estable: }0<hk<2", 0.5, MUTED), tex(r"\text{monótono: }0<hk\le1", 0.5, MUTED))
         lab.arrange(DOWN, aligned_edge=LEFT, buff=0.12).to_edge(DOWN, buff=0.35).to_edge(RIGHT, buff=0.5)
         self.play(FadeIn(lab), run_time=0.8)

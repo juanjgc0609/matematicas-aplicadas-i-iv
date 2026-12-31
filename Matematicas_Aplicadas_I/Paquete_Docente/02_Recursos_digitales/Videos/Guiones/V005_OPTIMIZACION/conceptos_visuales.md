@@ -7,7 +7,7 @@ Abrir con tres evaluaciones de la función sin mostrar la curva. La sorpresa del
 ## Secuencia visual
 
 1. Eje q∈[1,10] con J(1)=50.4, J(5.5)=21.1909, J(10)=45; curva todavía oculta. Pausa para predecir.
-2. Diagrama 2D de bomba y volumen fijo; q controla una penalización creciente y otra decreciente. Rotular «modelo idealizado del Laboratorio 2».
+2. Diagrama 2D de bomba y volumen fijo; q controla una penalización creciente y otra decreciente. Rotular «modelo idealizado».
 3. Construir las curvas `a q²` y `b/q` y después la suma `J(q)`.
 4. Animar tangentes de pendientes contrarias que se cancelan en q*. Mostrar componentes ≈6.30 y 12.60 (razón 1:2): no se igualan los costos.
 5. Mostrar convexidad, punto crítico y extremos; diferenciar candidato libre de mínimo restringido.
@@ -21,7 +21,7 @@ Abrir con tres evaluaciones de la función sin mostrar la curva. La sorpresa del
 - Modelo base: `J(q)=0.4q²+50/q`, q∈[1,10].
 - `q*=3.96850263`, `J(q*)≈18.89881575`.
 - En q*: componentes ≈6.30 y 12.60; pendientes marginales se compensan.
-- Escenario b=900: q* libre≈10.4004, mínimo restringido q=10 y J=130. Rotularlo como diagnóstico, no como rango del laboratorio.
+- Escenario b=900: q* libre≈10.4004, mínimo restringido q=10 y J=130. Rotularlo como diagnóstico, no como rango del caso base.
 - `bounded` no se debe llamar «implementación manual de sección áurea».
 
 ## Tecnología

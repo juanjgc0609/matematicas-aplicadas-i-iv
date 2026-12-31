@@ -1,6 +1,6 @@
 """V005 — Optimización: el caudal que minimiza un costo. Nueve escenas.
 
-Guion canónico: ``Guiones/V005_OPTIMIZACION``. Modelo ilustrativo del Laboratorio 2,
+Guion canónico: ``Guiones/V005_OPTIMIZACION``. Modelo ilustrativo del episodio,
 J(q)=a q²+b/q con a=0.4, b=50, q∈[1,10]; unidades sin especificar.
 """
 
@@ -124,7 +124,7 @@ class E02DosEfectos(V005):
         self.play(q.animate.set_value(1.3), run_time=1.8)
         self.cue("la suma de dos efectos")
         self.play(q.animate.set_value(4.0), run_time=1.2)
-        rotulo = nota("modelo idealizado del Laboratorio 2", MUTED, 15).to_edge(DOWN, buff=0.25)
+        rotulo = nota("modelo idealizado", MUTED, 15).to_edge(DOWN, buff=0.25)
         self.play(FadeIn(rotulo), run_time=0.5)
         self.cue("dentro de un intervalo admisible")
         limites = VGroup(tex("1", 0.5, MINT).next_to(riel.get_start(), DOWN, buff=0.15),
@@ -317,7 +317,7 @@ class E07BusquedaNumerica(V005):
         self.add(titulo("la búsqueda numérica y sus hipótesis"))
         cols = VGroup(*[Rectangle(width=4.0, height=4.6, stroke_color=FAINT, fill_color=PANEL, fill_opacity=0.4) for _ in range(3)])
         cols.arrange(RIGHT, buff=0.3).shift(DOWN * 0.35)
-        cabs = VGroup(txt("candidato analítico", 19, MINT), txt("Laboratorio 2: bounded", 19, CYAN),
+        cabs = VGroup(txt("candidato analítico", 19, MINT), txt("SciPy: bounded", 19, CYAN),
                       txt("Cuaderno 9", 19, VIOLET))
         for c, t in zip(cols, cabs):
             t.next_to(c.get_top(), DOWN, buff=0.2)

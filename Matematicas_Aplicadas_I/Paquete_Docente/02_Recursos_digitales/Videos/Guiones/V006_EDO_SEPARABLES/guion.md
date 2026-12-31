@@ -5,7 +5,7 @@
 **ID curricular:** `VID-MAI-U3-01`  
 **Resultado de aprendizaje:** RA5  
 **Cuadernos:** Cuaderno 12 — Ecuaciones diferenciales separables, método de Euler y calibración  
-**Laboratorio:** Laboratorio 3 — Acumulación, cuadratura y simulación de un proceso de enfriamiento  
+**Laboratorio:** Laboratorio 3 — Un tanque de agua lluvia que no se desborde (aplica separación de variables y Euler; el episodio usa un caso propio de enfriamiento)  
 **Entregas:** Entrega 6 — Cuadratura, calibración y problemas de valor inicial; Entrega 7 — Integración y modelos con condición inicial  
 **Simuladores:** `simulador_edo_separable.html` (vaciado de un tanque con Euler y Heun)  
 **Estado:** guion de trabajo v1.6; pendiente de aprobación editorial; sin voz ni animación producidas.  
@@ -25,7 +25,7 @@ Que el estudiante formule y resuelva una ecuación diferencial separable con con
 
 **Narración**
 
-Imagina un objeto que empieza a ochenta grados Celsius dentro de un ambiente a veintidós. En ese instante, el modelo del laboratorio le asigna una rapidez inicial de enfriamiento de veinte coma tres grados por unidad de tiempo.
+Imagina un objeto que empieza a ochenta grados Celsius dentro de un ambiente a veintidós. En ese instante, el modelo le asigna una rapidez inicial de enfriamiento de veinte coma tres grados por unidad de tiempo.
 
 Hagamos una predicción extrema: ¿qué pasaría si esa rapidez permaneciera constante durante doce unidades? La extrapolación lineal daría menos ciento sesenta y tres coma seis grados. Un objeto que se enfría en un ambiente a veintidós no puede seguir perdiendo temperatura a la misma rapidez todo el tiempo.
 
@@ -67,7 +67,7 @@ $$
 
 **Fidelidad**
 
-`k` tiene unidades inversas a la unidad temporal del modelo. No llamar minutos u horas al eje del Laboratorio 3.
+`k` tiene unidades inversas a la unidad temporal del modelo. No llamar minutos u horas al eje del modelo.
 
 ## Escena 3 — La condición inicial selecciona una solución única
 
@@ -75,7 +75,7 @@ $$
 
 La ecuación describe cómo cambia la temperatura, pero todavía no determina una sola trayectoria. Necesitamos conocer el estado desde el que comienza el proceso.
 
-En el Laboratorio tres, el ambiente está a veintidós grados y el objeto empieza a ochenta. Esa condición inicial selecciona la solución que atraviesa el punto correspondiente del plano tiempo-temperatura.
+En nuestro caso, el ambiente está a veintidós grados y el objeto empieza a ochenta. Esa condición inicial selecciona la solución que atraviesa el punto correspondiente del plano tiempo-temperatura.
 
 Como el lado derecho depende de la temperatura de forma afín, y por tanto Lipschitz, el teorema de existencia y unicidad garantiza una sola trayectoria para cada condición inicial. Cambiar la temperatura inicial produce otra solución de la misma ecuación.
 
@@ -117,11 +117,11 @@ $$
 
 No perder la solución de equilibrio al dividir. La solución exponencial no estacionaria requiere `T_0≠T_a`, con `k` y `T_a` constantes.
 
-## Escena 5 — La solución exacta del caso de laboratorio
+## Escena 5 — La solución exacta del caso de referencia
 
 **Narración**
 
-Sustituyamos los valores del laboratorio: ambiente de veintidós grados, temperatura inicial de ochenta y k igual a cero coma treinta y cinco por unidad de tiempo.
+Sustituyamos los valores del caso: ambiente de veintidós grados, temperatura inicial de ochenta y k igual a cero coma treinta y cinco por unidad de tiempo.
 
 Después de doce unidades, el modelo predice aproximadamente veintidós coma ochenta y siete grados. La diferencia con el ambiente se ha reducido a menos de un grado. Por eso la curva cae con rapidez al principio y después se aplana: la propia ecuación explica la forma.
 
@@ -135,7 +135,7 @@ Dibujar la solución exacta `T(t)=22+58e^(−0.35t)` y mover un marcador hasta `
 
 **Fidelidad**
 
-No asignar unidad física al tiempo. Resultado analítico del Laboratorio 3.
+No asignar unidad física al tiempo. Resultado analítico del caso de referencia.
 
 ## Escena 6 — Euler: caminar sobre el campo de pendientes
 
@@ -192,19 +192,19 @@ Razones de errores `0.827461/0.539839≈1.53`, `0.539839/0.296522≈1.82`, `0.29
 
 Para esta ecuación, Euler multiplica en cada paso el exceso de temperatura por uno menos h por k. Si ese factor queda entre cero y uno, el exceso disminuye sin cambiar de signo. Si es negativo, la aproximación cruza el ambiente en cada paso y alterna de lado. Si su valor absoluto supera uno, la amplitud crece y el método se vuelve inestable.
 
-Los cuatro pasos del laboratorio están en el régimen monótono. Los otros regímenes son pruebas diagnósticas: muestran lo que podría ocurrir si el paso fuera demasiado grande. No describen un objeto que realmente oscila alrededor de la temperatura ambiente; describen el comportamiento del algoritmo.
+Los cuatro pasos de la tabla están en el régimen monótono. Los otros regímenes son pruebas diagnósticas: muestran lo que podría ocurrir si el paso fuera demasiado grande. No describen un objeto que realmente oscila alrededor de la temperatura ambiente; describen el comportamiento del algoritmo.
 
 **Dirección visual**
 
-Sobre una recta del exceso `T_n−T_a`, aplicar el factor `1−hk`: contracción positiva, multiplicación negativa con amplitud decreciente y amplificación. Un panel separado mantiene los valores del laboratorio; otro muestra los casos diagnósticos.
+Sobre una recta del exceso `T_n−T_a`, aplicar el factor `1−hk`: contracción positiva, multiplicación negativa con amplitud decreciente y amplificación. Un panel separado mantiene los valores del caso de referencia; otro muestra los casos diagnósticos.
 
 **Formulación y datos en pantalla**
 
-`T_(n+1)−T_a=(1−hk)(T_n−T_a)`; estable si `0<hk<2`; monótono si `0<hk≤1`; laboratorio `hk=0.7, 0.35, 0.175, 0.0875`.
+`T_(n+1)−T_a=(1−hk)(T_n−T_a)`; estable si `0<hk<2`; monótono si `0<hk≤1`; caso de referencia `hk=0.7, 0.35, 0.175, 0.0875`.
 
 **Fidelidad**
 
-Estabilidad lineal de Euler para esta ecuación: `0<hk<2`; acercamiento monótono desde arriba para `0<hk≤1`. En el laboratorio, `hk={0.7,0.35,0.175,0.0875}`, todos entre cero y uno.
+Estabilidad lineal de Euler para esta ecuación: `0<hk<2`; acercamiento monótono desde arriba para `0<hk≤1`. En el caso de referencia, `hk={0.7,0.35,0.175,0.0875}`, todos entre cero y uno.
 
 ## Escena 9 — Ajustar parámetros no es conocerlos
 
