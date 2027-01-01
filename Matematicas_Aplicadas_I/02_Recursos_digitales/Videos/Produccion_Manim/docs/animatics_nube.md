@@ -1,4 +1,4 @@
-# Animatics producidos en la nube (diciembre de 2026)
+# Animatics producidos en la nube (diciembre de 2026 y enero de 2027)
 
 Este documento registra qué se construyó fuera del portátil de producción y qué falta unir con los materiales locales (voz, cortinilla, máster). Los episodios V000 y V001 no se tocaron.
 
@@ -44,6 +44,20 @@ En la nube se usó Manim Community 0.22.1, TeX Live con `dvisvgm` y la fuente La
 | V011 Optimización multivariable (II) | 10 | 6 min 42 s | animatic completo, revisado por cuadros |
 | V012 Integrales dobles y triples (II) | 9 | 5 min 3 s | animatic completo, revisado por cuadros |
 | V013 Área de superficies y cubatura (II) | 8 | 5 min 10 s | animatic rehecho completo con el nuevo guion (enero de 2027), revisado por cuadros |
+| V014 Sistemas lineales y condicionamiento (III) | 8 | 6 min 7 s | animatic completo (enero de 2027), revisado por cuadros |
+| V015 Subespacios y ortogonalidad (III) | 8 | 6 min 4 s | animatic completo (enero de 2027), revisado por cuadros |
+| V016 Mínimos cuadrados (III) | 8 | 7 min 5 s | animatic completo (enero de 2027), revisado por cuadros |
+| V017 Espectro y SVD (III) | 9 | 6 min 22 s | animatic completo (enero de 2027), revisado por cuadros |
+| V018 Problemas inversos (III) | 8 | 6 min 35 s | animatic completo (enero de 2027), revisado por cuadros |
+| V019 Mínimos cuadrados no lineales (III) | 8 | 6 min 28 s | animatic completo (enero de 2027), revisado por cuadros |
+| V020 PCA y análisis de datos (III) | 9 | 7 min 6 s | animatic completo (enero de 2027), revisado por cuadros |
+| V021 EDO y problemas de valor inicial (IV) | 8 | 4 min 28 s | animatic completo (enero de 2027), revisado por cuadros |
+| V022 Heun, Runge-Kutta y error (IV) | 8 | 4 min 36 s | animatic completo (enero de 2027), revisado por cuadros |
+| V023 Sistemas lineales y retratos de fase (IV) | 8 | 4 min 20 s | animatic completo (enero de 2027), revisado por cuadros |
+| V024 Rigidez y estabilidad numérica (IV) | 8 | 4 min 37 s | animatic completo (enero de 2027), revisado por cuadros |
+| V025 Sistemas no lineales y equilibrios (IV) | 8 | 3 min 58 s | animatic completo (enero de 2027), revisado por cuadros |
+| V026 Lyapunov, energía y bifurcaciones (IV) | 9 | 5 min 11 s | animatic completo (enero de 2027), revisado por cuadros |
+| V027 Calibración y validación (IV) | 8 | 4 min 16 s | animatic completo (enero de 2027), revisado por cuadros |
 
 ## Qué falta unir en el portátil
 

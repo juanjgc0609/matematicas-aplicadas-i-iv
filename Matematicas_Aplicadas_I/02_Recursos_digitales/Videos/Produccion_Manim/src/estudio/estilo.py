@@ -40,7 +40,10 @@ def tex(s: str, scale: float = 0.8, color=WHITE, **kw) -> MathTex:
 
 def titulo(s: str, color=MUTED) -> Text:
     """Rótulo superior en versalitas, como en los finales de la serie."""
-    return txt(s.upper(), 21, color, weight="SEMIBOLD").to_edge(UP, buff=0.32)
+    t = txt(s.upper(), 21, color, weight="SEMIBOLD")
+    if t.width > 13.2:
+        t.scale_to_fit_width(13.2)
+    return t.to_edge(UP, buff=0.32)
 
 
 def nota(s: str, color=MUTED, size: int = 15) -> Text:
