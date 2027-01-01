@@ -49,7 +49,7 @@ La visualización debe construir la idea, no decorar la narración. Los siguient
 - **Entrada de la acción visual:** «ajustan el tamaño del paso según»
 - **Idea visual:** Mostrar una malla densa en una zona de cambio rápido y una malla más abierta donde la curva es suave, con el ejemplo del Cuaderno 4 (y′=−2y+sin 3t, y(0)=1). Aparece un evento como línea horizontal y=0.5 y el punto donde la trayectoria lo cruza (t≈0.855). Panel lateral con rtol=1e−7 y atol=1e−9; no presentar esos valores como error global certificado.
 - **Inferencia matemática:** El control adaptativo distribuye el esfuerzo de cómputo donde el estimador local lo necesita.
-- **Datos/fórmulas:** Cuaderno 4: solve_ivp con rtol=1e−7, atol=1e−9 y evento y=0.5 (t≈0.855, sección 4); Entrega 4 para eventos; no prometer cota global automática.
+- **Datos/fórmulas:** Cuaderno 4: solve_ivp con rtol=1e−7, atol=1e−9 y evento y=0.5 (t≈0.855, sección 5); Entrega 4 para eventos; no prometer cota global automática.
 
 ## S08 — Elegir un método es justificar una decisión
 - **Ancla de voz:** En el Cuaderno cuatro y en la Entrega dos compararás métodos con una misma ecuación y observarás cómo cambia el error al refinar el paso.

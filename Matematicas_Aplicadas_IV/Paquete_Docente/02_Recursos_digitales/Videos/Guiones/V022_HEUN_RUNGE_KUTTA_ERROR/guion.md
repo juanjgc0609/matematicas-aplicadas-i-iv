@@ -165,7 +165,7 @@ Mostrar una malla densa en una zona de cambio rápido y una malla más abierta d
 
 **Formulación y datos en pantalla**
 
-`Cuaderno 4: solve_ivp con rtol=1e−7, atol=1e−9 y evento y=0.5 (t≈0.855, sección 4); Entrega 4 para eventos; no prometer cota global automática.`
+`Cuaderno 4: solve_ivp con rtol=1e−7, atol=1e−9 y evento y=0.5 (t≈0.855, sección 5); Entrega 4 para eventos; no prometer cota global automática.`
 
 **Qué debe comprenderse**
 
