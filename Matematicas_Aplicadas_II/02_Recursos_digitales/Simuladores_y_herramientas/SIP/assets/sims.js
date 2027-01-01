@@ -344,4 +344,32 @@ quiz:[Q(R`Con la regla de Gauss de $n$ nodos por eje, ¿para qué polinomios es 
  Q('Al pasar del punto medio con $n=8$ a $n=16$, el error se divide aproximadamente entre',['$2$','$4$','$16$'],1,R`El error de la regla de producto del punto medio es de orden $h^2$.`)]};
 }
 
+/* ───── vectores: producto punto, proyección, normas y equilibrio ───── */
+{const R=String.raw,rad=Math.PI/180;
+const nrm=(x,y,k)=>k==='1'?Math.abs(x)+Math.abs(y):k==='inf'?Math.max(Math.abs(x),Math.abs(y)):Math.hypot(x,y);
+const bola=k=>k==='1'?[[1,0],[0,1],[-1,0],[0,-1],[1,0]]:k==='inf'?[[1,1],[-1,1],[-1,-1],[1,-1],[1,1]]:Array.from({length:121},(_,i)=>[Math.cos(i*Math.PI/60),Math.sin(i*Math.PI/60)]);
+const flecha=(a,x0,y0,x1,y1,c,w=3)=>{a.line(x0,y0,x1,y1,c,{w});const h=Math.atan2(y1-y0,x1-x0),s=.18;for(const k of[2.7,-2.7])a.line(x1,y1,x1+s*Math.cos(h+k),y1+s*Math.sin(h+k),c,{w})};
+S.vectores_proyeccion={title:'Producto punto, proyecciones y normas',short:'Arrastra dos vectores: ángulo, proyección, normas y un problema de equilibrio.',
+eq:[R`u\cdot v=\|u\|_2\|v\|_2\cos\theta`,R`\operatorname{proy}_vu=\dfrac{u\cdot v}{v\cdot v}\,v`],
+controls:[rng('ux','$u_1$',-3,3,.05,2.5),rng('uy','$u_2$',-3,3,.05,1),rng('vx','$v_1$',-3,3,.05,1),rng('vy','$v_2$',-3,3,.05,2),seg('norma','Norma',[['1','$\\|\\cdot\\|_1$'],['2','$\\|\\cdot\\|_2$'],['inf','$\\|\\cdot\\|_\\infty$']],'2'),
+ rng('al',R`Ángulo del cable izquierdo $\alpha$`,1,89,1,30,v=>v+R`^\circ`),rng('be',R`Ángulo del cable derecho $\beta$`,1,89,1,30,v=>v+R`^\circ`)],
+cases:[['Ortogonales',{ux:2,uy:1,vx:-1,vy:2}],['Ángulo obtuso',{ux:2.5,uy:.5,vx:-1.5,vy:1}],['Cables casi horizontales',{al:5,be:5}]],
+calc:p=>{const dot=p.ux*p.vx+p.uy*p.vy,nu=Math.hypot(p.ux,p.uy),nv=Math.hypot(p.vx,p.vy),c=nv>1e-9?dot/(nv*nv):0,px=c*p.vx,py=c*p.vy,th=nu*nv>1e-12?Math.acos(Math.max(-1,Math.min(1,dot/(nu*nv)))):NaN,
+ W=200,a=p.al*rad,b=p.be*rad,T1=W*Math.cos(b)/Math.sin(a+b),T2=W*Math.cos(a)/Math.sin(a+b);return{dot,nu,nv,px,py,th,W,a,b,T1,T2}},
+views:[{tab:'Producto punto y proyección',xlab:'$x_1$',ylab:'$x_2$',note:'Arrastre las puntas de $u$ y $v$. La proyección es la sombra de $u$ sobre la recta de $v$; el residuo es perpendicular a $v$.',
+ legend:[[B,'$u$'],[A,'$v$'],[G,R`$\operatorname{proy}_vu$`],[P,'residuo','dash']],
+ scene:(d,p)=>({x:[-3.4,3.4],y:[-3.2,3.2],equal:true,handles:[{x:p.ux,y:p.uy,c:B,drag:(x,y)=>({ux:x,uy:y})},{x:p.vx,y:p.vy,c:A,drag:(x,y)=>({vx:x,vy:y})}],
+  draw:a=>{if(d.nv>1e-9)a.line(-4*p.vx/d.nv,-4*p.vy/d.nv,4*p.vx/d.nv,4*p.vy/d.nv,D,{w:1,dash:'3 4'});flecha(a,0,0,p.vx,p.vy,A);flecha(a,0,0,p.ux,p.uy,B);flecha(a,0,0,d.px,d.py,G,2.4);a.line(d.px,d.py,p.ux,p.uy,P,{w:1.8,dash:'5 4'})}})},
+ {tab:'Normas',xlab:'$x_1$',ylab:'$x_2$',note:'La figura es la bola unitaria de la norma elegida: los vectores de norma uno. El vector $u$ escalado a norma uno cae sobre ella.',
+ scene:(d,p)=>{const n=nrm(p.ux,p.uy,p.norma)||1;return{x:[-3.4,3.4],y:[-3.2,3.2],equal:true,handles:[{x:p.ux,y:p.uy,c:B,drag:(x,y)=>({ux:x,uy:y})}],
+  draw:a=>{for(const k of['1','2','inf'])a.poly(bola(k),k===p.norma?G:D,{w:k===p.norma?2.6:1});flecha(a,0,0,p.ux,p.uy,B);a.dot(p.ux/n,p.uy/n,G,6)}}}},
+ {tab:'Equilibrio de una lámpara',xlab:'$x$',ylab:'$y$',note:R`Las tres fuerzas suman cero. Baje los ángulos de los cables: cuando $\alpha+\beta\to0$, las tensiones crecen sin límite.`,legend:[[B,'$T_1$'],[A,'$T_2$'],[P,'peso']],
+ scene:(d,p)=>{const k=1/200;return{x:[-2.2,2.2],y:[-1.6,1.6],equal:true,draw:a=>{const t1=[-d.T1*Math.cos(d.a)*k,d.T1*Math.sin(d.a)*k],t2=[d.T2*Math.cos(d.b)*k,d.T2*Math.sin(d.b)*k],cl=v=>v.map(z=>Math.max(-2.1,Math.min(2.1,z)));
+  flecha(a,0,0,...cl(t1),B);flecha(a,0,0,...cl(t2),A);flecha(a,0,0,0,-d.W*k,P);a.dot(0,0,I,6)}}}}],
+values:(d,p)=>[[R`$u\cdot v$`,f(d.dot,3)],[R`$\theta$`,Number.isFinite(d.th)?f(d.th/rad,1)+R`^\circ`:'no definido'],[R`$\|u\|_1,\ \|u\|_2,\ \|u\|_\infty$`,[f(nrm(p.ux,p.uy,'1'),3),f(d.nu,3),f(nrm(p.ux,p.uy,'inf'),3)].join(', ')],[R`$T_1,\ T_2$ (N)`,f(d.T1,1)+', '+f(d.T2,1)]],
+msg:(d,p)=>Math.abs(d.dot)<1e-9?R`$u\cdot v=0$: los vectores son ortogonales y la proyección es el vector cero.`:d.dot<0?R`$u\cdot v<0$: el ángulo es obtuso y la proyección apunta en sentido contrario a $v$.`:R`Con los cables a $${p.al}^\circ$ y $${p.be}^\circ$ la lámpara de 200 N exige tensiones de $${f(d.T1,0)}$ y $${f(d.T2,0)}$ N.`,
+notes:[R`La desigualdad de Cauchy–Schwarz, $|u\cdot v|\le\|u\|_2\|v\|_2$, garantiza que el coseno esté entre $-1$ y $1$.`,R`Las normas $\|\cdot\|_1$, $\|\cdot\|_2$ y $\|\cdot\|_\infty$ miden distinto pero son equivalentes: $\|u\|_\infty\le\|u\|_2\le\|u\|_1\le2\|u\|_\infty$ en el plano.`],
+quiz:[Q(R`Si $u\cdot v<0$, el ángulo entre $u$ y $v$ es`,['agudo','recto','obtuso'],2,R`$\cos\theta<0$.`),Q('Con cables a 5° de la horizontal, cada tensión es aproximadamente',['la mitad del peso','el peso','casi seis veces el peso'],2,R`$T=\frac{W}{2\sin5^\circ}\approx5.7\,W$.`)]};
+}
+
 window.SIMS=S})();

@@ -267,5 +267,56 @@ hook('interpolacion','Error',(sc,d,p,st)=>{if(!Object.keys(st.dy).length)st.lock
 hook('raices','Error por iteración',(sc,d,p)=>{const dr=sc.draw;sc.draw=a=>{a.vline(p.it,AMB);dr.call(sc,a)};sc.handles=[{mode:'vx',x:p.it,y:1e-6,c:AMB,drag:u=>({it:Math.max(1,Math.min(25,Math.round(u)))})}]},'Arrastra la línea vertical: más o menos iteraciones.');
 hook('convergencia_error','Orden observado',(sc,d,p,st)=>{if(!st.shown)return;const l=d.r.newton;if(l.length<2)return;const lg=v=>Math.log10(Math.max(v,1e-16));
  sc.handles=[...(sc.handles||[]),{x:lg(l[0].error),y:lg(l[1].error),c:BLUE,drag:u=>({x0:ROOT+(p.x0>=ROOT?1:-1)*10**Math.min(u,1)})}]},R`Arrastra el primer punto azul para cambiar el inicio $x_0$. Puntos paralelos a $p=1$: orden lineal. A $p=2$: cuadrático.`)}
+/* ───── Romberg en la comparación de cuadraturas ───── */
+{const s=S.cuadratura_comparada;
+const trapN=n=>{const h=2/n;let q=(gf(0)+gf(2))/2;for(let i=1;i<n;i++)q+=gf(i*h);return q*h};
+const romberg=K=>{const T=[];for(let k=0;k<=K;k++){T.push([trapN(2**k)]);for(let j=1;j<=k;j++)T[k].push(T[k][j-1]+(T[k][j-1]-T[k-1][j-1])/(4**j-1))}return T};
+s.views.push({tab:'Romberg',table:()=>{const T=romberg(5);return[['Trapecios','$R_{k,0}$','$R_{k,1}$ (Simpson)','$R_{k,2}$','$R_{k,3}$','Error de la diagonal'],T.map((r,k)=>[String(2**k),...[0,1,2,3].map(j=>r[j]===undefined?'':f(r[j],10)),e2(Math.abs(r[r.length-1]-REF))])]}});
+s.notes.push(R`La pestaña Romberg aplica la extrapolación de Richardson a la regla del trapecio: cada columna cancela el siguiente término del error, $R_{k,j}=R_{k,j-1}+\dfrac{R_{k,j-1}-R_{k-1,j-1}}{4^j-1}$. La primera extrapolación coincide con Simpson.`);
+}
+/* ───── integrales sobre intervalos no acotados ───── */
+{const s=S.cuadratura_avanzada,c0=s.calc,v0=s.views[0],m0=s.msg,val0=s.values,C0=8,KE=.25,AUC=C0/KE,conc=t=>C0*Math.exp(-KE*t);
+s.title='Cuadratura adaptativa e intervalos no acotados';s.short='Más muestras donde la curva es difícil y control de la cola truncada.';
+s.eq.push(R`\int_0^\infty C_0e^{-kt}\,dt\approx\int_0^{T}C_0e^{-kt}\,dt`);
+s.controls.unshift({id:'caso',label:'Caso',options:[['punta','Punta'],['cola','Intervalo no acotado']],value:'punta'});
+s.controls.push({...rng('T',R`Corte $T$ (h)`,4,60,1,12,v=>v),show:p=>p.caso==='cola'});
+s.controls.forEach(c=>{if(c.id==='c'||c.id==='tol')c.show=p=>p.caso!=='cola'});
+s.cases.push(['Cola larga',{caso:'cola',T:12}],['Cola corta',{caso:'cola',T:48}]);
+s.calc=p=>{if(p.caso!=='cola')return c0(p);const n=40,h=p.T/n;let q=(conc(0)+conc(p.T))/2;for(let i=1;i<n;i++)q+=conc(i*h);q*=h;const ex=C0/KE*(1-Math.exp(-KE*p.T));return{cola:true,trap:q,ex,tail:AUC-ex}};
+s.views[0]={...v0,scene:(d,p,st)=>d.cola?{x:[-1,62],y:[-.4,8.6],draw:a=>{a.area(conc,0,p.T,'#5cc0ee55');a.area(conc,p.T,62,'#f58a9b44');a.fn(conc,INK,{from:0,to:62});a.vline(p.T,ROSE)},handles:[{mode:'vx',x:p.T,y:0,c:ROSE,drag:u=>({T:Math.max(4,Math.min(60,Math.round(u)))})}]}:v0.scene(d,p,st)};
+s.values=(d,p)=>d.cola?[['Exposición total exacta',f(AUC,4)+' mg·h/L'],[R`Integral hasta $T$`,f(d.ex,6)],['Trapecio con 40 tramos',f(d.trap,6)],['Cola despreciada',e2(d.tail)]]:val0(d,p);
+s.msg=(d,p)=>d.cola?R`La cola que se desprecia al cortar en $T=${p.T}$ h vale $\frac{C_0}{k}e^{-kT}=${num(d.tail,4)}$. Para que la cola sea menor que el error de la regla, el corte debe crecer como $\frac{1}{k}\ln\frac{C_0}{k\,\varepsilon}$.`:m0(d,p);
+s.notes.push(R`Para una integral sobre $[0,\infty)$ con un integrando que decae como $e^{-kt}$, el error total es el de la regla más el de la cola, $\frac{C_0}{k}e^{-kT}$. Las dos fuentes de error se controlan por separado.`);
+}
+/* ───── límites y continuidad ───── */
+{const FL={salto:{F:x=>x<1?x*x:x+1,L:[1,2],v:2,nom:'salto',tx:R`f(x)=\begin{cases}x^2&x<1\\x+1&x\ge1\end{cases}`},
+ evitable:{F:x=>Math.abs(x-1)<1e-12?NaN:(x*x-1)/(x-1),L:[2,2],v:NaN,nom:'evitable',tx:R`f(x)=\dfrac{x^2-1}{x-1}`},
+ infinita:{F:x=>1/(x-1),L:[-Infinity,Infinity],v:NaN,nom:'infinita',tx:R`f(x)=\dfrac{1}{x-1}`},
+ oscilante:{F:x=>Math.abs(x-1)<1e-12?NaN:Math.sin(1/(x-1)),L:[NaN,NaN],v:NaN,nom:'oscilante',tx:R`f(x)=\sin\dfrac{1}{x-1}`},
+ continua:{F:x=>Math.sqrt(x+3),L:[2,2],v:2,nom:'continua',tx:R`f(x)=\sqrt{x+3}`}};
+const DESC={salto:'Los límites laterales existen pero son distintos: discontinuidad de salto.',evitable:'El límite existe y vale 2, pero la función no está definida en 1: discontinuidad evitable.',infinita:'La función crece sin cota cerca de 1: discontinuidad infinita.',oscilante:'La función oscila sin acercarse a ningún valor: el límite no existe.',continua:'El límite existe y coincide con el valor de la función: es continua en 1.'};
+S.limites_continuidad={title:'Límites laterales y continuidad',short:'Acércate a un punto por cada lado y clasifica la discontinuidad.',
+eq:[R`\lim_{x\to a^-}f(x),\quad\lim_{x\to a^+}f(x)`,R`|x-a|<\delta\ \Rightarrow\ |f(x)-L|<\varepsilon`],
+controls:[{id:'fun',label:'Función',options:[['salto','Salto'],['evitable','Evitable'],['infinita','Infinita'],['oscilante','Oscilante'],['continua','Continua']],value:'salto'},rng('k',R`Distancia al punto $10^{-k}$`,0,6,.1,1,v=>num(10**-v,3)),rng('eps',R`Banda $\varepsilon$`,.01,1,.01,.3,v=>f(v,2))],
+cases:[['Salto',{fun:'salto',k:1}],['Evitable',{fun:'evitable',k:2}],['Oscilante',{fun:'oscilante',k:1.5}]],anim:['k',0,6,.1],
+calc:p=>{const q=FL[p.fun],h=10**-p.k,iz=q.F(1-h),de=q.F(1+h),tab=[1,2,3,4,5,6].map(j=>[10**-j,q.F(1-10**-j),q.F(1+10**-j)]);
+ let dl=null;if(p.fun==='evitable'||p.fun==='continua'){const L=2;for(let d=1;d>1e-7;d/=1.25){let ok=true;for(let i=1;i<=60;i++){const x=d*i/60;if(Math.abs(q.F(1-x)-L)>=p.eps||Math.abs(q.F(1+x)-L)>=p.eps){ok=false;break}}if(ok){dl=d;break}}}
+ return{q,h,iz,de,tab,dl}},
+views:[{tab:'Gráfica',xlab:'$x$',ylab:'$f(x)$',note:R`Los puntos ámbar y violeta son $f(1-h)$ y $f(1+h)$. Si el límite existe, la banda $L\pm\varepsilon$ y el intervalo $(1-\delta,1+\delta)$ muestran la definición.`,
+ legend:[[INK,'$f$'],[AMB,'por la izquierda','dot'],[VIO,'por la derecha','dot']],
+ scene:(d,p)=>({x:[-.2,2.2],y:p.fun==='infinita'?[-8,8]:[-1.3,3.6],handles:[{mode:'vx',x:1+d.h,y:0,c:VIO,drag:u=>({k:Math.max(0,Math.min(6,-Math.log10(Math.max(Math.abs(u-1),1e-6))))})}],
+  draw:a=>{if(d.dl){a.band(1-d.dl,1+d.dl,'#4fd1a11f');a.hline(2+p.eps,GRN);a.hline(2-p.eps,GRN)}
+   if(p.fun==='oscilante'){a.fn(d.q.F,INK,{from:-.2,to:.97,w:1.3});a.fn(d.q.F,INK,{from:1.03,to:2.2,w:1.3});const pts=[];for(let i=1;i<=4000;i++){const x=.97+.06*i/4000;if(Math.abs(x-1)>1e-4)pts.push([x,d.q.F(x)])}a.poly(pts,INK,{w:.8})}
+   else{a.fn(d.q.F,INK,{from:-.2,to:.9999,w:2});a.fn(d.q.F,INK,{from:1.0001,to:2.2,w:2})}
+   if(Number.isFinite(d.q.v))a.dot(1,d.q.v,INK,5);else if(p.fun==='evitable')a.dot(1,2,'#0a0f1c',5);
+   if(Number.isFinite(d.iz))a.dot(1-d.h,d.iz,AMB,6);if(Number.isFinite(d.de))a.dot(1+d.h,d.de,VIO,6);a.vline(1,DIM)}})},
+ {tab:'Tabla',table:d=>[['$h$','$f(1-h)$','$f(1+h)$'],d.tab.map(([h,a,b],i)=>['$10^{-'+(i+1)+'}$',Number.isFinite(a)?f(a,6):'no definido',Number.isFinite(b)?f(b,6):'no definido'])]}],
+values:(d,p)=>[[R`$f(1-h)$`,Number.isFinite(d.iz)?f(d.iz,6):'no definido'],[R`$f(1+h)$`,Number.isFinite(d.de)?f(d.de,6):'no definido'],[R`$f(1)$`,Number.isFinite(d.q.v)?f(d.q.v,3):'no definido'],[R`$\delta$ para $\varepsilon$`,d.dl?num(d.dl,3):'no aplica']],
+msg:(d,p)=>DESC[p.fun]+(d.dl?R` Para $\varepsilon=${f(p.eps,2)}$ basta $\delta\approx${num(d.dl,3)}$.`:''),
+notes:[R`Una tabla de valores sugiere un límite pero no lo demuestra: la función oscilante muestra que unos pocos valores pueden engañar. La prueba usa las leyes de los límites, el teorema de compresión o la definición con $\varepsilon$ y $\delta$.`],
+quiz:[G('¿Qué tipo de discontinuidad tiene $f$ en 1 si los dos límites laterales existen y son distintos?',['evitable','de salto','infinita'],1,'Los dos lados llegan a valores distintos.'),
+ G(R`Si el límite existe pero $f(1)$ no está definido, la discontinuidad es`,['evitable','de salto','oscilante'],0,'Basta definir $f(1)$ como el límite.')]};
+}
+
 window.SIMS=S;
 })();

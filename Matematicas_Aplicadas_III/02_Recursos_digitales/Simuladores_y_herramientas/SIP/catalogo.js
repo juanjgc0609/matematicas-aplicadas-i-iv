@@ -1,1 +1,1 @@
-window.SIP_ORDER = ["condicionamiento", "subespacios", "proyeccion", "ortogonalizacion", "proyecciones_ajuste", "espectro_svd", "valores_propios_numericos", "espectro_iterativo", "regularizacion", "gauss_newton", "pca", "minimos_cuadrados_restricciones"];
+window.SIP_ORDER = ["condicionamiento", "subespacios", "proyeccion", "ortogonalizacion", "fourier_filtrado", "proyecciones_ajuste", "espectro_svd", "valores_propios_numericos", "espectro_iterativo", "regularizacion", "gauss_newton", "pca", "minimos_cuadrados_restricciones"];

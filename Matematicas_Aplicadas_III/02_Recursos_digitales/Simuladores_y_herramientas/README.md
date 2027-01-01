@@ -10,6 +10,7 @@ Explore los simuladores en el orden de los cuadernos del curso.
 - **Cuaderno 2. Independencia lineal y subespacios fundamentales** — [Cuatro subespacios fundamentales](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_III/simuladores/SIP/subespacios/index.html)
 - **Cuaderno 3. Ortogonalidad, proyecciones y factorización QR** — [Proyección y mínimos cuadrados](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_III/simuladores/SIP/proyeccion/index.html)
 - **Cuaderno 3. Ortogonalidad, proyecciones y factorización QR** — [Ortogonalización y QR](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_III/simuladores/SIP/ortogonalizacion/index.html)
+- **Cuaderno 3. Ortogonalidad, proyecciones y factorización QR** — [Bases ortogonales: Fourier y coseno](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_III/simuladores/SIP/fourier_filtrado/index.html)
 ## Unidad 2
 
 - **Cuaderno 4. Mínimos cuadrados y proyecciones** — [Mínimos cuadrados y residuos](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_III/simuladores/SIP/proyecciones_ajuste/index.html)

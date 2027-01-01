@@ -7,6 +7,7 @@ Explore los simuladores en el orden de los cuadernos del curso.
 ## Unidad 1
 
 - **Cuaderno 2. Sucesiones, series y convergencia** — [Sucesiones y series](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_I/simuladores/SIP/sucesiones_series/index.html)
+- **Cuaderno 3. Funciones, límites y continuidad** — [Límites laterales y continuidad](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_I/simuladores/SIP/limites_continuidad/index.html)
 - **Cuaderno 4. Error, convergencia y estabilidad** — [Error y orden de convergencia](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_I/simuladores/SIP/convergencia_error/index.html)
 - **Cuaderno 5. Raíces de ecuaciones e interpolación** — [Búsqueda de raíces](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_I/simuladores/SIP/raices/index.html)
 - **Cuaderno 5. Raíces de ecuaciones e interpolación** — [Interpolación polinómica](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_I/simuladores/SIP/interpolacion/index.html)
@@ -23,5 +24,5 @@ Explore los simuladores en el orden de los cuadernos del curso.
 - **Cuaderno 10. La integral definida y el teorema fundamental del cálculo** — [Sumas de Riemann](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_I/simuladores/SIP/sumas_riemann/index.html)
 - **Cuaderno 10. La integral definida y el teorema fundamental del cálculo** — [Energía acumulada](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_I/simuladores/SIP/integral_definida/index.html)
 - **Cuaderno 11. Cuadratura numérica** — [Comparación de cuadraturas](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_I/simuladores/SIP/cuadratura_comparada/index.html)
-- **Cuaderno 11. Cuadratura numérica** — [Simpson adaptativo](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_I/simuladores/SIP/cuadratura_avanzada/index.html)
+- **Cuaderno 11. Cuadratura numérica** — [Cuadratura adaptativa e intervalos no acotados](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_I/simuladores/SIP/cuadratura_avanzada/index.html)
 - **Cuaderno 12. Ecuaciones diferenciales separables, método de Euler y calibración** — [Vaciado de un tanque](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_I/simuladores/SIP/edo_separable/index.html)

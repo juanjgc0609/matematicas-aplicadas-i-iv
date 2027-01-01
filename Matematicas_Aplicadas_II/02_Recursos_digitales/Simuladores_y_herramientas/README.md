@@ -6,6 +6,7 @@ Explore los simuladores en el orden de los cuadernos del curso.
 
 ## Unidad 1
 
+- **Cuaderno 1. Vectores y operaciones** — [Producto punto, proyecciones y normas](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/vectores_proyeccion/index.html)
 - **Cuaderno 2. Matrices, transformaciones lineales y determinantes** — [Transformaciones lineales](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/transformaciones/index.html)
 - **Cuaderno 3. Datos, covarianza y sistemas lineales** — [Sistemas tridiagonales y métodos iterativos](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/sistemas_iterativos/index.html)
 - **Cuaderno 4. Funciones de varias variables: dominio, geometría, límites y continuidad** — [Funciones de dos variables](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/funciones_varias_variables/index.html)
