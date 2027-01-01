@@ -2,7 +2,7 @@
 
 ## Materiales curriculares primarios consultados
 
-`03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_01_vectores_operaciones.ipynb`; `03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_02_matrices_transformaciones_determinantes.ipynb`; `04_Evaluacion_de_resultados/Entregas/Entrega_01_vectores_matrices_transformaciones.ipynb`; `02_Recursos_digitales/Simuladores_y_herramientas/simulador_transformaciones.html`
+`03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_01_vectores_operaciones.ipynb`; `03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_02_matrices_transformaciones_determinantes.ipynb`; `04_Evaluacion_de_resultados/Entregas/Entrega_01_vectores_matrices_transformaciones.ipynb`; `02_Recursos_digitales/Simuladores_y_herramientas/SIP/transformaciones/index.html`
 
 ## Alcance de la correspondencia
 

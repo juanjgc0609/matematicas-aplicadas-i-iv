@@ -1,31 +1,21 @@
 # Videos conceptuales — Matemáticas Aplicadas III
 
-**Los videos se organizan por bloques conceptuales y preparan los laboratorios.** No se asigna un video a cada notebook o Entrega. V017 se estudia en U2 y puede retomarse como preparación transversal opcional en el Laboratorio 3 por sus conceptos de valores singulares.
+Los episodios se organizan por bloques conceptuales y apoyan laboratorios. Los guiones y storyboards están en revisión editorial; el sitio del curso publica únicamente los cortes finales disponibles.
 
-La carpeta contiene únicamente el catálogo y los identificadores; no incluye MP4 ni proyectos Manim.
+| Producción | ID curricular | Unidad | Bloque conceptual | Laboratorio relacionado | Estado |
+|---|---|---|---|---|---|
+| `V014` | `VID-MAIII-U1-01` | U1 | Cuando una solución no merece confianza | Lab1 | Guion y storyboard listos; revisión de narración pendiente |
+| `V015` | `VID-MAIII-U1-02` | U1 | Qué información sobrevive a una transformación | Lab2 | Guion y storyboard listos; revisión de narración pendiente |
+| `V016` | `VID-MAIII-U2-01` | U2 | Cuando una aproximación se convierte en una proyección | Lab2 | Guion y storyboard listos; revisión de narración pendiente |
+| `V017` | `VID-MAIII-U2-02` | U2 | Las direcciones que una matriz prefiere | Lab3 | Guion y storyboard listos; revisión de narración pendiente |
+| `V018` | `VID-MAIII-U3-01` | U3 | Reconstruir lo que los datos ya no distinguen | Lab3 | Guion y storyboard listos; revisión de narración pendiente |
+| `V019` | `VID-MAIII-U3-02` | U3 | Una curva puede ajustarse y aun así no contar toda la historia | Lab3 | Guion y storyboard listos; revisión de narración pendiente |
+| `V020` | `VID-MAIII-U3-03` | U3 | Encontrar la dirección que organiza los datos | Lab3 | Guion y storyboard listos; revisión de narración pendiente |
 
-## U1
-| Identificador | Bloque conceptual | Alcance | Estado |
-|---|---|---|---|
-| `VID-MAIII-U1-01` | Sistemas lineales, rango y sensibilidad | Ax=b, existencia, unicidad, rango, factorizaciones, condicionamiento y perturbaciones. | Guion escrito; audiovisual pendiente |
-| `VID-MAIII-U1-02` | Subespacios, bases y ortogonalidad | Espacios fundamentales, independencia, proyección, Gram–Schmidt y QR. | Guion escrito; audiovisual pendiente |
+## Cortes finales disponibles
 
-## U2
-| Identificador | Bloque conceptual | Alcance | Estado |
-|---|---|---|---|
-| `VID-MAIII-U2-01` | Mínimos cuadrados como proyección | Espacio columna, proyección, residuo, ecuaciones normales, QR, ajuste y validación. | Guion escrito; audiovisual pendiente |
-| `VID-MAIII-U2-02` | Espectro, diagonalización y SVD | Valores propios, formas cuadráticas, SVD, aproximación de bajo rango y métodos espectrales. Este ID ya figura en RA4 y se incorpora al catálogo. | Guion escrito; audiovisual pendiente |
+Todavía no hay MP4 finales para esta asignatura. Los siete guiones están disponibles para revisión editorial dentro del repositorio; esta etapa no incluye locución ni animación.
 
-## U3
-| Identificador | Bloque conceptual | Alcance | Estado |
-|---|---|---|---|
-| `VID-MAIII-U3-01` | Problemas inversos y regularización | Valores singulares pequeños, Tikhonov, elección de λ y estabilidad. | Guion escrito; audiovisual pendiente |
-| `VID-MAIII-U3-02` | Ajuste no lineal e identificabilidad | Jacobiano, Gauss–Newton, Levenberg–Marquardt, residuos y sensibilidad. | Guion escrito; audiovisual pendiente |
-| `VID-MAIII-U3-03` | PCA y validación | Covarianza, componentes, varianza explicada, reconstrucción, Mahalanobis y validación. | Guion escrito; audiovisual pendiente |
+## Producción
 
-## Uso en laboratorios
-- Laboratorio 1: V014.
-- Laboratorio 2: V015 y V016.
-- Laboratorio 3: V018, V019 y V020 como piezas propias de U3. V017 (U2) se ofrece como preparación transversal opcional para recordar SVD/direcciones débiles; no cambia de unidad ni añade evaluación.
-
-**Estado de producción:** únicamente guiones escritos. No hay voz ni renders publicados.
+Los 7 guiones de V014–020 están organizados en `Guiones/` dentro del repositorio. La etapa actual verifica narración y trazabilidad curricular; las escenas y la integración de audio se desarrollarán después de cerrar los guiones.

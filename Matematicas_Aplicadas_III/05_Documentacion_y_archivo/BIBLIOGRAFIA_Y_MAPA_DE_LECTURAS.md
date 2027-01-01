@@ -4,15 +4,13 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 
 ## Referencias principales
 
-**Lax, Peter D., & Maria Shea Terrell (2017).** *Multivariable Calculus with Applications*. Springer, Undergraduate Texts in Mathematics. Print ISBN 978-3-319-74072-0; eBook ISBN 978-3-319-74073-7. DOI https://doi.org/10.1007/978-3-319-74073-7. Capítulo 7, “Integration”, pp. 205–278: integración múltiple y cambios de variable; capítulo 8, “Line and Surface Integrals”, pp. 279–332; capítulo 9, “Divergence and Stokes’ Theorems and Conservation Laws”, pp. 333–385.
-
-**Boyd, Stephen, & Lieven Vandenberghe (2018).** *Introduction to Applied Linear Algebra: Vectors, Matrices, and Least Squares*. Cambridge University Press. ISBN 978-1-316-51896-0; DOI https://doi.org/10.1017/9781108583664. Capítulos 1–5: vectores, funciones lineales, normas, clustering e independencia; capítulos 6–11: matrices, sistemas, multiplicación e inversas; capítulos 12–19: mínimos cuadrados, ajuste de datos y mínimos cuadrados no lineales.
+**Boyd, Stephen, & Lieven Vandenberghe (2018).** *Introduction to Applied Linear Algebra: Vectors, Matrices, and Least Squares*. Cambridge University Press. ISBN 978-1-316-51896-0; DOI https://doi.org/10.1017/9781108583664. Capítulos 1–5: vectores, funciones lineales, normas, clustering e independencia; capítulos 6–11: matrices, sistemas, multiplicación e inversas; capítulos 12–19: mínimos cuadrados, ajuste de datos, mínimos cuadrados con restricciones (capítulo 16) y mínimos cuadrados no lineales.
 
 **Deisenroth, Marc Peter, A. Aldo Faisal, & Cheng Soon Ong (2020).** *Mathematics for Machine Learning*. Cambridge University Press. ISBN 978-1-108-47004-9. Capítulo 2: álgebra lineal, sistemas, espacios vectoriales, independencia, bases, rango y transformaciones; capítulo 3, §§3.1–3.8: normas, productos internos, ortogonalidad, bases ortonormales y proyecciones.
 
 **Hansen, Per Christian (2010).** *Discrete Inverse Problems: Insight and Algorithms*. Society for Industrial and Applied Mathematics. ISBN 978-0-89871-696-2; DOI https://doi.org/10.1137/1.9780898718836. Capítulos 1–3: motivación y discretización de problemas inversos; capítulo 4: métodos de regularización; capítulo 5: elección del parámetro; capítulo 6: regularización iterativa; capítulo 7: aplicaciones.
 
-**Marsden, Jerrold E., & Anthony J. Tromba (2012).** *Vector Calculus* (6th ed.). W. H. Freeman. Capítulo 4: funciones vectoriales y campos; capítulo 7: integrales sobre caminos y superficies; capítulo 8: teoremas integrales del cálculo vectorial.
+**Björck, Åke (1996).** *Numerical Methods for Least Squares Problems*. Society for Industrial and Applied Mathematics. DOI https://doi.org/10.1137/1.9781611971484. Capítulo 5: mínimos cuadrados con restricciones.
 
 **Nocedal, Jorge, & Stephen J. Wright (2006).** *Numerical Optimization* (2nd ed.). Springer. ISBN 978-0-387-30303-1; DOI https://doi.org/10.1007/978-0-387-40065-5. Capítulo 8: cálculo de derivadas; capítulo 10, §§10.1–10.3: mínimos cuadrados no lineales, Gauss–Newton y Levenberg–Marquardt.
 
@@ -97,11 +95,11 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 ::::{div}
 :class: academic-card
 
-**Cuaderno 8. Métodos numéricos espectrales y discos de Gershgorin**
+**Cuaderno 8. Cálculo numérico de valores propios y discos de Gershgorin**
 
 **Lectura principal.** Trefethen, L. N. y Bau, D. (1997). *Numerical Linear Algebra*. SIAM, lecciones 24 a 29.
 
-**Complemento.** Golub, G. H. y Van Loan, C. F. (2013). *Matrix Computations* (4.ª ed.). Johns Hopkins University Press, capítulos 7, 8 y 10. Langville, A. N. y Meyer, C. D. (2006). *Google's PageRank and Beyond*. Princeton University Press, capítulos 4 y 6.
+**Complemento.** Golub, G. H. y Van Loan, C. F. (2013). *Matrix Computations* (4.ª ed.). Johns Hopkins University Press, capítulos 7, 8 y 10. Timoshenko, S. P. y Gere, J. M. (1961). *Theory of Elastic Stability* (2.ª ed.). McGraw-Hill, capítulo 2.
 ::::
 
 ::::{div}
@@ -137,11 +135,11 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 ::::{div}
 :class: academic-card
 
-**Cuaderno 12. Campos vectoriales e integrales de línea y de superficie**
+**Cuaderno 12. Mínimos cuadrados con restricciones**
 
-**Lectura principal.** Marsden, J. E. y Tromba, A. J. (2012). *Vector Calculus* (6.ª ed.). W. H. Freeman, capítulos 7 y 8.
+**Lectura principal.** Boyd, S. y Vandenberghe, L. (2018). *Introduction to Applied Linear Algebra: Vectors, Matrices, and Least Squares*. Cambridge University Press, capítulo 16.
 
-**Complemento.** Lax, P. D. y Terrell, M. S. (2017). *Multivariable Calculus with Applications*. Springer, capítulos 8 y 9. Schey, H. M. (2005). *Div, Grad, Curl, and All That* (4.ª ed.). W. W. Norton, capítulos 2 a 4.
+**Complemento.** Björck, Å. (1996). *Numerical Methods for Least Squares Problems*. SIAM, capítulo 5. Lawson, C. L. y Hanson, R. J. (1995). *Solving Least Squares Problems*. SIAM, capítulos 20 a 23. Narasimhan, S. y Jordache, C. (2000). *Data Reconciliation and Gross Error Detection*. Gulf Publishing, capítulos 1 a 3.
 ::::
 
 ## Referentes curriculares y de implementación

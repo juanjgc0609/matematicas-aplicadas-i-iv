@@ -1,19 +1,24 @@
 # Simuladores interactivos — Matemáticas Aplicadas II
 
-Cada recurso se asigna a un cuaderno y enlaza con el HTML publicado en la carpeta digital del curso.
+Cada simulador acompaña un punto concreto de su cuaderno; el cuaderno indica en qué momento se abre. Esta lista reproduce la del sitio del curso.
 
-| Cuaderno | Recurso |
-|---:|---|
-| 2 | [Transformaciones lineales y determinante](../../../02_Recursos_digitales/Simuladores_y_herramientas/simulador_transformaciones.html) |
-| 3 | [Datos y cadenas de Markov](../../../02_Recursos_digitales/Simuladores_y_herramientas/simulador_markov.html) |
-| 4 | [Superficies y curvas de nivel](../../../02_Recursos_digitales/Simuladores_y_herramientas/simulador_funciones_varias_variables.html) |
-| 5 | [Gradiente y plano tangente](../../../02_Recursos_digitales/Simuladores_y_herramientas/simulador_gradiente_superficies.html) |
-| 6 | [Jacobiano, Hessiano y Taylor](../../../02_Recursos_digitales/Simuladores_y_herramientas/simulador_jacobiano_hessiano.html) |
-| 7 | [Optimización multivariable](../../../02_Recursos_digitales/Simuladores_y_herramientas/simulador_optimizacion_multivariable.html) |
-| 8 | [Newton multivariable](../../../02_Recursos_digitales/Simuladores_y_herramientas/simulador_newton_multivariable.html) |
-| 9 | [Suma de punto medio](../../../02_Recursos_digitales/Simuladores_y_herramientas/simulador_integracion_multiple.html) |
-| 10 | [Regiones y teorema de Fubini](../../../02_Recursos_digitales/Simuladores_y_herramientas/simulador_integrales_dobles_regiones.html) |
-| 11 | [Coordenadas y cambio de volumen](../../../02_Recursos_digitales/Simuladores_y_herramientas/simulador_integrales_triples_cambio.html) |
-| 12 | [Monte Carlo](../../../02_Recursos_digitales/Simuladores_y_herramientas/simulador_monte_carlo.html) |
+[Abrir índice de simuladores](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/index.html)
 
-El material es autocontenido y no carga servicios externos.
+## Unidad 1
+
+- **Cuaderno 1. Vectores y operaciones** — [Producto punto, proyecciones y normas](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/vectores_proyeccion/index.html)
+- **Cuaderno 2. Matrices, transformaciones lineales y determinantes** — [Transformaciones lineales](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/transformaciones/index.html)
+- **Cuaderno 3. Datos, covarianza y sistemas lineales** — [Sistemas tridiagonales y métodos iterativos](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/sistemas_iterativos/index.html)
+- **Cuaderno 4. Funciones de varias variables: dominio, geometría, límites y continuidad** — [Funciones de dos variables](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/funciones_varias_variables/index.html)
+## Unidad 2
+
+- **Cuaderno 5. Diferenciabilidad, derivadas parciales, gradiente y plano tangente** — [Gradiente y plano tangente](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/gradiente_superficies/index.html)
+- **Cuaderno 6. Regla de la cadena, Jacobiano y Hessiano** — [Jacobiano, Hessiano y Taylor](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/jacobiano_hessiano/index.html)
+- **Cuaderno 7. Extremos y optimización de funciones de varias variables** — [Optimización con y sin restricción](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/optimizacion_multivariable/index.html)
+- **Cuaderno 8. Newton multivariable y optimización numérica** — [Newton en varias variables](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/newton_multivariable/index.html)
+## Unidad 3
+
+- **Cuaderno 9. Integrales dobles sobre rectángulos** — [Integral doble por punto medio](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/integracion_multiple/index.html)
+- **Cuaderno 10. Integrales dobles sobre regiones generales** — [Fubini en una región triangular](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/integrales_dobles_regiones/index.html)
+- **Cuaderno 11. Integrales triples y cambio de variables** — [Cambio de coordenadas y Jacobiano](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/integrales_triples_cambio/index.html)
+- **Cuaderno 12. Área de superficies e integración numérica en varias dimensiones** — [Área de superficies y cubatura](https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/Matematicas_Aplicadas_II/simuladores/SIP/superficies_cubatura/index.html)

@@ -1,37 +1,19 @@
 # Videos conceptuales — Matemáticas Aplicadas I
 
-**Los videos se planifican para los laboratorios y se agrupan por bloques conceptuales de unidad.** No se asigna un video a cada Colab ni a cada cuaderno. Una pieza puede apoyar más de un laboratorio o retomarse cuando un concepto se profundiza en otra unidad.
+Los episodios se organizan por bloques conceptuales y apoyan los cuadernos y actividades del curso. El repositorio conserva guiones y fuentes de producción, y distingue las versiones históricas de los cortes alineados con los guiones vigentes.
 
-La carpeta permanece reservada para la integración posterior del repositorio audiovisual del equipo docente (Manim). En esta versión se incluyen únicamente el catálogo y los identificadores estables: no se incluyen MP4, proyectos Manim, scripts ni dependencias audiovisuales.
+| Producción | ID curricular | Unidad | Bloque conceptual | Recurso relacionado | Estado |
+|---|---|---|---|---|---|
+| `V000` | `VID-MAI-U2-01` | U2 | Cuando la frecuencia cambia demasiado rápido | Lab2 | Guion v1.5 vigente; nueve escenas por reconstruir. |
+| `V001` | `VID-MAI-U3-01` | U3 | La integral: sumar lo que cambia | Lab3 | Guion vigente y fuente visual de nueve escenas; ajustes de producción pendientes. |
+| `V002` | `VID-MAI-U1-01` | U1 | ¿Cuándo podemos confiar en una aproximación? | Lab1 | Guion y storyboard; revisión de narración pendiente. |
+| `V003` | `VID-MAI-U1-02` | U1 | Encontrar una raíz: cómo decide una calculadora | Lab1 | Guion y storyboard; revisión de narración pendiente. |
+| `V004` | `VID-MAI-U1-03` | U1 | Interpolar: construir lo que falta entre los datos | Lab1 | Guion y storyboard; revisión de narración pendiente. |
+| `V005` | `VID-MAI-U2-02` | U2 | El mejor punto: encontrar un mínimo bajo restricciones | Lab2 | Guion y storyboard; revisión de narración pendiente. |
+| `V006` | `VID-MAI-U3-02` | U3 | Enfriamiento: una regla de cambio y su trayectoria | Lab3 | Guion y storyboard; revisión de narración pendiente. |
 
-## Catálogo organizado por unidad
+## Producción
 
-### U1
+Los siete guiones están en `Guiones/`. Los documentos vigentes de V000 y V001 se contrastan con sus fuentes Manim en `Produccion_Manim/videos/`; los MP4 anteriores no se presentan aquí como cortes vigentes mientras se alinean las escenas con la narración aprobada.
 
-| Identificador | Bloque conceptual | Alcance de la pieza | Estado |
-|---|---|---|---|
-| `VID-MAI-U1-01` | Sucesiones, límites, convergencia y error | Qué significa que una aproximación converja; sucesiones y series; límites; error absoluto/relativo; precisión y lectura crítica de resultados. | Pendiente de integrar desde Manim |
-| `VID-MAI-U1-02` | Búsqueda de raíces: resolver ecuaciones con sentido | Interpretación de una raíz; cambio de signo y bisección; secante y Brent. Newton se estudia en la Unidad 2, después de introducir la derivada. | Pendiente de integrar desde Manim |
-| `VID-MAI-U1-03` | Interpolación: reconstruir una función a partir de datos | Interpolación de Lagrange, elección de nodos, Chebyshev, fenómeno de Runge, splines y diferencia entre interpolar y ajustar. | Pendiente de integrar desde Manim |
-
-### U2
-
-| Identificador | Bloque conceptual | Alcance de la pieza | Estado |
-|---|---|---|---|
-| `VID-MAI-U2-01` | Derivada: tasa de cambio, tangente y aproximación local | Significado de la derivada como tasa instantánea; secantes y tangente; derivación implícita; linealización y Taylor; diferenciación numérica, truncamiento/redondeo, Richardson y sensibilidad. | Pendiente de integrar desde Manim |
-| `VID-MAI-U2-02` | Optimización en una variable: convertir un modelo en una decisión | Construcción e interpretación de la función objetivo; restricciones; extremos; criterios diferenciales; búsqueda acotada y sección áurea; lectura de sensibilidad y significado de la solución. | Pendiente de integrar desde Manim |
-
-### U3
-
-| Identificador | Bloque conceptual | Alcance de la pieza | Estado |
-|---|---|---|---|
-| `VID-MAI-U3-02` | EDO separables: modelar cambios a partir de una condición inicial | Variable de estado, tasa de cambio, separación de variables, equilibrio, condición inicial y aplicaciones como enfriamiento/crecimiento; conexión con Euler escalar y validación de trayectoria. | Pendiente de integrar desde Manim |
-
-## Uso pedagógico
-
-- El video se asigna como preparación de un laboratorio o como apoyo de uno de sus bloques conceptuales.
-- Los laboratorios son los únicos materiales que contienen referencias a identificadores de video.
-- Las Colabs/Entregas y los cuadernos mantienen enlaces a simuladores cuando estos aportan exploración, pero no tienen videos individuales.
-- Los identificadores son estables y no dependen del nombre de archivo o del motor audiovisual.
-
-Para vincular posteriormente los archivos de producción, consultar `GUIA_INTEGRACION_REPOSITORIO_MANIM.md` en el ZIP maestro.
+V000 corresponde a derivadas y tasa de cambio en la Unidad 2. V001 corresponde a integrales y acumulación en la Unidad 3.

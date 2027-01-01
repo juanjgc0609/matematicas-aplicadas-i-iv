@@ -8,8 +8,8 @@
 - `04_Evaluacion_de_resultados/Evaluaciones/Entrega_05_sistemas_no_lineales_poblaciones.ipynb` (péndulo con c=0 y c=0.25; energía H=ω²/2+1−cosθ).
 - `04_Evaluacion_de_resultados/Evaluaciones/Entrega_06_hamiltonianos_energia_bifurcaciones.ipynb` (bifurcación de horquilla x′=μx−x³ con μ=−1, 0, 1).
 - `Paquete_Docente/Evaluaciones/Entrega_06_hamiltonianos_energia_bifurcaciones.ipynb` (versión docente; incluye el laboratorio complementario de bifurcación transcrítica x′=rx−x²).
-- `02_Recursos_digitales/Simuladores_y_herramientas/simulador_lyapunov_bifurcaciones.html` (x′=μx−x³; rotula el potencial como V).
-- `02_Recursos_digitales/Simuladores_y_herramientas/simulador_linealizacion.html` (péndulo no lineal con amortiguamiento c entre 0 y 0.8).
+- `02_Recursos_digitales/Simuladores_y_herramientas/SIP/lyapunov_bifurcaciones/index.html` (x′=μx−x³; rotula el potencial como V).
+- `02_Recursos_digitales/Simuladores_y_herramientas/SIP/linealizacion/index.html` (péndulo no lineal con amortiguamiento c entre 0 y 0.8).
 - Resultado de aprendizaje: RA5.
 - Catálogo oficial del curso: `02_Recursos_digitales/Videos/README.md`, ID `VID-MAIV-U3-02`.
 

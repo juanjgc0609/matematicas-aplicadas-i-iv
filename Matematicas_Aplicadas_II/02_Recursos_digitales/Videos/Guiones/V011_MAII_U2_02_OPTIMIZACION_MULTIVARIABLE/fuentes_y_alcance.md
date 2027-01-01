@@ -2,7 +2,7 @@
 
 ## Materiales curriculares primarios consultados
 
-`03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_07_extremos_optimizacion_multivariable.ipynb`; `03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_08_newton_optimizacion_numerica.ipynb`; `04_Evaluacion_de_resultados/Entregas/Entrega_05_optimizacion_newton.ipynb`; `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_02_geometria_gradiente_optimizacion.ipynb`; `02_Recursos_digitales/Simuladores_y_herramientas/simulador_optimizacion_multivariable.html`; `02_Recursos_digitales/Simuladores_y_herramientas/simulador_newton_multivariable.html`
+`03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_07_extremos_optimizacion_multivariable.ipynb`; `03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_08_newton_optimizacion_numerica.ipynb`; `04_Evaluacion_de_resultados/Entregas/Entrega_05_optimizacion_newton.ipynb`; `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_02_geometria_gradiente_optimizacion.ipynb`; `02_Recursos_digitales/Simuladores_y_herramientas/SIP/optimizacion_multivariable/index.html`; `02_Recursos_digitales/Simuladores_y_herramientas/SIP/newton_multivariable/index.html`
 
 ## Alcance de la correspondencia
 

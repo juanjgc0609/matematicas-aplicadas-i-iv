@@ -12,13 +12,11 @@ Lax, P. D., & Terrell, M. S. (2017). *Multivariable Calculus with Applications*.
 
 Salgado, A. J., & Wise, S. M. (2023). *Classical Numerical Analysis: A Comprehensive Course*. Cambridge University Press. https://doi.org/10.1017/9781108942607
 
-Norris, J. R. (1997). *Markov Chains*. Cambridge University Press. https://doi.org/10.1017/CBO9780511810633
-
 Nocedal, J., & Wright, S. J. (2006). *Numerical Optimization* (2nd ed.). Springer. https://doi.org/10.1007/978-0-387-40065-5
 
-Robert, C. P., & Casella, G. (2004). *Monte Carlo Statistical Methods* (2nd ed.). Springer. https://doi.org/10.1007/978-1-4757-4145-2
+Marsden, J. E., & Tromba, A. J. (2012). *Vector Calculus* (6th ed.). W. H. Freeman.
 
-Niederreiter, H. (1992). *Random Number Generation and Quasi-Monte Carlo Methods*. Society for Industrial and Applied Mathematics. https://doi.org/10.1137/1.9781611970081
+Davis, P. J., & Rabinowitz, P. (1984). *Methods of Numerical Integration* (2nd ed.). Academic Press.
 
 ## Lecturas por cuaderno
 
@@ -45,11 +43,11 @@ Niederreiter, H. (1992). *Random Number Generation and Quasi-Monte Carlo Methods
 ::::{div}
 :class: academic-card
 
-**Cuaderno 3. Datos, covarianza, sistemas lineales y cadenas de Markov**
+**Cuaderno 3. Datos, covarianza y sistemas lineales**
 
 **Lectura principal.** Boyd, S. y Vandenberghe, L. (2018). *Introduction to Applied Linear Algebra*. Cambridge University Press, capítulos 8 y 9.
 
-**Complemento.** Salgado, A. J. y Wise, S. M. (2023). *Classical Numerical Analysis*. Cambridge University Press, capítulos 3, 4 y 6. Norris, J. R. (1997). *Markov Chains*. Cambridge University Press, capítulo 1. Kemeny, J. G. y Snell, J. L. (1976). *Finite Markov Chains*. Springer, capítulo 3.
+**Complemento.** Salgado, A. J. y Wise, S. M. (2023). *Classical Numerical Analysis*. Cambridge University Press, capítulos 3, 4 y 6. Incropera, F. P., DeWitt, D. P., Bergman, T. L. y Lavine, A. S. (2007). *Fundamentals of Heat and Mass Transfer* (6.ª ed.). Wiley, sección 3.6.
 ::::
 
 ::::{div}
@@ -119,7 +117,7 @@ Niederreiter, H. (1992). *Random Number Generation and Quasi-Monte Carlo Methods
 
 **Lectura principal.** Marsden, J. E. y Tromba, A. J. (2012). *Vector Calculus* (6.ª ed.). W. H. Freeman, secciones 5.3 y 5.4.
 
-**Complemento.** Lax, P. D. y Terrell, M. S. (2017). *Multivariable Calculus with Applications*. Springer, capítulo 6. Ross, S. M. (2014). *A First Course in Probability* (9.ª ed.). Pearson, capítulo 6.
+**Complemento.** Lax, P. D. y Terrell, M. S. (2017). *Multivariable Calculus with Applications*. Springer, capítulo 6. Strang, G. (2010). *Calculus* (2.ª ed.). Wellesley-Cambridge Press, capítulo 14.
 ::::
 
 ::::{div}
@@ -135,11 +133,11 @@ Niederreiter, H. (1992). *Random Number Generation and Quasi-Monte Carlo Methods
 ::::{div}
 :class: academic-card
 
-**Cuaderno 12. Monte Carlo y cuasi-Monte Carlo para integración múltiple**
+**Cuaderno 12. Área de superficies e integración numérica en varias dimensiones**
 
-**Lectura principal.** Owen, A. B. (2013). *Monte Carlo theory, methods and examples*. Stanford University, capítulos 1, 2 y 15.
+**Lectura principal.** Marsden, J. E. y Tromba, A. J. (2012). *Vector Calculus* (6.ª ed.). W. H. Freeman, secciones 7.3 y 7.4.
 
-**Complemento.** Lemieux, C. (2009). *Monte Carlo and Quasi-Monte Carlo Sampling*. Springer, capítulos 1 y 5. Joint Committee for Guides in Metrology (2008). *Supplement 1 to the Guide to the expression of uncertainty in measurement: Propagation of distributions using a Monte Carlo method* (JCGM 101:2008).
+**Complemento.** Strang, G. (2010). *Calculus* (2.ª ed.). Wellesley-Cambridge Press, capítulo 14. Davis, P. J. y Rabinowitz, P. (2007). *Methods of Numerical Integration* (2.ª ed.). Dover, capítulo 5.
 ::::
 
 ## Documentación técnica

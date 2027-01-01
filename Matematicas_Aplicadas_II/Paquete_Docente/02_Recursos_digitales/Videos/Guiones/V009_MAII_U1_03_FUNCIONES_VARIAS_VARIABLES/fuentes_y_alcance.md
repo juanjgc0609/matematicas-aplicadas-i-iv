@@ -2,7 +2,7 @@
 
 ## Materiales curriculares primarios consultados
 
-`03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_04_funciones_varias_variables.ipynb`; `04_Evaluacion_de_resultados/Entregas/Entrega_03_funciones_multivariables.ipynb`; `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_02_geometria_gradiente_optimizacion.ipynb`; `02_Recursos_digitales/Simuladores_y_herramientas/simulador_funciones_varias_variables.html`
+`03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_04_funciones_varias_variables.ipynb`; `04_Evaluacion_de_resultados/Entregas/Entrega_03_funciones_multivariables.ipynb`; `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_02_geometria_gradiente_optimizacion.ipynb`; `02_Recursos_digitales/Simuladores_y_herramientas/SIP/funciones_varias_variables/index.html`
 
 ## Alcance de la correspondencia
 

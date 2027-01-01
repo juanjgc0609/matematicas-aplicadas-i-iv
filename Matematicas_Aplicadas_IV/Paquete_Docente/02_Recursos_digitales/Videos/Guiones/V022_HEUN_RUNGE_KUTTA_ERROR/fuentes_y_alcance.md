@@ -7,7 +7,7 @@
 - `04_Evaluacion_de_resultados/Evaluaciones/Entrega_02_Heun_RK4_convergencia.ipynb` (y′=t−y, h=0.2, 0.1 y 0.05; tolerancia 10⁻⁵).
 - `04_Evaluacion_de_resultados/Evaluaciones/Entrega_04_oscilaciones_rigidez.ipynb` (eventos).
 - `04_Evaluacion_de_resultados/Evaluaciones/Entrega_01_modelos_y_analisis_cualitativo.ipynb` (comparación de Euler y RK4).
-- `02_Recursos_digitales/Simuladores_y_herramientas/simulador_heun_rk4.html` (y′=−ky en [0,3]; k entre 0.2 y 4, n entre 1 y 120).
+- `02_Recursos_digitales/Simuladores_y_herramientas/SIP/heun_rk4/index.html` (y′=−ky en [0,3]; k entre 0.2 y 4, n entre 1 y 120).
 - Resultado de aprendizaje: RA2.
 - Catálogo oficial del curso: `02_Recursos_digitales/Videos/README.md`, ID `VID-MAIV-U1-02`.
 

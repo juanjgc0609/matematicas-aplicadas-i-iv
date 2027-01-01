@@ -14,7 +14,7 @@ Este estándar rige los siete archivos de cada carpeta de episodio en `02_Recurs
 **Cuadernos:** Cuaderno 05; Cuaderno 08 (numeración actual, dos dígitos, con nombre corto si ayuda)  
 **Laboratorio:** Laboratorio <n> — <título> (o "No aplica")  
 **Entregas:** Entrega <n> — <título> (o "No aplica")  
-**Simuladores:** `simulador_x.html` (solo archivos que existan en 02_Recursos_digitales/Simuladores_y_herramientas/)  
+**Simuladores:** `simulador_x.html` (solo archivos que existan en 02_Recursos_digitales/Simuladores_y_herramientas/SIP/)  
 **Estado:** <estado editorial>  
 **Locución estimada:** <N> palabras; <M,MM> min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 

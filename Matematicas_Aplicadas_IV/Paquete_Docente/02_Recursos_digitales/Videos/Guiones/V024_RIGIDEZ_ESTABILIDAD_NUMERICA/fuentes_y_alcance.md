@@ -5,7 +5,7 @@
 - `03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_08_estabilidad_numerica_y_rigidez.ipynb` (comparación RK45, Radau y BDF, sección 3; método de líneas, sección 4).
 - `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_02_sistemas_lineales_estabilidad_rigidez.ipynb` (límite de estabilidad de Euler y rigidez en el problema de Robertson; el video no reproduce su caso).
 - `04_Evaluacion_de_resultados/Evaluaciones/Entrega_06_hamiltonianos_energia_bifurcaciones.ipynb` (Euler explícito e implícito con pasos 0.01 y 0.001 en el mismo problema rígido).
-- `02_Recursos_digitales/Simuladores_y_herramientas/simulador_rigidez.html` (análogo de dos escalas u′=−u, v′=−λv con λ entre 3 y 80; Euler explícito e implícito).
+- `02_Recursos_digitales/Simuladores_y_herramientas/SIP/rigidez/index.html` (análogo de dos escalas u′=−u, v′=−λv con λ entre 3 y 80; Euler explícito e implícito).
 - Resultado de aprendizaje: RA3.
 - Catálogo oficial del curso: `02_Recursos_digitales/Videos/README.md`, ID `VID-MAIV-U2-02`.
 

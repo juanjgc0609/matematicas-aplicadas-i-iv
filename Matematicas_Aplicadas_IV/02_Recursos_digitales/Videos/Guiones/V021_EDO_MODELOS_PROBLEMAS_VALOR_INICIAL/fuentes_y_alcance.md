@@ -8,8 +8,8 @@
 - Puente: Cuaderno 5 (sistemas de primer orden).
 - `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_01_EDO_y_metodos_de_orden_superior.ipynb` (paracaidista con apertura: Euler, Heun y RK4, eventos y Richardson; el video no le atribuye actividades concretas).
 - `04_Evaluacion_de_resultados/Evaluaciones/Entrega_01_modelos_y_analisis_cualitativo.ipynb` (T(0)=85 °C, Ta=22 °C, k=0.08 min⁻¹).
-- `02_Recursos_digitales/Simuladores_y_herramientas/simulador_modelos_pvi.html` (modelo de Newton; T0 y Ta entre 5 y 50 °C, k entre 0.05 y 1.5 min⁻¹).
-- `02_Recursos_digitales/Simuladores_y_herramientas/simulador_edo_campos.html` (campo de direcciones de un modelo logístico, otro modelo).
+- `02_Recursos_digitales/Simuladores_y_herramientas/SIP/modelos_pvi/index.html` (modelo de Newton; T0 y Ta entre 5 y 50 °C, k entre 0.05 y 1.5 min⁻¹).
+- `02_Recursos_digitales/Simuladores_y_herramientas/SIP/edo_campos/index.html` (campo de direcciones de un modelo logístico, otro modelo).
 - Resultado de aprendizaje: RA1.
 - Catálogo oficial del curso: `02_Recursos_digitales/Videos/README.md`, ID `VID-MAIV-U1-01`.
 
