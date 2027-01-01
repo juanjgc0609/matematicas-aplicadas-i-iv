@@ -16,6 +16,6 @@ El objeto persistente es la iteración de Herón para `√2`, adaptada del ejemp
 
 - La banda `ε` se aplica a la propia sucesión de Herón.
 - No leer fórmulas algebraicas largas en voz; los símbolos aparecen en pantalla y la narración explica su significado.
-- No confundir residuo, error verdadero y dispersión de mediciones.
-- La nube de calibración que aparece al final es una ilustración sintética separada de la iteración de `√2`.
+- No confundir residuo, error verdadero y errores del instrumento.
+- Las cifras del termistor de la escena 7 se calculan con Steinhart–Hart (A=1,009249522×10⁻³, B=2,378405444×10⁻⁴, C=2,019202697×10⁻⁷), divisor con R₀=10 kΩ y conversor de 10 bits: una unidad del conversor ≈0,100 °C a 25 °C y ≈0,494 °C a 100 °C; un 1 % en R ≈0,256 °C a 25 °C.
 - Los valores de los ejemplos se recalculan con el script `verificar_calculos.py`, que hoy se conserva dentro del paquete `05_Documentacion_y_archivo/_paquetes_fuente/Guiones_Matematicas_Aplicadas_I_BIBLIA_REVISION_PARES_V1_5.zip` (ruta interna `Guiones_Matematicas_Aplicadas_I_CORREGIDOS/verificacion_numerica/verificar_calculos.py`); esto verifica las expresiones y datos escritos, no la ejecución integral del notebook.

@@ -5,9 +5,9 @@
 - **ID curricular:** `VID-MAIV-U3-02`
 - **Resultado de aprendizaje:** RA5
 - **Bloque conceptual:** Lyapunov, energía y bifurcaciones: estabilidad más allá de la linealización
-- **Cuadernos:** Cuaderno 11 (energía, Lyapunov, LaSalle, Störmer–Verlet, bifurcaciones y SINDy); Cuaderno 9 (péndulo amortiguado)
+- **Cuadernos:** Cuaderno 11 — Sistemas hamiltonianos, energía y bifurcaciones (energía, Lyapunov, LaSalle, Störmer–Verlet y bifurcaciones); Cuaderno 9 — Sistemas no lineales y linealización (péndulo amortiguado)
 - **Laboratorio:** Laboratorio 3 — Equilibrios no lineales y calibración
-- **Entregas:** Entrega 5 — Sistemas no lineales, poblaciones y energía (energía del péndulo); Entrega 6 — Lyapunov, bifurcaciones y rigidez (bifurcación de horquilla x′=μx−x³)
+- **Entregas:** Entrega 5 — Sistemas no lineales y modelos poblacionales; Entrega 6 — Sistemas hamiltonianos, energía y bifurcaciones
 - **Simuladores:** `simulador_lyapunov_bifurcaciones.html`; `simulador_linealizacion.html`
 - **Escenas:** 9
 - **Locución estimada:** 752 palabras; 5,19 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).

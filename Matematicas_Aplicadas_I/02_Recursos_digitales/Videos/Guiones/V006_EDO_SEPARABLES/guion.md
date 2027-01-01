@@ -6,10 +6,10 @@
 **Resultado de aprendizaje:** RA5  
 **Cuadernos:** Cuaderno 12 — Ecuaciones diferenciales separables, método de Euler y calibración  
 **Laboratorio:** Laboratorio 3 — Un tanque de agua lluvia que no se desborde (aplica separación de variables y Euler; el episodio usa un caso propio de enfriamiento)  
-**Entregas:** Entrega 6 — Cuadratura, calibración y problemas de valor inicial; Entrega 7 — Integración y modelos con condición inicial  
-**Simuladores:** `simulador_edo_separable.html` (vaciado de un tanque con Euler y Heun)  
+**Entregas:** Entrega 7 — Ecuaciones diferenciales separables, Euler y calibración  
+**Simuladores:** `simulador_edo_separable.html`  
 **Estado:** guion de trabajo v1.6; pendiente de aprobación editorial; sin voz ni animación producidas.  
-**Locución estimada:** 1006 palabras; 6,94 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+**Locución estimada:** 1005 palabras; 6,93 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).  
 
 > Solo los párrafos bajo **Narración** se pronuncian. Todo lo demás son instrucciones de producción.
 

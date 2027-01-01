@@ -13,9 +13,9 @@ def cell(nbpath, marca):
         src=''.join(c['source'])
         if c['cell_type']=='code' and marca in src: return src
     raise KeyError(marca)
-C04='Unidad_1/Cuaderno_04_metodos_de_un_paso_euler_heun_runge_kutta.ipynb'
-C08='Unidad_2/Cuaderno_08_metodos_numericos_sistemas_estabilidad_rigidez.ipynb'
-C11='Unidad_3/Cuaderno_11_energia_lyapunov_y_bifurcaciones.ipynb'
+C04='Unidad_1/Cuaderno_04_metodos_numericos_ecuaciones_y_sistemas.ipynb'
+C08='Unidad_2/Cuaderno_08_estabilidad_numerica_y_rigidez.ipynb'
+C11='Unidad_3/Cuaderno_11_sistemas_hamiltonianos_energia_y_bifurcaciones.ipynb'
 C12='Unidad_3/Cuaderno_12_calibracion_y_validacion_de_modelos_dinamicos.ipynb'
 
 def run(code, ns=None):
@@ -110,17 +110,17 @@ ns,out=run(cell(C11,'def rk4_osc('),ns); print("sección 3:",out.strip().replace
 Er=0.5*(ns['rk4_osc'](0.5,1000.0)**2).sum(axis=1); Ev=0.5*(ns['verlet_osc'](0.5,1000.0)**2).sum(axis=1); print("RK4 E(T)-E0=",Er[-1]-.5,"fracción perdida",(.5-Er[-1])/.5,"monótona:",bool(np.all(np.diff(Er)<=0)),"; Verlet min/max E-E0:",(Ev-.5).min(),(Ev-.5).max(),"h^2/8=",.5**2/8)
 s=solve_ivp(lambda tt,yy:-1000*(yy-np.cos(tt))-np.sin(tt),(0,10),[0.0],method='Radau',rtol=1e-7,atol=1e-9,dense_output=True)
 tt=np.linspace(0,10,2001); print("Radau [0,10] rtol=1e-7 error máx:",np.max(np.abs(s.sol(tt)[0]-yex(tt))))
-print("\n== V027 (Cuaderno 12, secciones 2 y 3)")
+print("\n== V027 (Cuaderno 12, secciones 2 a 4)")
 ns,_=run(cell(C12,'import numpy'))
 ns,out=run(cell(C12,'def simular('),ns); print(out.strip())
 fit=ns['ajuste']; Jr=fit.jac; m_=fit.fun.size
-U,S,Vt=np.linalg.svd(Jr,full_matrices=False); print("vectores singulares derechos (filas):",Vt)
-cov_s=0.008**2*np.linalg.inv(Jr.T@Jr); se_s=np.sqrt(np.diag(cov_s))
-s2=np.sum(fit.fun**2)/(m_-2); se_h=np.sqrt(np.diag(s2*np.linalg.inv(Jr.T@Jr)))
-th_=fit.x; tr=ns['theta_true']
-print("n residuos",m_,"sigma_hat",np.sqrt(s2))
-print("EE con sigma=0.008:",se_s,"distancia en EE:",(th_-tr)/se_s)
-print("EE con sigma estimada:",se_h,"distancia en EE:",(th_-tr)/se_h)
+U,S,Vt=np.linalg.svd(Jr,full_matrices=False); print("valores singulares:",S,"condición:",S[0]/S[-1])
+th_=fit.x
+for marca in ['horizonte completo', 'y2 = X_obs[:, 1]']:
+    try:
+        ns,out=run(cell(C12,marca),ns); print(out.strip())
+    except Exception:
+        pass
 Xt=ns['simular'](ns['theta_true'],ns['t']);Xo=ns['X_obs'];tm=ns['entren'];vm=ns['valid']
 print("RMSE del ruido puro: train",np.sqrt(np.mean((Xt[tm]-Xo[tm])**2)),"valid",np.sqrt(np.mean((Xt[vm]-Xo[vm])**2)))
 print("primer tiempo de entrenamiento:",ns['t'][tm][0],"; integra desde t=0 para cualquier subconjunto:", np.allclose(ns['simular'](th_,ns['t'][tm]),ns['simular'](th_,ns['t'])[tm],atol=1e-8))

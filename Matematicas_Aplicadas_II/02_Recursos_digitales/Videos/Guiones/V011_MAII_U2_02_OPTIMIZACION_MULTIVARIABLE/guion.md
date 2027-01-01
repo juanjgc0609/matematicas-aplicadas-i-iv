@@ -4,9 +4,9 @@
 **Unidad:** U2  
 **ID curricular:** `VID-MAII-U2-02`  
 **Resultado de aprendizaje:** RA4  
-**Cuadernos:** Cuaderno 07 — Extremos y optimización de funciones de varias variables; Cuaderno 08 — Newton multivariable y optimización numérica  
+**Cuadernos:** Cuaderno 7 — Extremos y optimización de funciones de varias variables; Cuaderno 8 — Newton multivariable y optimización numérica  
 **Laboratorio:** Laboratorio 2 — Ajuste de caudal y temperatura de un proceso  
-**Entregas:** Entrega 5 — Optimización multivariable y método de Newton  
+**Entregas:** Entrega 5 — Regla de la cadena, optimización multivariable y método de Newton  
 **Simuladores:** `simulador_optimizacion_multivariable.html`; `simulador_newton_multivariable.html`  
 **Estado:** Guion editorial corregido, pendiente de aprobación; sin voz, animatic, escenas ni render  
 **Locución estimada:** 976 palabras; 6,73 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).  

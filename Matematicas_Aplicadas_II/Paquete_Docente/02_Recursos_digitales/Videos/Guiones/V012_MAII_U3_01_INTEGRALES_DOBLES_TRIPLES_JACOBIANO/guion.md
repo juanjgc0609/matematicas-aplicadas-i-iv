@@ -4,9 +4,9 @@
 **Unidad:** U3  
 **ID curricular:** `VID-MAII-U3-01`  
 **Resultado de aprendizaje:** RA5  
-**Cuadernos:** Cuaderno 09 — Integrales dobles sobre rectángulos; Cuaderno 10 — Integrales dobles sobre regiones generales; Cuaderno 11 — Integrales triples y cambio de variables  
+**Cuadernos:** Cuaderno 9 — Integrales dobles sobre rectángulos; Cuaderno 10 — Integrales dobles sobre regiones generales; Cuaderno 11 — Integrales triples y cambio de variables  
 **Laboratorio:** Laboratorio 3 — Masa de un lote cilíndrico con densidad variable  
-**Entregas:** Entrega 6 — Integrales dobles y cambio de variables  
+**Entregas:** Entrega 6 — Integrales dobles; Entrega 7 — Integrales triples, cambio de variables y área de superficies  
 **Simuladores:** `simulador_integracion_multiple.html`; `simulador_integrales_dobles_regiones.html`; `simulador_integrales_triples_cambio.html`  
 **Estado:** Guion editorial corregido, pendiente de aprobación; sin voz, animatic, escenas ni render  
 **Locución estimada:** 732 palabras; 5,05 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).  

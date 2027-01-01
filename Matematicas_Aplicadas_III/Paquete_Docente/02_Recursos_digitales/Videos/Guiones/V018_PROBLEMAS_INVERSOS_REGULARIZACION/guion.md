@@ -4,8 +4,8 @@
 **Unidad:** U3  
 **ID curricular:** `VID-MAIII-U3-01`  
 **Resultado de aprendizaje:** RA5  
-**Cuadernos:** Cuaderno 09 (problemas inversos y regularización)  
-**Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA (deconvolución de un perfil térmico con TSVD, Tikhonov, curva L y discrepancia)  
+**Cuadernos:** Cuaderno 9 — Problemas inversos y regularización  
+**Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA (deconvolución de un perfil con TSVD, Tikhonov, curva L y discrepancia)  
 **Entregas:** Entrega 6 — Problemas inversos, regularización y ajuste no lineal  
 **Simuladores:** `simulador_regularizacion.html`  
 **Estado:** guion en revisión de narración; sin voz, animatic ni render  

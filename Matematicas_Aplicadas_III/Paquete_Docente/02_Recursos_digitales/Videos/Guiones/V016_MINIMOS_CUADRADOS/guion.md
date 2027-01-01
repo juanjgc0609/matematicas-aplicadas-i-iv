@@ -4,9 +4,9 @@
 **Unidad:** U2  
 **ID curricular:** `VID-MAIII-U2-01`  
 **Resultado de aprendizaje:** RA2; RA3  
-**Cuadernos:** Cuaderno 04 (mínimos cuadrados y proyecciones); Cuaderno 05 (ajuste de datos y validación)  
-**Laboratorio:** Laboratorio 2 — Proyecciones, ajuste y validación (demanda eléctrica horaria: regresión armónica con QR, validación temporal y residuos)  
-**Entregas:** Entrega 3 — Ortogonalidad, proyecciones y QR; Entrega 4 — Mínimos cuadrados, ajuste y validación  
+**Cuadernos:** Cuaderno 4 — Mínimos cuadrados y proyecciones; Cuaderno 5 — Ajuste de datos y validación  
+**Laboratorio:** Laboratorio 2 — Proyecciones, ajuste y validación  
+**Entregas:** Entrega 3 — Ortogonalidad, proyecciones y factorización QR; Entrega 4 — Mínimos cuadrados, ajuste de datos y validación  
 **Simuladores:** `simulador_proyeccion.html`; `simulador_proyecciones_ajuste.html`  
 **Estado:** guion en revisión de narración; sin voz, animatic ni render  
 **Locución estimada:** 1020 palabras; 7,03 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).

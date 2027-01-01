@@ -5,9 +5,9 @@
 - **ID curricular:** `VID-MAIV-U2-01`
 - **Resultado de aprendizaje:** RA3
 - **Bloque conceptual:** Sistemas lineales de EDO: espectro, retratos de fase y estabilidad
-- **Cuadernos:** Cuaderno 5 (sistemas vectoriales); Cuaderno 6 (sistemas lineales planos, autovalores y estabilidad); Cuaderno 7 (masa–resorte libre y forzado); Cuaderno 8 (Euler vectorial)
+- **Cuadernos:** Cuaderno 3 — Sistemas de ecuaciones diferenciales de primer orden; Cuaderno 5 — Sistemas lineales: autovalores y exponencial de una matriz; Cuaderno 6 — Sistemas lineales planos: retratos de fase y estabilidad; Cuaderno 7 — Sistemas masa–resorte: oscilaciones libres y forzadas
 - **Laboratorio:** Laboratorio 2 — Sistemas lineales, estabilidad y rigidez
-- **Entregas:** Entrega 3 — Sistemas lineales, espectro y exponencial matricial; Entrega 4 — Retratos de fase, Euler vectorial y eventos
+- **Entregas:** Entrega 3 — Sistemas lineales, exponencial de una matriz y retratos de fase; Entrega 4 — Oscilaciones, estabilidad numérica y rigidez
 - **Simuladores:** `simulador_masa_resorte.html`; `simulador_retratos_fase_lineales.html`; `simulador_sistemas_lineales.html`
 - **Escenas:** 8
 - **Locución estimada:** 628 palabras; 4,33 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).

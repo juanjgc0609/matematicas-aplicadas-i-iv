@@ -4,12 +4,12 @@
 **Unidad:** U2  
 **ID curricular:** `VID-MAI-U2-01`  
 **Resultado de aprendizaje:** RA3  
-**Cuadernos:** Cuaderno 06 — La derivada; Cuaderno 8 — Diferenciación numérica  
+**Cuadernos:** Cuaderno 6 — La derivada; Cuaderno 8 — Diferenciación numérica  
 **Laboratorio:** Laboratorio 2 — ¿Cuándo cosechar un bosque? (transferencia en la escena 9)  
-**Entregas:** Entrega 4 — Diferenciación numérica y optimización en una variable; Entrega 5 — Derivadas, aproximación y optimización  
+**Entregas:** Entrega 3 — La derivada, la aproximación local y el método de Newton; Entrega 4 — Diferenciación numérica  
 **Simuladores:** `simulador_derivada.html`; `simulador_diferencias_finitas.html`  
 **Estado:** episodio de referencia con corte final registrado (`V000_final_1080p30.mp4`); narración de las escenas 1 a 7 conservada; cierre (escenas 8 y 9) actualizado al Laboratorio 2, pendiente de grabación de voz y sincronía.  
-**Locución estimada:** 992 palabras; 6,84 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+**Locución estimada:** 1008 palabras; 6,95 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).  
 
 > Solo los párrafos bajo **Narración** se pronuncian. Todo lo demás son instrucciones de producción.
 

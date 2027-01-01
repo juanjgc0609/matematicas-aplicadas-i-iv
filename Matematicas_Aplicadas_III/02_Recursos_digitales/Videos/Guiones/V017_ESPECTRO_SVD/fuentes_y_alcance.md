@@ -8,7 +8,7 @@
 - Catálogo `02_Recursos_digitales/Videos/README.md`.
 
 ## Alcance del episodio
-Valores propios, vectores propios, diagonalización, formas cuadráticas, SVD y métodos espectrales
+Valores propios, vectores propios, diagonalización, formas cuadráticas, SVD y cálculo numérico de valores propios
 
 ## Qué no se afirma
 - No se inventan unidades físicas ni fuentes de datos reales.

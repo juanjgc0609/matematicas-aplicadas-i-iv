@@ -4,13 +4,13 @@ Los episodios se organizan por bloques conceptuales y apoyan los cuadernos y act
 
 | Producción | ID curricular | Unidad | Bloque conceptual | Recurso relacionado | Estado |
 |---|---|---|---|---|---|
-| `V000` | `VID-MAI-U2-01` | U2 | Derivada, RoCoF y rapidez de cambio | Laboratorio 2 | Guion v1.5 vigente; nueve escenas por reconstruir. |
-| `V001` | `VID-MAI-U3-01` | U3 | Integral definida y acumulación | Cuaderno Colab 12 | Guion vigente y fuente visual de nueve escenas; ajustes de producción pendientes. |
-| `V002` | `VID-MAI-U1-01` | U1 | Sucesiones, convergencia, series y error | Laboratorio 1 | Guion y storyboard; revisión de narración pendiente. |
-| `V003` | `VID-MAI-U1-02` | U1 | Búsqueda de raíces | Laboratorio 1 | Guion y storyboard; revisión de narración pendiente. |
-| `V004` | `VID-MAI-U1-03` | U1 | Interpolación | Laboratorio 1 | Guion y storyboard; revisión de narración pendiente. |
-| `V005` | `VID-MAI-U2-02` | U2 | Optimización | Laboratorio 2 | Guion y storyboard; revisión de narración pendiente. |
-| `V006` | `VID-MAI-U3-02` | U3 | EDO separables y modelo de enfriamiento | Laboratorio 3 | Guion y storyboard; revisión de narración pendiente. |
+| `V000` | `VID-MAI-U2-01` | U2 | Cuando la frecuencia cambia demasiado rápido | Lab2 | Guion v1.5 vigente; nueve escenas por reconstruir. |
+| `V001` | `VID-MAI-U3-01` | U3 | La integral: sumar lo que cambia | Lab3 | Guion vigente y fuente visual de nueve escenas; ajustes de producción pendientes. |
+| `V002` | `VID-MAI-U1-01` | U1 | ¿Cuándo podemos confiar en una aproximación? | Lab1 | Guion y storyboard; revisión de narración pendiente. |
+| `V003` | `VID-MAI-U1-02` | U1 | Encontrar una raíz: cómo decide una calculadora | Lab1 | Guion y storyboard; revisión de narración pendiente. |
+| `V004` | `VID-MAI-U1-03` | U1 | Interpolar: construir lo que falta entre los datos | Lab1 | Guion y storyboard; revisión de narración pendiente. |
+| `V005` | `VID-MAI-U2-02` | U2 | El mejor punto: encontrar un mínimo bajo restricciones | Lab2 | Guion y storyboard; revisión de narración pendiente. |
+| `V006` | `VID-MAI-U3-02` | U3 | Enfriamiento: una regla de cambio y su trayectoria | Lab3 | Guion y storyboard; revisión de narración pendiente. |
 
 ## Producción
 

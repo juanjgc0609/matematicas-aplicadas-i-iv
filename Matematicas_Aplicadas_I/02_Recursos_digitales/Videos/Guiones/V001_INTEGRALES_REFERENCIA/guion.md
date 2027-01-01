@@ -5,11 +5,11 @@
 **ID curricular:** `VID-MAI-U1-04` (identificador legado)  
 **Resultado de aprendizaje:** RA4  
 **Cuadernos:** Cuaderno 10 — La integral definida y el teorema fundamental del cálculo; Cuaderno 11 — Cuadratura numérica  
-**Laboratorio:** Laboratorio 3 — Acumulación, cuadratura y simulación de un proceso de enfriamiento  
-**Entregas:** Entrega 6 — Cuadratura, calibración y problemas de valor inicial; Entrega 7 — Integración y modelos con condición inicial  
-**Simuladores:** `simulador_sumas_riemann.html`; `simulador_cuadratura_comparada.html`; `simulador_integral_definida.html`  
+**Laboratorio:** Laboratorio 3 — Un tanque de agua lluvia que no se desborde  
+**Entregas:** Entrega 6 — La integral definida y la cuadratura numérica  
+**Simuladores:** `simulador_sumas_riemann.html`; `simulador_integral_definida.html`; `simulador_cuadratura_comparada.html`  
 **Estado:** corte final aprobado (`V001_final_1080p30.mp4`); narración de las escenas 1 a 8 conservada; escena 9 actualizada al Laboratorio 3, pendiente de grabación de voz y sincronía.  
-**Locución estimada:** 803 palabras; 5,54 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+**Locución estimada:** 814 palabras; 5,61 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).  
 
 > Solo los párrafos bajo **Narración** se pronuncian. Todo lo demás son instrucciones de producción.
 

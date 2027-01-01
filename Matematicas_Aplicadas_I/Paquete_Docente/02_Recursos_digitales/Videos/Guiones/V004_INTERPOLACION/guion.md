@@ -4,12 +4,12 @@
 **Unidad:** U1  
 **ID curricular:** `VID-MAI-U1-03`  
 **Resultado de aprendizaje:** RA2  
-**Cuadernos:** Cuaderno 05 — Raíces de ecuaciones e interpolación  
-**Laboratorio:** Laboratorio 1 — Calibración de un sensor e incertidumbre de medición (contraste: interpolar frente a ajustar)  
-**Entregas:** Entrega 2 — Resolución de raíces e interpolación  
+**Cuadernos:** Cuaderno 5 — Raíces de ecuaciones e interpolación  
+**Laboratorio:** Laboratorio 1 — Un termómetro digital: de la resistencia a la temperatura (diseño de la tabla de interpolación, escena 10)  
+**Entregas:** Entrega 2 — Funciones, error numérico, raíces e interpolación  
 **Simuladores:** `simulador_interpolacion.html`  
 **Estado:** guion de trabajo v1.6; pendiente de aprobación editorial; sin voz ni animación producidas.  
-**Locución estimada:** 962 palabras; 6,63 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+**Locución estimada:** 988 palabras; 6,81 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).  
 
 > Solo los párrafos bajo **Narración** se pronuncian. Todo lo demás son instrucciones de producción.
 
@@ -199,43 +199,41 @@ Con la tabla del Cuaderno 05, en x=7.5: Lagrange≈20.5696, not-a-knot≈20.2273
 
 **Narración**
 
-Cuando los datos contienen ruido, quizá no queramos una curva que pase exactamente por cada punto. Queremos representar la tendencia general sin perseguir cada fluctuación. Eso es lo que hace un ajuste, por ejemplo una regresión por mínimos cuadrados: elige parámetros para minimizar la suma de los cuadrados de los residuos.
+Cuando los datos contienen errores de medición, quizá no queramos una curva que pase exactamente por cada punto. Queremos representar la tendencia general sin perseguir cada fluctuación. Eso es lo que hace un ajuste por mínimos cuadrados: elige parámetros para minimizar la suma de los cuadrados de los residuos.
 
-La interpolación reproduce los datos conocidos; el ajuste busca una tendencia que puede no atravesar todos los puntos. En el Laboratorio uno se ajusta una calibración lineal a mediciones sintéticas con dispersión. Allí el objetivo no es interpolar cada observación, sino estimar una relación general.
+La interpolación reproduce los datos conocidos; el ajuste busca una tendencia que puede no atravesar todos los puntos. Al final del curso calibrarás un modelo de enfriamiento con datos medidos: allí el objetivo no es interpolar cada observación, sino estimar un parámetro.
 
 **Dirección visual**
 
-Dividir la pantalla: una curva interpolante atraviesa todos los puntos; una recta ajustada no necesariamente lo hace. Mantener visible el punto atípico sintético controlado y mostrar su influencia sin borrarlo.
+Dividir la pantalla: una curva interpolante atraviesa todos los puntos; una recta ajustada no necesariamente lo hace. Mantener visible un punto alejado del conjunto y mostrar su influencia sin borrarlo.
 
 **Formulación y datos en pantalla**
 
-Interpolación: la curva pasa por todos los puntos. Mínimos cuadrados: parámetros que minimizan `Σ r_i²`. Punto atípico sintético controlado, visible en ambos paneles.
+Interpolación: la curva pasa por todos los puntos. Mínimos cuadrados: parámetros que minimizan `Σ r_i²`. Datos sintéticos rotulados como tales.
 
 **Fidelidad**
 
-La tabla del Cuaderno 05 es un ejercicio matemático; la calibración del Laboratorio 1 es un conjunto sintético con ruido y un dato atípico introducido de forma controlada. No confundir ambos conjuntos ni afirmar que el Laboratorio 1 ejecuta los métodos de interpolación.
-
-Mínimos cuadrados minimiza `Σ r_i²`; la suma con signo de los residuos no está acotada inferiormente y no sirve como criterio.
+La tabla del Cuaderno 5 es un ejercicio matemático; el conjunto de esta escena es sintético y se rotula así. La calibración mencionada es la del Cuaderno 12. Mínimos cuadrados minimiza `Σ r_i²`; la suma con signo de los residuos no está acotada inferiormente y no sirve como criterio.
 
 ## Escena 10 — Una curva es una hipótesis entre los datos
 
 **Narración**
 
-Interpolar permite llenar huecos, pero cada reconstrucción lleva supuestos. Lagrange, Chebyshev y los splines ofrecen maneras distintas de construir una función a partir de puntos. El ajuste responde a otra pregunta: qué tendencia representa mejor datos con variabilidad.
+Interpolar permite llenar huecos, pero cada reconstrucción lleva supuestos. Lagrange, Chebyshev y los splines ofrecen maneras distintas de construir una función a partir de puntos. El ajuste responde a otra pregunta: qué tendencia representa mejor datos con errores.
 
-Cuando una curva atraviese una tabla, no preguntes solo si pasa por los puntos. Pregunta qué hace entre ellos, qué condiciones impusiste en los extremos y qué evidencia respalda su forma.
+En el Laboratorio uno diseñarás la tabla de un termómetro digital: decidirás cuántos puntos guardar y en qué variable interpolar para que el error no pase de una décima de grado. Cuando una curva atraviese una tabla, no preguntes solo si pasa por los puntos. Pregunta qué hace entre ellos y qué evidencia respalda su forma.
 
 **Dirección visual**
 
-Reunir los nodos, el polinomio global, el spline por tramos y la recta ajustada como cuatro respuestas a preguntas distintas. Terminar con `simulador_interpolacion.html`, donde se pueden cambiar la función, el número y la distribución de los nodos.
+Reunir los nodos, el polinomio global, el spline por tramos y la recta ajustada como cuatro respuestas a preguntas distintas. Luego una tabla de pares resistencia–temperatura con la interpolación lineal entre dos pares. Terminar con `simulador_interpolacion.html`, donde se pueden cambiar la función, el número y la distribución de los nodos.
 
 **Formulación y datos en pantalla**
 
-Cuatro respuestas a preguntas distintas: nodos, polinomio global, spline por tramos y recta ajustada. Preguntas finales: qué hace la curva entre los puntos y fuera del intervalo.
+Cuatro respuestas a preguntas distintas: nodos, polinomio global, spline por tramos y recta ajustada. Cota de la interpolación lineal por tramo: h²/8·max|f''|. Requisito del Laboratorio 1: error menor que 0,1 °C.
 
 **Fidelidad**
 
-No mostrar una «curva verdadera» salvo en el experimento sintético de Runge, donde la función generadora es conocida. Variar el cierre respecto de otros episodios de la serie.
+No mostrar una «curva verdadera» salvo en el experimento sintético de Runge, donde la función generadora es conocida. No dar el número de puntos de la tabla del laboratorio, que es la respuesta que debe encontrar cada equipo.
 
 ## Notas de fidelidad y límites
 

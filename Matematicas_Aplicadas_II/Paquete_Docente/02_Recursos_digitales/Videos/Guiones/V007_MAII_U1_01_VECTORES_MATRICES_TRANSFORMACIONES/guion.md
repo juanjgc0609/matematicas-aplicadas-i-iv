@@ -4,10 +4,10 @@
 **Unidad:** U1  
 **ID curricular:** `VID-MAII-U1-01`  
 **Resultado de aprendizaje:** RA1  
-**Cuadernos:** Cuaderno 01 — Vectores y operaciones; Cuaderno 02 — Matrices, transformaciones lineales y determinantes  
-**Laboratorio:** No aplica (el Laboratorio 1 trata solo cadenas de Markov; se asocia a V008)  
+**Cuadernos:** Cuaderno 1 — Vectores y operaciones; Cuaderno 2 — Matrices, transformaciones lineales y determinantes  
+**Laboratorio:** No aplica (el Laboratorio 1 trata sistemas lineales y se asocia a V008)  
 **Entregas:** Entrega 1 — Vectores, matrices y transformaciones  
-**Simuladores:** `simulador_transformaciones.html`  
+**Simuladores:** `simulador_vectores_proyeccion.html`; `simulador_transformaciones.html`  
 **Estado:** Guion editorial corregido, pendiente de aprobación; sin voz, animatic, escenas ni render  
 **Locución estimada:** 833 palabras; 5,74 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).  
 

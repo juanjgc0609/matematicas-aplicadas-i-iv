@@ -6,7 +6,7 @@
 
 ## Alcance de la correspondencia
 
-Los Cuadernos 1 y 2 desarrollan vectores, normas, producto interno, combinación lineal, matrices, transformaciones, composición, determinante e invertibilidad; los ejemplos u, v, w y A=[[2,1],[1,3]] con Aw=(20,25) están en el Cuaderno 2, celda 10. El Cuaderno 2 enlaza el simulador de transformaciones para explorar el mapa matricial; el Laboratorio 1 trata solo cadenas de Markov y por eso no se asocia a este episodio. El guion añade un contraejemplo no lineal mínimo como contraste conceptual y distingue mapas afines de transformaciones lineales.
+Los Cuadernos 1 y 2 desarrollan vectores, normas, producto interno, combinación lineal, matrices, transformaciones, composición, determinante e invertibilidad; los ejemplos u, v, w y A=[[2,1],[1,3]] con Aw=(20,25) están en el Cuaderno 2, celda 10. El Cuaderno 2 enlaza el simulador de transformaciones para explorar el mapa matricial; el Laboratorio 1 trata sistemas lineales (una placa disipadora) y por eso se asocia a V008. El guion añade un contraejemplo no lineal mínimo como contraste conceptual y distingue mapas afines de transformaciones lineales.
 
 ## Bibliografía de apoyo indicada en los materiales del curso
 

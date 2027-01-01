@@ -4,12 +4,12 @@
 **Unidad:** U3  
 **ID curricular:** `VID-MAIII-U3-03`  
 **Resultado de aprendizaje:** RA5  
-**Cuadernos:** Cuaderno 11 (Análisis de componentes principales, covarianza y validación)  
-**Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA (monitoreo de seis sensores con PCA, estadísticos T² y SPE y contribuciones)  
-**Entregas:** Entrega 7 — PCA, análisis de datos y cálculo vectorial aplicado  
+**Cuadernos:** Cuaderno 11 — Análisis de componentes principales, covarianza y validación  
+**Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA (monitoreo de sensores con PCA)  
+**Entregas:** Entrega 7 — Componentes principales y mínimos cuadrados con restricciones  
 **Simuladores:** `simulador_pca.html`  
 **Estado:** guion en revisión de narración; sin voz, animatic ni render  
-**Locución estimada:** 907 palabras; 6,26 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+**Locución estimada:** 1027 palabras; 7,08 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).  
 
 > Solo los párrafos bajo **Narración** se pronuncian. Todo lo demás son instrucciones de producción.
 
@@ -19,7 +19,7 @@ Cuando una nube de datos se alarga en una dirección, ¿qué nos está diciendo 
 
 ## Propósito didáctico
 
-Que el estudiante obtenga la primera componente principal como solución de un problema de máximo con restricción, relacione varianza explicada y error de reconstrucción, conecte el análisis de componentes principales con la descomposición en valores singulares de la matriz centrada, decida con criterio entre centrar y estandarizar, y aplique una reducción de dimensión sin fuga de información y con la distancia de Mahalanobis bajo sus supuestos.
+Que el estudiante obtenga la primera componente principal como solución de un problema de máximo con restricción, relacione varianza explicada y error de reconstrucción, conecte el análisis de componentes principales con la descomposición en valores singulares de la matriz centrada, decida con criterio entre centrar y estandarizar, aplique una reducción de dimensión sin fuga de información y use la distancia de Mahalanobis y el error de reconstrucción para vigilar un proceso.
 
 ## Escena 1 — La nube tiene una dirección favorita
 
@@ -193,65 +193,62 @@ Que estandarizar cambia la geometría que se analiza y que en dos variables fija
 
 La dirección a 45° es propia del caso de dos variables; con más variables no ocurre en general. No se recomienda estandarizar siempre.
 
-## Escena 8 — Un segundo conjunto para reducir dimensión sin fugas
+## Escena 8 — Reducir dimensión sin fugas de información
 
 **Narración**
 
-PCA organiza la variabilidad; no descubre por sí sola las causas. Hasta ahora trabajamos con una muestra sintética de ciento ochenta observaciones y dos variables para construir la geometría de las componentes principales.
-
-Ahora pasamos a un segundo conjunto de datos, independiente del primero, con doscientas cuarenta observaciones y cuatro variables. Aquí el objetivo ya no es dibujar una elipse: es evaluar una reducción de dimensión sin filtrar información del conjunto reservado. Primero dividimos los datos; después ajustamos centrado, escalamiento y PCA solo con entrenamiento, y aplicamos esa transformación a validación y prueba.
+PCA organiza la variabilidad; no descubre por sí sola las causas. Y cuando se usa con datos futuros, aparece un riesgo más sutil. Si calculamos la media, la escala y las componentes con todos los datos y después medimos el desempeño sobre una parte de ellos, la evaluación ya conocía esas observaciones. Eso es una fuga de información. En un ejemplo de cuarenta registros y treinta variables, el error de reconstrucción en datos nuevos es uno coma cero cinco cuando el modelo se ajusta solo con entrenamiento, pero parece de cero coma ocho cinco si se ajusta con todo. La cifra con fuga es optimista y no describe lo que pasará con datos que el modelo no ha visto.
 
 **Dirección visual**
 
-Hacer una transición de experimento explícita: retirar el plano 2D y mostrar la tarjeta «Conjunto 2: 240×4; semilla 120». No reutilizar los puntos, las medias ni los valores propios del Conjunto 1 (180×2). Presentar la partición 144/48/48 (random_state=12), el escalador y PCA ajustados solo en entrenamiento, la proyección a dos componentes y la aplicación posterior a validación y prueba.
+Transición explícita de conjunto: retirar el plano 2D y mostrar la tarjeta «40 registros × 30 variables; 20 de entrenamiento y 20 nuevos». Dos flujos paralelos: arriba, escalador y PCA ajustados solo con entrenamiento y aplicados a los datos nuevos; abajo, ajustados con todos los datos. Dos barras comparan los errores de reconstrucción 1,055 y 0,853.
 
 **Formulación y datos en pantalla**
 
-Conjunto 2 (Cuaderno 11): semilla 120, 240×4; partición 144/48/48 con random_state=12; StandardScaler y PCA de dos componentes ajustados solo en entrenamiento; varianza explicada en entrenamiento (0.3893, 0.2724), acumulada 0.6616.
+Cuaderno 11, §5: 40×30, 20/20, escalador y PCA de dos componentes en un Pipeline; error medio cuadrático de reconstrucción en los datos nuevos: 1,055 (ajuste honesto) frente a 0,853 (con fuga).
 
 **Qué debe comprenderse**
 
-Que todos los pasos aprendidos se ajustan solo con entrenamiento.
+Que todos los pasos aprendidos se ajustan solo con entrenamiento; la fuga produce una evaluación optimista.
 
 **Fidelidad**
 
-No se reutilizan puntos, medias ni valores propios del Conjunto 1.
+Datos sintéticos del cuaderno, sin relación con el Conjunto 1. No generalizar el tamaño de la diferencia: depende de la relación entre observaciones y variables.
 
-## Escena 9 — Una componente no es una explicación causal
+## Escena 9 — Vigilar un proceso; una componente no es una causa
 
 **Narración**
 
-La distancia de Mahalanobis mide qué tan lejos está una observación considerando las escalas y correlaciones. Un umbral basado en chi-cuadrado es solo aproximado bajo normalidad multivariada y una covarianza suficientemente bien estimada. Una componente principal sigue siendo una dirección de variación, no una causa.
+Las componentes también sirven para vigilar. La distancia de Mahalanobis mide cada desviación en unidades de la dispersión de los datos en su dirección. Un punto a tres coma tres unidades de la media, pero a lo largo de la tendencia, es normal; otro a solo uno coma seis cinco unidades, pero en la dirección de menor variación, rompe la correlación y se marca como atípico. El umbral se toma de los propios datos: el valor que solo supera el uno por ciento de ellos. En un proceso con seis sensores, un sensor descalibrado dos grados y medio pasa casi inadvertido para la distancia dentro de las componentes, pero el error de reconstrucción lo detecta en el noventa y cuatro por ciento de los registros. Aun así, una componente principal sigue siendo una dirección de variación, no una causa.
 
 **Dirección visual**
 
-Mostrar la tarjeta «Conjunto 3: 300×2; semilla 11». Dibujar elipses de nivel de D² en 2D y destacar la del umbral χ²₂ al 99 % (9.210), que dejan fuera 3 de 300 observaciones. Nota visible: umbral solo aproximado bajo normalidad multivariada y estimación fiable de la covarianza. Cerrar con la frase de que una componente principal es una dirección de variación, no una causa.
+Vuelve la nube del Conjunto 1 con elipses de nivel de D² alineadas con las componentes. Dos puntos destacados: uno lejano sobre el eje largo, dentro de la elipse del umbral, y uno cercano sobre el eje corto, fuera de ella. Luego dos gráficos de control apilados, T² y Q, con su línea de umbral; una línea vertical marca la descalibración y los puntos de Q saltan por encima del umbral. Cierre con la frase de que una componente es una dirección de variación, no una causa.
 
 **Formulación y datos en pantalla**
 
-Conjunto 3 (Cuaderno 11): semilla 11, 300×2, Σ generadora [[4,1.6],[1.6,1]]. D²=(x−x̄)ᵀS⁻¹(x−x̄); umbral χ²₂ al 99 %: 9.210; 3 de 300 observaciones lo superan (D² máximo 13.54). PVE de este conjunto ≈93.16 %, distinta de la del Conjunto 1.
+D²=(x−x̄)ᵀS⁻¹(x−x̄); Conjunto 1: x=(3,5; 1,0) con distancia euclidiana 3,30 y D²=3,31 (normal); x=(−0,1; 0,3) con distancia 1,65 y D²=11,02 (atípico); umbral = percentil 99 de D² en los datos de referencia ≈8,23. Proceso de seis sensores, k=2, descalibración de +2,5 °C en T salida: falsas alarmas T² 0 % y Q 2 %; detección T² 4 % y Q 94 %.
 
 **Qué debe comprenderse**
 
-Que Mahalanobis mide distancia teniendo en cuenta escalas y correlaciones, con un umbral solo aproximado.
+Que Mahalanobis mide distancia teniendo en cuenta escalas y correlaciones, y que el error de reconstrucción detecta rupturas de la correlación.
 
 **Fidelidad**
 
-Umbral χ² solo aproximado bajo normalidad multivariada y covarianza bien estimada; las elipses son 2D, no elipsoides del Conjunto 2. Se rotula la semilla para no confundir este conjunto con el Conjunto 1.
+Umbrales empíricos (percentil 99 de los datos de referencia), como en el Cuaderno 11, §4; no son reglas universales de descarte. Datos sintéticos del cuaderno.
 
 ## Notas de fidelidad y límites
 
 - Conjunto 1 (Cuaderno 11): `rng=np.random.default_rng(14)`, media `[1,-1]`, covarianza generadora `[[2.5,1.6],[1.6,1.4]]`, 180 observaciones. Media muestral ≈[0.88947,−1.02615]; `S=[[2.23209,1.46869],[1.46869,1.33567]]`; correlación ≈0.85060; valores propios ≈[3.31944,0.24832]; varianza explicada ≈[0.93040,0.06960]; PC1 ≈[−0.80371,−0.59503] (signo arbitrario), a 36.5° del eje x₁; error relativo de Frobenius de rango uno ≈0.26382 = √(1−0.93040).
 - La covarianza es `S = Xcᵀ Xc / (m−1)`; `Xc Xcᵀ` es la matriz de Gram de 180×180, no la covarianza.
 - Para la matriz de correlación, las proporciones son (1+ρ)/2 ≈ 0.92530 y 0.07470, y PC1 = (0.7071, 0.7071) para cualquier ρ cuando hay dos variables.
-- Conjunto 2 (Cuaderno 11): semilla 120, 240×4, partición 144/48/48 con `random_state=12`, `StandardScaler` y PCA de dos componentes ajustados solo con entrenamiento; varianza explicada en entrenamiento ≈[0.38926,0.27236], acumulado 0.66162.
-- Conjunto 3 (Cuaderno 11): semilla 11, 300×2, Σ generadora `[[4,1.6],[1.6,1]]`; umbral χ²₂ al 99 % = 9.210; 3 de 300 observaciones lo superan. Su varianza explicada (≈93.16 %) es parecida a la del Conjunto 1: rotular la semilla.
+- Validación sin fuga (Cuaderno 11, §5): 40×30, 20 de entrenamiento y 20 nuevos; error de reconstrucción 1,055 con ajuste honesto y 0,853 con fuga.
+- Vigilancia (Cuaderno 11, §4): umbral de Mahalanobis = percentil 99 en los datos de referencia ≈8,23; proceso de seis sensores con k=2 y descalibración de +2,5 °C: T² detecta 4 %, Q detecta 94 %.
 - PCA explica varianza lineal, no causalidad ni importancia física. Si hay valores propios repetidos, la base dentro del subespacio no es única.
-- La distancia de Mahalanobis requiere covarianza invertible o pseudoinversa/regularización; el umbral χ² es aproximado bajo normalidad multivariada.
+- La distancia de Mahalanobis requiere covarianza invertible o pseudoinversa/regularización; el umbral se fija con los datos de referencia.
 - `simulador_pca.html` usa 108 puntos, var(x)=1 y controles ρ y dispersión en y; no reproduce las muestras del cuaderno.
-- La escena 8 original se dividió en dos (escenas 8 y 9) para separar la validación del Conjunto 2 y la distancia de Mahalanobis del Conjunto 3; el episodio tiene nueve escenas.
-- El Laboratorio 3 monitorea seis sensores con PCA (dos componentes, T² y SPE) y detecta una deriva; la narración no le atribuye actividades.
+- El Laboratorio 3 monitorea sensores con PCA y detecta una falla; la narración no le atribuye actividades.
 
 ### Duración orientativa
 
-La narración suma 907 palabras: 6,26 min a 145 palabras/min, sin pausas ni retenciones. Los tiempos de inicio del storyboard (`provisional_start_145ppm`) se derivan de ese ritmo y son provisionales hasta disponer de marcas de tiempo reales de la locución grabada.
+La narración suma 1027 palabras: 7,08 min a 145 palabras/min, sin pausas ni retenciones. Los tiempos de inicio del storyboard (`provisional_start_145ppm`) se derivan de ese ritmo y son provisionales hasta disponer de marcas de tiempo reales de la locución grabada.

@@ -4,8 +4,8 @@
 **Unidad:** U3  
 **ID curricular:** `VID-MAIII-U3-02`  
 **Resultado de aprendizaje:** RA5  
-**Cuadernos:** Cuaderno 10 (mínimos cuadrados no lineales, Gauss–Newton y Levenberg–Marquardt)  
-**Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA (deconvolución regularizada y monitoreo con PCA; el ajuste no lineal del video se practica en la Entrega 6)  
+**Cuadernos:** Cuaderno 10 — Mínimos cuadrados no lineales: Gauss–Newton y Levenberg–Marquardt  
+**Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA (el ajuste no lineal del video se practica en la Entrega 6)  
 **Entregas:** Entrega 6 — Problemas inversos, regularización y ajuste no lineal  
 **Simuladores:** `simulador_gauss_newton.html`  
 **Estado:** guion en revisión de narración; sin voz, animatic ni render  

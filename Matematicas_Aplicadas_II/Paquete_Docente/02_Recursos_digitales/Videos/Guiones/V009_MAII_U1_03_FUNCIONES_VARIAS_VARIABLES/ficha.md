@@ -5,7 +5,7 @@
 - **Unidad:** Unidad 1
 - **Bloque:** Interpretar funciones escalares y vectoriales de varias variables a través de dominios, superficies, curvas de nivel, campos y límites dependientes de la trayectoria.
 - **Pregunta narrativa:** ¿Cómo reconstruimos el comportamiento de un sistema cuando su salida depende de más de una entrada, y qué puede ocultar una gráfica?
-- **Cuadernos fuente:** Cuaderno 04 — Funciones de varias variables: dominio, geometría, límites y continuidad
+- **Cuadernos fuente:** Cuaderno 4 — Funciones de varias variables: dominio, geometría, límites y continuidad
 - **Laboratorio relacionado:** Laboratorio 2 — Ajuste de caudal y temperatura de un proceso (lectura del mapa de niveles de costo)
 - **Entrega relacionada:** Entrega 3 — Funciones de varias variables y geometría de nivel
 - **Simuladores:** `simulador_funciones_varias_variables.html`

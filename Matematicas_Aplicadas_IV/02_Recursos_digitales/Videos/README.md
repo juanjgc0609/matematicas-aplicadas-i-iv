@@ -4,13 +4,13 @@ Los episodios se organizan por bloques conceptuales y apoyan laboratorios. Los g
 
 | Producción | ID curricular | Unidad | Bloque conceptual | Laboratorio relacionado | Estado |
 |---|---|---|---|---|---|
-| `V021` | `VID-MAIV-U1-01` | U1 | EDO como modelos dinámicos y problemas de valor inicial | Lab1 | Guion y storyboard listos; revisión de narración pendiente |
-| `V022` | `VID-MAIV-U1-02` | U1 | Heun, Runge–Kutta y control del error | Lab1 | Guion y storyboard listos; revisión de narración pendiente |
-| `V023` | `VID-MAIV-U2-01` | U2 | Sistemas lineales de EDO, espectro, retratos de fase y estabilidad | Lab2 | Guion y storyboard listos; revisión de narración pendiente |
-| `V024` | `VID-MAIV-U2-02` | U2 | Rigidez y estabilidad numérica | Lab2 | Guion y storyboard listos; revisión de narración pendiente |
-| `V025` | `VID-MAIV-U3-01` | U3 | Sistemas no lineales, equilibrios, nulclinas y estabilidad local | Lab3 | Guion y storyboard listos; revisión de narración pendiente |
-| `V026` | `VID-MAIV-U3-02` | U3 | Lyapunov, energía y bifurcaciones | Lab3 | Guion y storyboard listos; revisión de narración pendiente |
-| `V027` | `VID-MAIV-U3-03` | U3 | Calibración de modelos dinámicos, sensibilidad y validación | Lab3 | Guion y storyboard listos; revisión de narración pendiente |
+| `V021` | `VID-MAIV-U1-01` | U1 | La ley del cambio no es la trayectoria | Lab1 | Guion y storyboard listos; revisión de narración pendiente |
+| `V022` | `VID-MAIV-U1-02` | U1 | Dos pendientes no son lo mismo que una buena predicción | Lab1 | Guion y storyboard listos; revisión de narración pendiente |
+| `V023` | `VID-MAIV-U2-01` | U2 | El movimiento completo está escondido en una matriz | Lab2 | Guion y storyboard listos; revisión de narración pendiente |
+| `V024` | `VID-MAIV-U2-02` | U2 | Cuando el método numérico impone un paso imposible | Lab2 | Guion y storyboard listos; revisión de narración pendiente |
+| `V025` | `VID-MAIV-U3-01` | U3 | Los puntos donde nada cambia no cuentan toda la historia | Lab3 | Guion y storyboard listos; revisión de narración pendiente |
+| `V026` | `VID-MAIV-U3-02` | U3 | Cuando una energía demuestra estabilidad y un parámetro la cambia | Lab3 | Guion y storyboard listos; revisión de narración pendiente |
+| `V027` | `VID-MAIV-U3-03` | U3 | Ajustar parámetros no significa descubrir la verdad | Lab3 | Guion y storyboard listos; revisión de narración pendiente |
 
 ## Cortes finales disponibles
 

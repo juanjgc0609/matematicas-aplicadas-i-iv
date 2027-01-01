@@ -4,12 +4,12 @@
 **Unidad:** U3  
 **ID curricular:** `VID-MAIV-U3-03`  
 **Resultado de aprendizaje:** RA6  
-**Cuadernos:** Cuaderno 12 (calibración de dos compartimentos, Jacobiano de residuos, identificabilidad, incertidumbre y validación)  
+**Cuadernos:** Cuaderno 12 — Calibración y validación de modelos dinámicos (dos compartimentos, jacobiano de residuos, identificabilidad, validación y diseño del experimento)  
 **Laboratorio:** Laboratorio 3 — Equilibrios no lineales y calibración  
-**Entregas:** Entrega 7 — Calibración, validación e identificabilidad dinámica; proyecto integrado del curso  
+**Entregas:** Entrega 7 — Calibración y validación de modelos dinámicos; proyecto integrado del curso  
 **Simuladores:** `simulador_calibracion_dinamica.html`  
 **Estado:** guion en revisión de narración; sin voz, animación ni render.  
-**Locución estimada:** 613 palabras; 4,23 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+**Locución estimada:** 619 palabras; 4,27 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).  
 
 > Solo los párrafos bajo **Narración** se pronuncian. Todo lo demás son instrucciones de producción.
 
@@ -19,7 +19,7 @@ Si dos parámetros pueden producir trayectorias parecidas, ¿cómo sabemos si lo
 
 ## Propósito didáctico
 
-Construir la calibración dinámica como problema inverso y explicar residuos, mínimos cuadrados no lineales, Jacobiano de sensibilidad, identificabilidad, partición de entrenamiento y validación e incertidumbre, sin presentar el optimizador como garantía de verdad.
+Construir la calibración dinámica como problema inverso y explicar residuos, mínimos cuadrados no lineales, Jacobiano de sensibilidad, identificabilidad, partición de entrenamiento y validación y diagnóstico de residuos, sin presentar el optimizador como garantía de verdad.
 
 ## Escena 1 — Tenemos trayectorias, pero no conocemos sus parámetros
 
@@ -135,15 +135,15 @@ Es una no identificabilidad estructural respecto de ese diseño de observación,
 
 **Narración**
 
-El cuaderno genera cincuenta y un instantes de medición entre cero y diez, añade ruido reproducible a ambos estados y reserva una de cada cinco observaciones para validación. Los parámetros se estiman con las restantes. En esta realización, el ajuste recupera tasas muy cercanas a los valores generadores, y el error típico de entrenamiento y el de validación son del mismo tamaño que el ruido que añadimos. Eso es evidencia favorable, no una garantía de que el modelo sea verdadero.
+El cuaderno genera cincuenta y un instantes de medición entre cero y diez, añade a ambos estados un error de medición reproducible y reserva una de cada cinco observaciones para validación. Los parámetros se estiman con las restantes. El ajuste recupera tasas muy cercanas a los valores generadores, y el error típico de entrenamiento y el de validación son del mismo tamaño que el error de medición que añadimos. Eso es evidencia favorable, no una garantía de que el modelo sea verdadero.
 
 **Dirección visual**
 
-Reproducir semilla 2026, 51 tiempos en [0,10], ruido normal con σ=0.008 y máscara de validación «índice mod 5 = 0» (11 puntos de validación, incluido t=0; 40 de entrenamiento). Mostrar los puntos de entrenamiento, los de validación con otro marcador y las dos trayectorias ajustadas. Separar los residuos por estado. No llamar a esta validación «extrapolación futura»: los puntos están intercalados en el intervalo.
+Mostrar los 51 tiempos en [0,10] con la máscara de validación «índice múltiplo de 5» (11 puntos de validación, incluido t=0; 40 de entrenamiento). Puntos de entrenamiento y de validación con marcadores distintos y las dos trayectorias ajustadas. Separar los residuos por estado. No llamar a esta validación «extrapolación futura»: los puntos están intercalados en el intervalo.
 
 **Formulación y datos en pantalla**
 
-`θ_true=(0.45, 0.18); θ̂≈(0.45165, 0.17907); RMSE de entrenamiento≈0.00802; RMSE de validación≈0.00874; σ del ruido=0.008.`
+`θ generador=(0,45; 0,18); θ̂≈(0,45165; 0,17907); RMSE de entrenamiento≈0,00802; RMSE de validación≈0,00874; amplitud del error de medición 0,008.`
 
 **Qué debe comprenderse**
 
@@ -151,29 +151,29 @@ Una partición reservada evalúa el ajuste fuera de los datos usados para calibr
 
 **Fidelidad**
 
-Cifras de las secciones 2 y 3 del Cuaderno 12 re-ejecutadas con SciPy 1.18.1, con la condición inicial impuesta en t=0. Ambos RMSE son del orden de σ, como corresponde a un modelo correcto con ruido gaussiano.
+Cifras del Cuaderno 12, sección 2, re-ejecutado con la condición inicial impuesta en t=0. Datos sintéticos generados de forma reproducible.
 
-## Escena 7 — Un ajuste pequeño todavía necesita incertidumbre y diagnóstico
+## Escena 7 — Un ajuste pequeño todavía necesita diagnóstico
 
 **Narración**
 
-El Jacobiano del ajuste tiene dos valores singulares distintos, pero no tan separados como para llamar a este problema mal condicionado. La incertidumbre de los parámetros requiere supuestos sobre el ruido y sobre el diseño del experimento: con ellos, el error estándar de cada tasa resulta mucho menor que su valor, y los valores generadores quedan a una distancia de lo estimado del orden de un error estándar. También hay que inspeccionar los residuos en el tiempo: si dejan una estructura sistemática, puede faltar un mecanismo en el modelo. Menor error no significa automáticamente mayor verdad.
+El Jacobiano del ajuste tiene dos valores singulares, ocho coma nueve y tres coma nueve, así que con el horizonte completo el problema está bien condicionado. Si solo midiéramos hasta t igual a uno coma cinco, el menor caería más de diez veces: el experimento no contendría la información de la eliminación. Además, un buen ajuste no prueba que el modelo sea correcto. Una alternativa con el mismo número de parámetros pasa casi igual de cerca de los datos, pero predice peor los datos reservados y deja residuos con una tendencia. Menor error de entrenamiento no significa automáticamente mayor verdad.
 
 **Dirección visual**
 
-Mostrar los valores singulares 8.98 y 3.93 y la condición local 2.28. Mostrar los errores estándar aproximados de k12 y k2 como barras alrededor de θ̂. Después dibujar dos patrones de residuos: ruido sin estructura y residuo con tendencia; aclarar en pantalla que el segundo es ilustrativo, no una salida del cuaderno.
+Mostrar los valores singulares 8,98 y 3,93 con el horizonte completo y 1,76 y 0,32 con mediciones hasta t=1,5, como dos pares de barras. Después, con las mediciones de la sangre, superponer el modelo de dos compartimentos y la alternativa x₂=A·t·e^{−kt}; debajo, sus residuos en el tiempo, sin estructura en el primero y con tendencia en el segundo.
 
 **Formulación y datos en pantalla**
 
-`Valores singulares de J≈(8.98, 3.93); condición local≈2.28; error estándar≈(0.0021, 0.0009) con σ̂≈0.0081 y (JᵀJ)⁻¹; |θ̂−θ_true|≈(0.8, 1.0) errores estándar.`
+`Valores singulares de J≈(8,98; 3,93), condición≈2,28; hasta t=1,5: (1,76; 0,32). Sangre: dos compartimentos RMSE de validación≈0,0073, correlación de residuos consecutivos≈−0,12; alternativa A·t·e^{−kt}: 0,0093 y +0,18.`
 
 **Qué debe comprenderse**
 
-La calibración debe acompañarse de sensibilidad, residuos, hipótesis de ruido e incertidumbre.
+La calibración debe acompañarse de sensibilidad, diagnóstico de residuos y comparación de modelos con datos reservados.
 
 **Fidelidad**
 
-Valores singulares y condición de las secciones 2 y 3 del Cuaderno 12 re-ejecutadas; dependen de la escala de los parámetros y de esta realización. Los errores estándar son la aproximación lineal σ̂²(JᵀJ)⁻¹ y suponen ruido independiente y homocedástico.
+Cifras de las secciones 3 y 4 del Cuaderno 12 re-ejecutadas; dependen de la escala de los parámetros y del diseño del muestreo. No presentar los valores singulares como índices universales.
 
 ## Escena 8 — Calibrar es contrastar el modelo con evidencia nueva
 
@@ -191,7 +191,7 @@ Cerrar con la secuencia modelo → parámetros → simulación → residuos → 
 
 **Qué debe comprenderse**
 
-La confianza en un modelo requiere estructura, identificabilidad, validación e interpretación de incertidumbre.
+La confianza en un modelo requiere estructura, identificabilidad, validación y diagnóstico de residuos.
 
 **Fidelidad**
 

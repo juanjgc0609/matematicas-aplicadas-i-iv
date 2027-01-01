@@ -4,12 +4,12 @@
 **Unidad:** U1  
 **ID curricular:** `VID-MAI-U1-02`  
 **Resultado de aprendizaje:** RA2  
-**Cuadernos:** Cuaderno 03 — Funciones, límites y continuidad (teorema del valor intermedio); Cuaderno 05 — Raíces de ecuaciones e interpolación; Cuaderno 7 — Aproximación local, polinomios de Taylor y método de Newton (adelanto de la Unidad 2)  
-**Laboratorio:** Laboratorio 1 — Calibración de un sensor e incertidumbre de medición (contraste: calibración lineal)  
-**Entregas:** Entrega 2 — Resolución de raíces e interpolación; Entrega 3 — Aproximaciones, sucesiones y raíces  
-**Simuladores:** `simulador_raices.html` (bisección y secante); `simulador_tangente_newton.html`  
+**Cuadernos:** Cuaderno 3 — Funciones, límites y continuidad (teorema del valor intermedio); Cuaderno 5 — Raíces de ecuaciones e interpolación; Cuaderno 7 — Aproximación local, polinomios de Taylor y método de Newton  
+**Laboratorio:** Laboratorio 1 — Un termómetro digital: de la resistencia a la temperatura (inversión de la ecuación del termistor, escena 9)  
+**Entregas:** Entrega 2 — Funciones, error numérico, raíces e interpolación; Entrega 3 — La derivada, la aproximación local y el método de Newton  
+**Simuladores:** `simulador_raices.html`; `simulador_tangente_newton.html`  
 **Estado:** guion de trabajo v1.6; pendiente de aprobación editorial; sin voz ni animación producidas.  
-**Locución estimada:** 952 palabras; 6,57 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+**Locución estimada:** 961 palabras; 6,63 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).  
 
 > Solo los párrafos bajo **Narración** se pronuncian. Todo lo demás son instrucciones de producción.
 
@@ -197,21 +197,21 @@ Las 14 iteraciones del punto fijo provienen del script de verificación, no de u
 
 La iteración de Herón del episodio anterior era Newton aplicado a x al cuadrado menos dos. Aquí hemos utilizado la misma idea para una ecuación distinta y hemos visto también sus límites. La bisección ofrece un encierro; el punto fijo exige una transformación adecuada; Newton aprovecha derivadas; secante evita calcularlas; Brent combina pasos interpolados con una salvaguarda.
 
-En el Laboratorio uno, la calibración lineal se puede invertir directamente y no necesita todos estos métodos. Eso también es una buena decisión matemática: no usar un algoritmo más complejo cuando una solución sencilla basta. Buscar un cero es encontrar una respuesta; comprender el modelo, el intervalo y el error es lo que permite confiar en ella.
+En el Laboratorio uno usarás la bisección y Newton para invertir la ecuación de un termistor: encontrar la resistencia que corresponde a cada temperatura. Allí la monotonía de la curva garantiza que la raíz es única, y el criterio de parada lo decides tú. Buscar un cero es encontrar una respuesta; comprender el modelo, el intervalo y el error es lo que permite confiar en ella.
 
 **Dirección visual**
 
-Reunir los cinco métodos como rutas distintas hacia el mismo cero. Recuperar luego la recta de calibración lineal del Laboratorio 1 y resolverla por despeje, como contraste. Terminar con la curva cúbica, el intervalo y la tolerancia visibles.
+Reunir los cinco métodos como rutas distintas hacia el mismo cero. Luego mostrar la curva decreciente T(R) del termistor con una línea horizontal en la temperatura buscada y un intervalo de bisección que la encierra. Terminar con la curva cúbica, el intervalo y la tolerancia visibles.
 
 Cierre con referencia a `simulador_raices.html` (bisección y secante) y a `simulador_tangente_newton.html` (paso de Newton) como exploración posterior.
 
 **Formulación y datos en pantalla**
 
-Herón `x_(n+1)=0.5(x_n+2/x_n)` es Newton para `x²−2`. Calibración lineal del Laboratorio 1 resuelta por despeje: `T̂≈34.9±0.6 °C` para `V=1.30 V` (0.6 °C solo propaga la incertidumbre de lectura).
+Herón `x_(n+1)=0.5(x_n+2/x_n)` es Newton para `x²−2`. Termistor del Laboratorio 1: 1/T=A+B ln R+C(ln R)³; a 25 °C la raíz de T(R)=25 °C es R≈9877 Ω.
 
 **Fidelidad**
 
-La calibración del Laboratorio 1 es lineal; su estimación para `V=1.30 V` se reporta con precisión coherente como `34.9 ± 0.6 °C`, donde `0.6 °C` es solo la incertidumbre de lectura propagada. No afirmar que ese laboratorio requiere un solucionador no lineal. No cambiar la adscripción curricular operativa ni el ID legado.
+La curva del termistor usa los coeficientes de Steinhart–Hart del Laboratorio 1. No resolver el laboratorio en pantalla: solo se muestra el planteamiento como raíz de una función monótona. No cambiar la adscripción curricular operativa ni el ID legado.
 
 ## Notas de fidelidad y límites
 

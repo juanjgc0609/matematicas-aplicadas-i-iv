@@ -38,11 +38,11 @@ La visualización debe construir la idea, no decorar la narración. Los siguient
 - **Datos/fórmulas:** y′=y², y(0)=1; y(t)=1/(1−t), intervalo maximal (−∞,1).
 
 ## S06 — Existencia y unicidad responden preguntas distintas
-- **Ancla de voz:** La existencia pregunta si hay al menos una solución que satisface el problema.
-- **Entrada de la acción visual:** «La unicidad pregunta si hay»
-- **Idea visual:** Mostrar dos puertas distintas: «¿existe?» y «¿es única?». Colocar las hipótesis del teorema de Picard–Lindelöf como sello de garantía local y, en letra menor, la de Peano (solo continuidad, solo existencia). Después hacer zoom a la trayectoria de y′=y² que se aproxima a t=1. Mostrar «local no significa global». No presentar el teorema como equivalencia ni como condición necesaria.
-- **Inferencia matemática:** Continuidad y condición de Lipschitz local son hipótesis suficientes para existencia y unicidad local; no aseguran existencia global.
-- **Datos/fórmulas:** f continua en (t,y) y localmente Lipschitz en y, uniformemente en t, cerca de (t0,y0) ⇒ existencia y unicidad local (solo continuidad ⇒ existencia local, Peano).
+- **Ancla de voz:** Antes de simular conviene saber si el dato inicial determina una sola evolución.
+- **Entrada de la acción visual:** «dos soluciones distintas no se cruzan»
+- **Idea visual:** Mostrar dos puertas distintas: «¿existe?» y «¿es única?». Colocar las hipótesis del teorema como sello de garantía local. Zoom a la trayectoria de y′=y² que se aproxima a t=1 y rótulo «local no significa global». Después, un haz de soluciones que no se cruzan y, como contraste, y≡0 y y=t³ desde el mismo dato en y′=3y^{2/3}.
+- **Inferencia matemática:** La continuidad de f y de ∂f/∂y garantiza existencia y unicidad local; no asegura existencia global.
+- **Datos/fórmulas:** f y ∂f/∂y continuas cerca de (t0,y0) ⇒ una única solución en algún intervalo alrededor de t0; y′=3y^{2/3}, y(0)=0: y≡0 y y=t³.
 
 ## S07 — Un modelo también tiene supuestos y límites
 - **Ancla de voz:** La solución matemática responde a las hipótesis que elegimos.

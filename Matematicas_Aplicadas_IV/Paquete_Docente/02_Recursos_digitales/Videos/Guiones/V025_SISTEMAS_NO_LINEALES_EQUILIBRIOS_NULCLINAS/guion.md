@@ -4,12 +4,12 @@
 **Unidad:** U3  
 **ID curricular:** `VID-MAIV-U3-01`  
 **Resultado de aprendizaje:** RA4  
-**Cuadernos:** Cuaderno 9 (sistemas autónomos, péndulo, jacobiana y linealización); Cuaderno 10 (Lotka–Volterra y competencia)  
+**Cuadernos:** Cuaderno 9 — Sistemas no lineales y linealización; Cuaderno 10 — Modelos poblacionales no lineales  
 **Laboratorio:** Laboratorio 3 — Equilibrios no lineales y calibración  
-**Entregas:** Entrega 4 — Retratos de fase, Euler vectorial y eventos (depredador–presa con Jacobiana); Entrega 5 — Sistemas no lineales, poblaciones y energía (equilibrios y linealización del péndulo)  
-**Simuladores:** `simulador_no_lineal.html`; `simulador_modelos_poblacionales.html`  
+**Entregas:** Entrega 5 — Sistemas no lineales y modelos poblacionales  
+**Simuladores:** `simulador_no_lineal.html`; `simulador_linealizacion.html`; `simulador_modelos_poblacionales.html`  
 **Estado:** guion en revisión de narración; sin voz, animación ni render.  
-**Locución estimada:** 573 palabras; 3,95 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+**Locución estimada:** 574 palabras; 3,96 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).  
 
 > Solo los párrafos bajo **Narración** se pronuncian. Todo lo demás son instrucciones de producción.
 

@@ -4,9 +4,9 @@
 - **Curso y unidad:** Matemáticas Aplicadas III, U1
 - **ID curricular:** `VID-MAIII-U1-01`
 - **Resultado de aprendizaje:** RA1
-- **Cuadernos:** Cuaderno 01 (sistemas lineales y matrices)
-- **Laboratorio:** Laboratorio 1 — Condicionamiento y análisis de perturbaciones (absorbancia de tres colorantes: condicionamiento, perturbaciones y elección de longitudes de onda)
-- **Entregas:** Entrega 1 — Sistemas lineales, rango y condicionamiento
+- **Cuadernos:** Cuaderno 1 — Sistemas lineales y matrices
+- **Laboratorio:** Laboratorio 1 — Condicionamiento y análisis de perturbaciones
+- **Entregas:** Entrega 1 — Sistemas lineales, factorización y condicionamiento
 - **Simuladores:** `simulador_condicionamiento.html`
 - **Locución estimada:** 874 palabras; 6,03 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 - **Bloque conceptual:** Sistemas lineales, rango, solución, factorizaciones y sensibilidad

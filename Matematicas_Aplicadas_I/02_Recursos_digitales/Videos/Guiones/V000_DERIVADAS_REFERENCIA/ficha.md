@@ -7,10 +7,10 @@
 - **Resultado de aprendizaje:** RA3.
 - **Bloque conceptual:** derivada como tasa instantánea de cambio, estimación mediante datos muestreados y compromiso entre resolución temporal y ruido.
 - **Pregunta central:** ¿cómo distinguimos el valor actual de una señal de la rapidez con que está cambiando?
-- **Cuadernos:** Cuaderno 06 — La derivada; Cuaderno 8 — Diferenciación numérica.
-- **Laboratorio:** Laboratorio 2 — ¿Cuándo cosechar un bosque? (transferencia en la escena 9).
-- **Entregas:** Entrega 4 — Diferenciación numérica y optimización en una variable; Entrega 5 — Derivadas, aproximación y optimización.
-- **Simuladores:** `simulador_derivada.html`; `simulador_diferencias_finitas.html`.
+- **Cuadernos:** Cuaderno 6 — La derivada; Cuaderno 8 — Diferenciación numérica
+- **Laboratorio:** Laboratorio 2 — ¿Cuándo cosechar un bosque? (transferencia en la escena 9)
+- **Entregas:** Entrega 3 — La derivada, la aproximación local y el método de Newton; Entrega 4 — Diferenciación numérica
+- **Simuladores:** `simulador_derivada.html`; `simulador_diferencias_finitas.html`
 - **Duración estimada:** 992 palabras habladas en 9 escenas; 6:50 de locución a 145 ppm y aproximadamente 7:23 con una reserva editorial del 8 % para pausas. Es estimación de lectura, no timestamp ni duración de montaje.
 - **Escenas del guion:** 9.
 - **Casos utilizados:** perturbación eléctrica de Gran Bretaña del 9 de agosto de 2019; señal sintética de frecuencia con ruido para explicar muestreo. La antigua excursión de COVID-19 ya no forma parte del guion vigente.

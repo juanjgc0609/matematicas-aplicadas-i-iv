@@ -100,5 +100,4 @@ La visualización debe demostrar una relación matemática, no decorar una expli
 - Mantener ejes, unidades, escalas y dominio consistentes entre comparaciones.
 - No deformar visualmente objetos ni usar perspectiva para esconder singularidades o errores.
 - Las fórmulas se muestran cuando la voz ha creado la necesidad de ellas.
-- Los ejemplos probabilísticos deben diferenciar aleatoriedad, esperanza y una realización concreta.
 - Los segundos, cámaras y transiciones del storyboard son provisionales (145 palabras/min) hasta aprobar la voz y disponer de marcas de tiempo por palabra; no fijar FPS ni encuadres finales antes de esa aprobación.

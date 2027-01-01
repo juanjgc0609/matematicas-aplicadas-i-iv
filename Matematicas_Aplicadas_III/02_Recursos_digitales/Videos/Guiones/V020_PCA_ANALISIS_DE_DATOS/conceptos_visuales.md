@@ -1,6 +1,6 @@
 # Conceptos visuales — V020 — Encontrar la dirección que organiza los datos
 
-Una misma nube (Conjunto 1, 180×2) sostiene las escenas 1 a 7. Las escenas 8 y 9 cambian de conjunto con tarjetas explícitas (Conjunto 2, 240×4; Conjunto 3, 300×2) y no reutilizan ninguna cifra del Conjunto 1.
+Una misma nube (Conjunto 1, 180×2) sostiene las escenas 1 a 7. La escena 8 cambia de conjunto con una tarjeta explícita, y la escena 9 vuelve al Conjunto 1 antes de pasar al proceso de seis sensores del Cuaderno 11.
 
 ## Código visual persistente
 
@@ -82,25 +82,25 @@ Una misma nube (Conjunto 1, 180×2) sostiene las escenas 1 a 7. Las escenas 8 y 
 - **Datos verificados:** Centrado: λ≈(3.3194, 0.2483), PVE=(93.04 %, 6.96 %). Estandarizado (matriz de correlación): PVE=((1+ρ)/2, (1−ρ)/2)=(92.53 %, 7.47 %); PC1=(0.7071, 0.7071) para cualquier ρ.
 - **Estado final:** Dos nubes con sus PC1 (36.5° y 45°) y sus proporciones.
 
-## Escena 8 — Un segundo conjunto para reducir dimensión sin fugas
+## Escena 8 — Reducir dimensión sin fugas de información
 
-- **Ancla de voz:** «Ahora pasamos a un segundo conjunto de datos» (inicio provisional 5:18; voz ≈ 38 s).
-- **Objetos:** tarjeta de conjunto, tres bloques de partición, flechas de ajuste y transformación, dos barras de varianza.
-- **Ejes y rangos:** barras de 0 a 0.5.
-- **Colores y roles:** entrenamiento gris, validación naranja, prueba negro; flechas de ajuste solo desde entrenamiento en azul.
-- **Texto en pantalla, en orden:** 1) «Conjunto 2 · 240×4 · semilla 120»; 2) «144 / 48 / 48»; 3) «ajustar solo con entrenamiento»; 4) «0.3893 · 0.2724 (acumulado 0.6616)».
-- **Datos verificados:** Conjunto 2 (Cuaderno 11): semilla 120, 240×4; partición 144/48/48 con random_state=12; StandardScaler y PCA de dos componentes ajustados solo en entrenamiento; varianza explicada en entrenamiento (0.3893, 0.2724), acumulada 0.6616.
-- **Estado final:** Flujo entrenamiento → transformación → validación y prueba, con las barras de varianza.
+- **Ancla de voz:** «Eso es una fuga de información».
+- **Objetos:** tarjeta de conjunto, dos flujos de ajuste y transformación, dos barras de error.
+- **Ejes y rangos:** barras de 0 a 1,2.
+- **Colores y roles:** entrenamiento gris, datos nuevos negro; flujo honesto en azul, flujo con fuga en naranja.
+- **Texto en pantalla, en orden:** 1) «40 registros × 30 variables»; 2) «ajustar solo con entrenamiento»; 3) «1,055 frente a 0,853».
+- **Datos verificados:** Cuaderno 11, §5: 40×30, 20/20, escalador y PCA de dos componentes en un Pipeline; error medio cuadrático de reconstrucción en los datos nuevos: 1,055 (ajuste honesto) frente a 0,853 (con fuga).
+- **Estado final:** los dos flujos con sus errores.
 
-## Escena 9 — Una componente no es una explicación causal
+## Escena 9 — Vigilar un proceso; una componente no es una causa
 
-- **Ancla de voz:** «La distancia de Mahalanobis mide» (inicio provisional 5:57; voz ≈ 19 s).
-- **Objetos:** nube de 300 puntos, elipses de D², elipse del umbral, tres puntos destacados, nota de supuestos.
-- **Ejes y rangos:** x₁ de −6 a 6; x₂ de −3 a 3.5, misma escala.
-- **Colores y roles:** puntos gris; elipses gris; umbral morado; puntos sobre el umbral rojos.
-- **Texto en pantalla, en orden:** 1) «Conjunto 3 · 300×2 · semilla 11»; 2) «D² = (x − x̄)ᵀ S⁻¹ (x − x̄)»; 3) «umbral χ²₂ (99 %) = 9.210»; 4) «3 de 300»; 5) «aproximado bajo normalidad multivariada»; 6) frase final.
-- **Datos verificados:** Conjunto 3 (Cuaderno 11): semilla 11, 300×2, Σ generadora [[4,1.6],[1.6,1]]. D²=(x−x̄)ᵀS⁻¹(x−x̄); umbral χ²₂ al 99 %: 9.210; 3 de 300 observaciones lo superan (D² máximo 13.54). PVE de este conjunto ≈93.16 %, distinta de la del Conjunto 1.
-- **Estado final:** Nube con elipses, tres puntos sobre el umbral y la frase «una componente es una dirección de variación, no una causa».
+- **Ancla de voz:** «La distancia de Mahalanobis mide».
+- **Objetos:** nube del Conjunto 1, elipses de D², elipse del umbral, dos puntos destacados; dos gráficos de control T² y Q.
+- **Ejes y rangos:** x₁ de −3 a 5; x₂ de −4 a 2, misma escala; gráficos de control con 100 registros.
+- **Colores y roles:** puntos gris; elipses gris; umbral morado; puntos sobre el umbral rojos; línea de la falla negra.
+- **Texto en pantalla, en orden:** 1) «D² = (x − x̄)ᵀ S⁻¹ (x − x̄)»; 2) «umbral: percentil 99 ≈ 8,23»; 3) «T²: 4 % · Q: 94 %»; 4) frase final.
+- **Datos verificados:** D²=(x−x̄)ᵀS⁻¹(x−x̄); Conjunto 1: x=(3,5; 1,0) con distancia euclidiana 3,30 y D²=3,31 (normal); x=(−0,1; 0,3) con distancia 1,65 y D²=11,02 (atípico); umbral = percentil 99 de D² en los datos de referencia ≈8,23. Proceso de seis sensores, k=2, descalibración de +2,5 °C en T salida: falsas alarmas T² 0 % y Q 2 %; detección T² 4 % y Q 94 %.
+- **Estado final:** gráficos de control y la frase «una componente es una dirección de variación, no una causa».
 
 ## Principios de representación
 

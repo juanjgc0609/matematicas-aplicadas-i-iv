@@ -44,11 +44,11 @@ La iteración de Herón para √2 es el objeto persistente. Cada escena debe res
 - **Técnica:** Manim + tipografía.
 - **Control:** el orden cuadrático es local y específico de esta iteración; no universalizar.
 
-### Escena 7 — Detenerse sin confundir cálculo y medición
-- **Operación:** separar tolerancia numérica de dispersión observacional.
-- **Acción:** detener la secuencia al cumplir ε; al lado, mostrar nube de mediciones sintéticas de calibración.
+### Escena 7 — Detenerse no elimina los demás errores
+- **Operación:** separar la tolerancia numérica de los errores del instrumento.
+- **Acción:** detener la secuencia al cumplir ε; al lado, tres barras con el error de la tabla, la cuantización del conversor y la tolerancia del sensor del Laboratorio 1.
 - **Técnica:** Manim y motion graphics 2D.
-- **Control:** no mezclar error numérico con incertidumbre de medición; no extender el episodio a un catálogo de estabilidad.
+- **Control:** no mezclar el error de la iteración con los errores del instrumento; no extender el episodio a un catálogo de estabilidad.
 
 ## Criterios visuales
 

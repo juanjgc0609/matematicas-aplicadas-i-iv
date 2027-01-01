@@ -3,7 +3,7 @@
 ## Fuentes curriculares primarias
 
 - Cuaderno 05; contexto comparativo con Laboratorio 1.
-- Laboratorio 1 como contraste interpolación vs. ajuste lineal; no atribuirle la implementación de Lagrange/splines.
+- Laboratorio 1: diseño de la tabla de interpolación lineal de un termómetro digital; no atribuirle Lagrange ni splines.
 - Catálogo de videos y matriz de resultados de aprendizaje del repositorio de Matemáticas Aplicadas I.
 
 ## Alcance del episodio

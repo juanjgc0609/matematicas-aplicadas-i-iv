@@ -20,8 +20,8 @@
   - Límite o hipótesis: Si f es de clase C² cerca del punto, el teorema de Schwarz garantiza f_xy=f_yx y el Hessiano es simétrico. No concluir mínimo solo por “curvatura positiva” en un corte.
 - **Escena 9 — El Jacobiano también guía la búsqueda de una raíz:** F(u,v)=(u²+v²−1, u−v−0.2); J=[[2u,2v],[1,−1]]; J_F(x_k)s_k=−F(x_k); x_(k+1)=x_k+s_k.
   - Límite o hipótesis: Cuaderno 8. Para x0=(0.8,0.4), el método converge a la raíz (0.8,0.6) con el sistema del ejemplo. No confundir este algoritmo con Newton de optimización, que usa gradiente y Hessiano.
-- **Escena 10 — La incertidumbre también se transforma:** Σ_y≈JΣ_xJᵀ. Ejemplo del Cuaderno 6: g(x)=(x₁+2x₂, x₁x₂), μ=(2,3), Σ=[[.04,.01],[.01,.09]], J=[[1,2],[3,2]], Σ_y=[[.44,.56],[.56,.84]].
-  - Límite o hipótesis: Propagación de primer orden; no asumir normalidad ni equivalencia entre elipse y región de confianza sin hipótesis adicionales.
+- **Escena 10 — Los errores de medición también se transforman:** |Δy|≲|J|δ. Ejemplo del Cuaderno 6, §6: g(x)=(x₁+2x₂, x₁x₂), x=(2, 3), δ=(0,2; 0,3), J=[[1,2],[3,2]]; cota lineal (0,8; 1,2); vértices exactos de la segunda salida +1,26 y −1,14; la diferencia 0,06 es δ₁δ₂.
+  - Límite o hipótesis: Propagación de primer orden de errores acotados, sin supuestos probabilísticos; la cota por componentes es más pesimista que el paralelogramo.
 - **Escena 11 — De la pendiente local a una decisión:** Primer orden: ∇f. Segundo orden: H_f. Aproximación: f(x+h)≈f(x)+∇fᵀh+½hᵀH_fh.
   - Límite o hipótesis: No introducir aún un algoritmo de minimización ni afirmar que el gradiente siempre lleva a un óptimo global.
 

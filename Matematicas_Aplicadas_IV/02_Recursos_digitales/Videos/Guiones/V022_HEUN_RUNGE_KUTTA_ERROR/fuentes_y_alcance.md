@@ -2,11 +2,11 @@
 
 ## Materiales primarios
 
-- `03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_04_metodos_de_un_paso_euler_heun_runge_kutta.ipynb` (métodos, sección 2; eventos, sección 4; convergencia en y′=−10y, sección 3).
+- `03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_04_metodos_numericos_ecuaciones_y_sistemas.ipynb` (métodos, sección 2; eventos, sección 4; convergencia en y′=−10y, sección 3).
 - `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_01_EDO_y_metodos_de_orden_superior.ipynb` (órdenes observados de Euler, Heun y RK4 en un paracaidista; el video no reproduce su caso).
 - `04_Evaluacion_de_resultados/Evaluaciones/Entrega_02_Heun_RK4_convergencia.ipynb` (y′=t−y, h=0.2, 0.1 y 0.05; tolerancia 10⁻⁵).
 - `04_Evaluacion_de_resultados/Evaluaciones/Entrega_04_oscilaciones_rigidez.ipynb` (eventos).
-- `04_Evaluacion_de_resultados/Evaluaciones/Entrega_01_modelacion_EDO_lineales.ipynb` (comparación de Euler y RK4).
+- `04_Evaluacion_de_resultados/Evaluaciones/Entrega_01_modelos_y_analisis_cualitativo.ipynb` (comparación de Euler y RK4).
 - `02_Recursos_digitales/Simuladores_y_herramientas/simulador_heun_rk4.html` (y′=−ky en [0,3]; k entre 0.2 y 4, n entre 1 y 120).
 - Resultado de aprendizaje: RA2.
 - Catálogo oficial del curso: `02_Recursos_digitales/Videos/README.md`, ID `VID-MAIV-U1-02`.

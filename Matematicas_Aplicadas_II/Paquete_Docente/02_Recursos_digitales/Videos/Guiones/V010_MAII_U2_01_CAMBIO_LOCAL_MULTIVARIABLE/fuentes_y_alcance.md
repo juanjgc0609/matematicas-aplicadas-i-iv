@@ -6,7 +6,7 @@
 
 ## Alcance de la correspondencia
 
-Los Cuadernos 5 y 6 cubren parciales, diferenciabilidad, plano tangente, gradiente, derivada direccional, Jacobiano, regla de la cadena, propagación lineal de incertidumbre (ejemplo g(x)=(x₁+2x₂, x₁x₂) del Cuaderno 6) y Hessiano/Taylor. El Cuaderno 8 contiene Newton para sistemas no lineales; se incorpora como aplicación breve del Jacobiano y se diferencia de Newton para optimización de V011. El contraejemplo de diferenciabilidad f=xy/√(x²+y²) es propio del video.
+Los Cuadernos 5 y 6 cubren parciales, diferenciabilidad, plano tangente, gradiente, derivada direccional, Jacobiano, regla de la cadena, propagación lineal de errores acotados (ejemplo g(x)=(x₁+2x₂, x₁x₂) del Cuaderno 6) y Hessiano/Taylor. El Cuaderno 8 contiene Newton para sistemas no lineales; se incorpora como aplicación breve del Jacobiano y se diferencia de Newton para optimización de V011. El contraejemplo de diferenciabilidad f=xy/√(x²+y²) es propio del video.
 
 ## Bibliografía de apoyo indicada en los materiales del curso
 

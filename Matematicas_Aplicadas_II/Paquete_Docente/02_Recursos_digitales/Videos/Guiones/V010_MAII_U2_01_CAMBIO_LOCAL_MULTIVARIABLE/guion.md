@@ -4,12 +4,12 @@
 **Unidad:** U2  
 **ID curricular:** `VID-MAII-U2-01`  
 **Resultado de aprendizaje:** RA3  
-**Cuadernos:** Cuaderno 05 — Diferenciabilidad, derivadas parciales, gradiente y plano tangente; Cuaderno 06 — Regla de la cadena, Jacobiano y Hessiano; Cuaderno 08 — Newton multivariable (solo Newton para sistemas)  
+**Cuadernos:** Cuaderno 5 — Diferenciabilidad, derivadas parciales, gradiente y plano tangente; Cuaderno 6 — Regla de la cadena, Jacobiano y Hessiano; Cuaderno 8 — Newton multivariable y optimización numérica (solo Newton para sistemas)  
 **Laboratorio:** Laboratorio 2 — Ajuste de caudal y temperatura de un proceso  
-**Entregas:** Entrega 4 — Derivadas parciales y operadores diferenciales  
+**Entregas:** Entrega 4 — Derivadas parciales, diferencial y gradiente; Entrega 5 — Regla de la cadena, optimización multivariable y método de Newton  
 **Simuladores:** `simulador_gradiente_superficies.html`; `simulador_jacobiano_hessiano.html`; `simulador_newton_multivariable.html`  
 **Estado:** Guion editorial corregido, pendiente de aprobación; sin voz, animatic, escenas ni render  
-**Locución estimada:** 822 palabras; 5,67 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).  
+**Locución estimada:** 846 palabras; 5,83 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).  
 
 > Solo los párrafos bajo **Narración** se pronuncian. Todo lo demás son instrucciones de producción.
 
@@ -255,31 +255,31 @@ El Jacobiano convierte un problema no lineal local en una corrección lineal; el
 
 Cuaderno 8. Para x0=(0.8,0.4), el método converge a la raíz (0.8,0.6) con el sistema del ejemplo. No confundir este algoritmo con Newton de optimización, que usa gradiente y Hessiano.
 
-## Escena 10 — La incertidumbre también se transforma
+## Escena 10 — Los errores de medición también se transforman
 
 **Intención narrativa**
 
-Mostrar propagación lineal de incertidumbre usando el Jacobiano.
+Mostrar la propagación lineal de errores acotados usando el Jacobiano.
 
 **Narración**
 
-Si las entradas tienen incertidumbre, las salidas también. Cerca de un punto, el Jacobiano permite aproximar cómo se transforma la covarianza de las entradas. No elimina la incertidumbre ni describe toda distribución posible: es una aproximación lineal local. Su calidad depende de que las perturbaciones sean suficientemente pequeñas y el modelo esté bien aproximado por su Jacobiano.
+Si las entradas de un modelo son mediciones con errores acotados, las salidas también tendrán errores. Cerca de un punto, el Jacobiano transforma la caja de entradas posibles en un paralelogramo de salidas posibles. Sumando los valores absolutos de cada fila obtenemos una cota para el error de cada salida, y cada término dice cuánto aporta cada medición. Es una aproximación lineal local: cuando los errores no son pequeños, el borde real se curva y se sale un poco del paralelogramo.
 
 **Dirección visual**
 
-Una nube elíptica alrededor de la entrada pasa por el mapa local; en el espacio de salida aparece otra elipse rotada y escalada. Los ejes principales se muestran como bandas de incertidumbre, no como límites deterministas.
+Una caja de entradas alrededor de (2, 3) pasa por la matriz J y se convierte en un paralelogramo en el plano de salidas. Encima se dibuja el borde exacto, levemente curvo, y un rectángulo punteado con la cota por componentes. Los vértices exactos se marcan con sus valores.
 
 **Formulación y datos en pantalla**
 
-Σ_y≈JΣ_xJᵀ. Ejemplo del Cuaderno 6: g(x)=(x₁+2x₂, x₁x₂), μ=(2,3), Σ=[[.04,.01],[.01,.09]], J=[[1,2],[3,2]], Σ_y=[[.44,.56],[.56,.84]].
+|Δy|≲|J|δ. Ejemplo del Cuaderno 6, §6: g(x)=(x₁+2x₂, x₁x₂), x=(2, 3), δ=(0,2; 0,3), J=[[1,2],[3,2]]; cota lineal (0,8; 1,2); vértices exactos de la segunda salida +1,26 y −1,14; la diferencia 0,06 es δ₁δ₂.
 
 **Qué debe comprenderse**
 
-El cambio local conecta derivadas, sensibilidad e incertidumbre.
+El Jacobiano conecta derivadas, sensibilidad y errores de medición, y señala qué medición conviene mejorar.
 
 **Fidelidad**
 
-Propagación de primer orden; no asumir normalidad ni equivalencia entre elipse y región de confianza sin hipótesis adicionales.
+Propagación de primer orden de errores acotados, sin supuestos probabilísticos; la cota por componentes es más pesimista que el paralelogramo.
 
 ## Escena 11 — De la pendiente local a una decisión
 

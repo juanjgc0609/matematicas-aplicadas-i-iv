@@ -4,7 +4,7 @@ Reproducción en `verificacion_numerica/verificar_guiones_IV.py` (sección V027)
 
 ## Modelo y datos
 
-`x1′=−k12 x1`, `x2′=k12 x1−k2 x2`, `X(0)=(1,0)`; `θ_true=(0.45, 0.18)`; semilla 2026; 51 tiempos en `[0,10]`; ruido normal `σ=0.008` en ambos estados; validación: índices con `i mod 5 = 0` (11 tiempos, incluido `t=0`); entrenamiento: 40 tiempos, el primero en `t=0.2`. `simulate_two_comp` integra siempre desde `t=0` con `t_eval` en los tiempos pedidos, de modo que la condición inicial se impone en `t=0`.
+`x1′=−k12 x1`, `x2′=k12 x1−k2 x2`, `X(0)=(1,0)`; `θ_true=(0.45, 0.18)`; 51 tiempos en `[0,10]`; error de medición reproducible de amplitud 0,008 en ambos estados; validación: índices con `i mod 5 = 0` (11 tiempos, incluido `t=0`); entrenamiento: 40 tiempos, el primero en `t=0.2`. `simulate_two_comp` integra siempre desde `t=0` con `t_eval` en los tiempos pedidos, de modo que la condición inicial se impone en `t=0`.
 
 ## Resultados
 

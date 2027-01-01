@@ -5,10 +5,10 @@
 - **Unidad:** Unidad 1
 - **Bloque:** Comprender vectores como estados geométricos, reconocer una transformación lineal por sus propiedades y leer una matriz como la regla que transforma todo el plano.
 - **Pregunta narrativa:** ¿Qué distingue una deformación arbitraria del plano de una transformación lineal, y qué información geométrica permite conservar o perder?
-- **Cuadernos fuente:** Cuaderno 01 — Vectores y operaciones; Cuaderno 02 — Matrices, transformaciones lineales y determinantes
-- **Laboratorio relacionado:** No aplica (el Laboratorio 1 trata solo cadenas de Markov; se asocia a V008)
+- **Cuadernos fuente:** Cuaderno 1 — Vectores y operaciones; Cuaderno 2 — Matrices, transformaciones lineales y determinantes
+- **Laboratorio relacionado:** No aplica (el Laboratorio 1 trata sistemas lineales y se asocia a V008)
 - **Entrega relacionada:** Entrega 1 — Vectores, matrices y transformaciones
-- **Simuladores:** `simulador_transformaciones.html`
+- **Simuladores:** `simulador_vectores_proyeccion.html`; `simulador_transformaciones.html`
 - **RA:** RA1
 - **Escenas:** 10
 - **Palabras de narración:** 833

@@ -38,12 +38,12 @@ En la nube se usó Manim Community 0.22.1, TeX Live con `dvisvgm` y la fuente La
 | V005 Optimización | 9 | 5 min 58 s | animatic completo, revisado por cuadros |
 | V006 EDO separables | 9 | 7 min 1 s | animatic completo, revisado por cuadros |
 | V007 Transformaciones lineales (II) | 10 | 5 min 44 s | animatic completo, revisado por cuadros |
-| V008 Covarianza y Markov (II) | 9 | 6 min 2 s | animatic completo, revisado por cuadros |
+| V008 Datos, covarianza y sistemas lineales (II) | 9 | 6 min 22 s | animatic completo; escenas 7 a 9 rehechas con la aleta (enero de 2027), revisado por cuadros |
 | V009 Funciones de varias variables (II) | 9 | 4 min 41 s | animatic completo, revisado por cuadros |
 | V010 Cambio local multivariable (II) | 11 | 5 min 41 s | animatic completo, revisado por cuadros |
 | V011 Optimización multivariable (II) | 10 | 6 min 42 s | animatic completo, revisado por cuadros |
 | V012 Integrales dobles y triples (II) | 9 | 5 min 3 s | animatic completo, revisado por cuadros |
-| V013 Monte Carlo y cuasi-Monte Carlo (II) | 9 | 4 min 51 s | animatic completo, revisado por cuadros |
+| V013 Área de superficies y cubatura (II) | 8 | 5 min 10 s | animatic rehecho completo con el nuevo guion (enero de 2027), revisado por cuadros |
 
 ## Qué falta unir en el portátil
 

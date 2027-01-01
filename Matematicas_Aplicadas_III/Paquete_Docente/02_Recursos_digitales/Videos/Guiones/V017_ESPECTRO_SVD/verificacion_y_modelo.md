@@ -9,7 +9,7 @@
 **Alcance:** los ejemplos y aserciones se reproducen en `05_Documentacion_y_archivo/_archivo/V2_2_guiones_y_verificacion/verificacion_numerica/verificar_calculos.py` y `05_Documentacion_y_archivo/_archivo/V2_2_guiones_y_verificacion/verificacion_numerica/verificar_cifras_V014_V020.py` (rutas relativas a la carpeta del curso). Esto no equivale a ejecutar cada notebook completo ni a validar experimentalmente datos reales.
 
 
-## Métodos espectrales complementarios
+## Cálculo numérico de valores propios
 - El cociente de Rayleigh se usa en el ejemplo simétrico para estimar el valor propio asociado a una dirección aproximada.
 - La iteración inversa con desplazamiento resuelve `(A−μI)y=x`; no forma la inversa explícita y requiere que el desplazamiento no haga singular el sistema exacto.
 - QR se ilustra con la matriz simétrica del cuaderno; para matrices reales generales se habla de forma de Schur real, potencialmente con bloques 2×2.

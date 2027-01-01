@@ -14,7 +14,7 @@ La primera imagen es una calculadora que devuelve una raíz y oculta el procedim
 6. **Newton (adelanto de la Unidad 2):** cinco pasos desde `x₀=1.5`, veintiuno desde `x₀=.5`; luego colocar `x₀=1/√3`, donde `f′=0` y `newton_raphson` del Cuaderno 7 se detiene por su guarda numérica.
 7. **Secante y Brent:** la secante usa dos aproximaciones; Brent para raíces combina bisección, secante e interpolación cuadrática inversa con salvaguardas. Mantener visible el intervalo válido.
 8. **Costo de una ejecución:** tabla de métodos y evaluaciones con `xtol=10⁻¹⁰`, versión SciPy 1.17.0 (conteos idénticos en 1.18.1). Bisección 34 iteraciones/36 llamadas; punto fijo 14 iteraciones de su mapa; Brent 8/9; secante 8/9; Newton 5 iteraciones/10 evaluaciones combinadas de función y derivada. No comparar directamente coste interno de `f` y `g` ni crear un ranking.
-9. **Volver a elegir:** recordar Herón como Newton para `x²−2`; contrastar con la calibración lineal del Laboratorio 1, que se resuelve por despeje. Mostrar `34.9±0.6 °C` y aclarar que `0.6 °C` solo propaga incertidumbre de lectura.
+9. **Volver a elegir:** recordar Herón como Newton para `x²−2`; mostrar la curva decreciente T(R) del termistor del Laboratorio 1 y un intervalo de bisección que encierra la resistencia de 25 °C (R≈9877 Ω).
 
 ## Reglas de fidelidad
 
@@ -24,7 +24,7 @@ La primera imagen es una calculadora que devuelve una raíz y oculta el procedim
 - En Newton, `x₀=1/√3` da derivada nula en aritmética exacta (`|f′|≈2.2×10⁻¹⁶` en coma flotante); `newton_raphson` del Cuaderno 7 detiene la rutina cuando `|f′|≤10⁻¹⁴`.
 - Conteos de una ejecución específica, dependientes de tolerancia, inicio e implementación.
 - Brent para raíces no se debe confundir con el método acotado de minimización de V005.
-- No afirmar que el Laboratorio 1 necesita un solucionador de raíces no lineal: su calibración base es lineal.
+- No resolver el Laboratorio 1 en pantalla: solo se plantea la inversión del termistor como raíz de una función monótona.
 
 ## Tecnología
 

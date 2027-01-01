@@ -17,7 +17,7 @@ Con `scipy.optimize.root_scalar`, `xtol=10⁻¹⁰`, bracket `(1,2)`, secante de
 
 ## Laboratorio 1
 
-La calibración del Laboratorio 1 es lineal y puede invertirse por despeje; V003 no afirma que el laboratorio necesite un solucionador no lineal. Para el ejemplo reproducido con semilla 2026, `β̂0≈0.17352997 V`, `β̂1≈0.03225982 V/°C`, `T̂≈34.918673 °C` para `V=1.30 V`. Con solo `u_V=0.02 V`, la propagación da `u_T≈0.61997 °C`; reportar coherentemente `34.9±0.6 °C`, aclarando que no es incertidumbre total del ajuste.
+Con los coeficientes de Steinhart–Hart del Laboratorio 1 (A=1,009249522×10⁻³, B=2,378405444×10⁻⁴, C=2,019202697×10⁻⁷), T(R) es estrictamente decreciente y la raíz de T(R)=25 °C es R≈9876,6 Ω. V003 no resuelve el laboratorio: solo muestra el planteamiento.
 
 ## Límite
 

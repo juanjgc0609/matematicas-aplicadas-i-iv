@@ -4,10 +4,10 @@
 - **Unidad:** Matemáticas Aplicadas I — U3.
 - **ID curricular:** `VID-MAI-U3-01` · **RA:** RA5.
 - **Bloque:** EDO separable, equilibrio, condición inicial, solución exacta de enfriamiento, Euler, error absoluto/relativo, orden uno, estabilidad y ajuste/validación.
-- **Cuadernos:** Cuaderno 12 — Ecuaciones diferenciales separables, método de Euler y calibración.
-- **Laboratorio:** Laboratorio 3 — Un tanque de agua lluvia que no se desborde (aplica separación de variables y Euler; el episodio usa un caso propio de enfriamiento).
-- **Entregas:** Entrega 6 — Cuadratura, calibración y problemas de valor inicial; Entrega 7 — Integración y modelos con condición inicial.
-- **Simuladores:** `simulador_edo_separable.html` (vaciado de un tanque con Euler y Heun).
+- **Cuadernos:** Cuaderno 12 — Ecuaciones diferenciales separables, método de Euler y calibración
+- **Laboratorio:** Laboratorio 3 — Un tanque de agua lluvia que no se desborde (aplica separación de variables y Euler; el episodio usa un caso propio de enfriamiento)
+- **Entregas:** Entrega 7 — Ecuaciones diferenciales separables, Euler y calibración
+- **Simuladores:** `simulador_edo_separable.html`
 - **Narrativa:** una extrapolación lineal absurda de la rapidez inicial motiva una ley dependiente del estado; el exceso `T−T_a` se mantiene como objeto persistente.
 - **Escenas:** 9.
 - **Duración estimada:** 1006 palabras habladas en 9 escenas; 6:56 de locución a 145 ppm y aproximadamente 7:30 con una reserva editorial del 8 % para pausas. Es estimación de lectura, no timestamp ni duración de montaje.

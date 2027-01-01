@@ -5,14 +5,14 @@
 - **Unidad:** Unidad 2
 - **Bloque:** Comprender el cambio local de funciones escalares y vectoriales mediante derivadas parciales, diferenciabilidad, plano tangente, gradiente, Jacobiano, regla de la cadena, Hessiano y propagación lineal de incertidumbre.
 - **Pregunta narrativa:** ¿Cómo aproximamos el efecto de un pequeño cambio en varias entradas sin recalcular desde cero todo el sistema?
-- **Cuadernos fuente:** Cuaderno 05 — Diferenciabilidad, derivadas parciales, gradiente y plano tangente; Cuaderno 06 — Regla de la cadena, Jacobiano y Hessiano; Cuaderno 08 — Newton multivariable (solo Newton para sistemas)
+- **Cuadernos fuente:** Cuaderno 5 — Diferenciabilidad, derivadas parciales, gradiente y plano tangente; Cuaderno 6 — Regla de la cadena, Jacobiano y Hessiano; Cuaderno 8 — Newton multivariable y optimización numérica (solo Newton para sistemas)
 - **Laboratorio relacionado:** Laboratorio 2 — Ajuste de caudal y temperatura de un proceso
-- **Entrega relacionada:** Entrega 4 — Derivadas parciales y operadores diferenciales
+- **Entrega relacionada:** Entrega 4 — Derivadas parciales, diferencial y gradiente; Entrega 5 — Regla de la cadena, optimización multivariable y método de Newton
 - **Simuladores:** `simulador_gradiente_superficies.html`; `simulador_jacobiano_hessiano.html`; `simulador_newton_multivariable.html`
 - **RA:** RA3
 - **Escenas:** 11
-- **Palabras de narración:** 822
-- **Tiempo de voz orientativo:** 5,67 min a 145 palabras/min, sin pausas ni diseño de edición.
+- **Palabras de narración:** 846
+- **Tiempo de voz orientativo:** 5,83 min a 145 palabras/min, sin pausas ni diseño de edición.
 
 ## Alcance
 

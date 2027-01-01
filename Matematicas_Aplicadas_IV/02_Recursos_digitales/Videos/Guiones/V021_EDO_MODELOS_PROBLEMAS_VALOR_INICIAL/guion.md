@@ -4,12 +4,12 @@
 **Unidad:** U1  
 **ID curricular:** `VID-MAIV-U1-01`  
 **Resultado de aprendizaje:** RA1  
-**Cuadernos:** Cuaderno 1 (modelos de primer orden, enfriamiento de Newton, problema de valor inicial y explosión de y′=y²); Cuaderno 2 (campos de direcciones, existencia y unicidad); Cuaderno 5 como puente hacia los sistemas de primer orden
+**Cuadernos:** Cuaderno 1 — Ecuaciones diferenciales: modelos y soluciones; Cuaderno 2 — Análisis cualitativo: campos de direcciones y línea de fase; Cuaderno 3 — Sistemas de ecuaciones diferenciales de primer orden (puente hacia los sistemas)  
 **Laboratorio:** Laboratorio 1 — EDO y métodos numéricos de orden superior  
-**Entregas:** Entrega 1 — EDO lineales de primer orden y modelación  
-**Simuladores:** `simulador_modelos_pvi.html`; `simulador_edo_campos.html`  
+**Entregas:** Entrega 1 — Modelos de primer orden y análisis cualitativo  
+**Simuladores:** `simulador_modelos_pvi.html`; `simulador_edo_campos.html`; `simulador_problema_valor_inicial.html`  
 **Estado:** guion en revisión de narración; sin voz, animación ni render.  
-**Locución estimada:** 635 palabras; 4,38 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+**Locución estimada:** 648 palabras; 4,47 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).  
 
 > Solo los párrafos bajo **Narración** se pronuncian. Todo lo demás son instrucciones de producción.
 
@@ -135,23 +135,23 @@ El ejemplo y′=y² con y(0)=1 es el del Cuaderno 1 (sección 6). Rotularlo como
 
 **Narración**
 
-La existencia pregunta si hay al menos una solución que satisface el problema. La unicidad pregunta si hay una sola. Un criterio suficiente habitual exige que la función del lado derecho sea continua y localmente Lipschitz respecto del estado cerca del dato inicial. Estas hipótesis permiten afirmar existencia y unicidad local; no prometen que la solución permanezca acotada ni que exista para todo tiempo. El ejemplo anterior cumple las condiciones locales y aun así deja de existir como solución finita al llegar a uno.
+Antes de simular conviene saber si el dato inicial determina una sola evolución. El teorema de existencia y unicidad responde: si la función del lado derecho y su derivada respecto del estado son continuas cerca del dato inicial, hay una única solución en algún intervalo alrededor del instante inicial. El teorema no dice cuán largo es ese intervalo: el ejemplo anterior cumple las hipótesis y aun así deja de existir al llegar a uno. Su consecuencia geométrica se usa todo el tiempo: dos soluciones distintas no se cruzan. Y cuando la hipótesis falla, la unicidad puede perderse.
 
 **Dirección visual**
 
-Mostrar dos puertas distintas: «¿existe?» y «¿es única?». Colocar las hipótesis del teorema de Picard–Lindelöf como sello de garantía local y, en letra menor, la de Peano (solo continuidad, solo existencia). Después hacer zoom a la trayectoria de y′=y² que se aproxima a t=1. Mostrar «local no significa global». No presentar el teorema como equivalencia ni como condición necesaria.
+Mostrar dos puertas distintas: «¿existe?» y «¿es única?». Colocar las hipótesis del teorema como sello de garantía local. Hacer zoom a la trayectoria de y′=y² que se aproxima a t=1 y mostrar «local no significa global». Después, un haz de soluciones que no se cruzan y, como contraste, las dos soluciones y≡0 y y=t³ que salen del mismo dato en y′=3y^{2/3}.
 
 **Formulación y datos en pantalla**
 
-`f continua en (t,y) y localmente Lipschitz en y, uniformemente en t, cerca de (t0,y0) ⇒ existencia y unicidad local (solo continuidad ⇒ existencia local, Peano).`
+`f y ∂f/∂y continuas cerca de (t0,y0) ⇒ una única solución en algún intervalo alrededor de t0. y′=y², y(0)=1: y=1/(1−t), t<1. y′=3y^{2/3}, y(0)=0: y≡0 y y=t³.`
 
 **Qué debe comprenderse**
 
-Continuidad y condición de Lipschitz local son hipótesis suficientes para existencia y unicidad local; no aseguran existencia global.
+La continuidad de f y de ∂f/∂y garantiza existencia y unicidad local; no asegura existencia global, y su consecuencia geométrica es que las soluciones no se cruzan.
 
 **Fidelidad**
 
-Hipótesis suficientes, no necesarias, como en el Cuaderno 2 (sección 3). Para y′=y², f(y)=y² es localmente Lipschitz, de modo que hay unicidad local, pero la solución no se prolonga a t≥1.
+Hipótesis suficientes, no necesarias, como en el Cuaderno 2, sección 3. No nombrar teoremas de existencia sin unicidad ni condiciones de Lipschitz, que el curso no desarrolla.
 
 ## Escena 7 — Un modelo también tiene supuestos y límites
 

@@ -5,10 +5,10 @@
 - **ID curricular:** `VID-MAIV-U2-02`
 - **Resultado de aprendizaje:** RA3
 - **Bloque conceptual:** Rigidez y estabilidad numérica: cuándo cambiar el integrador
-- **Cuadernos:** Cuaderno 8 (estabilidad absoluta, rigidez, A-estabilidad, L-estabilidad y método de líneas)
+- **Cuadernos:** Cuaderno 8 — Estabilidad numérica y rigidez en sistemas lineales (estabilidad absoluta, A-estabilidad, L-estabilidad y rigidez al discretizar)
 - **Laboratorio:** Laboratorio 2 — Sistemas lineales, estabilidad y rigidez
-- **Entregas:** Entrega 6 — Lyapunov, bifurcaciones y rigidez
-- **Simuladores:** `simulador_rigidez.html`
+- **Entregas:** Entrega 4 — Oscilaciones, estabilidad numérica y rigidez
+- **Simuladores:** `simulador_rigidez.html`; `simulador_estabilidad_sistemas.html`
 - **Escenas:** 8
 - **Locución estimada:** 672 palabras; 4,63 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 - **Estado:** guion en revisión de narración; sin voz, animación ni render.

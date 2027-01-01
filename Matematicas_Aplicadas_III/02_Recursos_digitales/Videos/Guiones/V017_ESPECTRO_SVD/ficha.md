@@ -4,12 +4,12 @@
 - **Curso y unidad:** Matemáticas Aplicadas III, U2
 - **ID curricular:** `VID-MAIII-U2-02`
 - **Resultado de aprendizaje:** RA4
-- **Cuadernos:** Cuaderno 06 (valores y vectores propios, diagonalización); Cuaderno 07 (diagonalización ortogonal y SVD); Cuaderno 08 (métodos numéricos espectrales y Gershgorin)
-- **Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA, como apoyo transversal: usa la SVD en la deconvolución y en el monitoreo con PCA
+- **Cuadernos:** Cuaderno 6 — Valores propios y diagonalización; Cuaderno 7 — Diagonalización ortogonal y descomposición en valores singulares; Cuaderno 8 — Cálculo numérico de valores propios y discos de Gershgorin
+- **Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA (apoyo transversal: usa la SVD en la deconvolución y en el monitoreo con PCA)
 - **Entregas:** Entrega 5 — Valores propios, diagonalización y SVD
-- **Simuladores:** `simulador_espectro_iterativo.html`; `simulador_espectro_svd.html`; `simulador_iteraciones_espectrales.html`
+- **Simuladores:** `simulador_espectro_iterativo.html`; `simulador_espectro_svd.html`; `simulador_valores_propios_numericos.html`
 - **Locución estimada:** 910 palabras; 6,28 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
-- **Bloque conceptual:** Valores propios, vectores propios, diagonalización, formas cuadráticas, SVD y métodos espectrales
+- **Bloque conceptual:** Valores propios, vectores propios, diagonalización, formas cuadráticas, SVD y cálculo numérico de valores propios
 - **Pregunta/gatillo narrativo:** Algunas direcciones sobreviven a una transformación sin cambiar de orientación: son los modos propios. La SVD generaliza la idea cuando la matriz es rectangular.
 - **Estructura:** 9 escenas.
 - **Estado:** guion escrito; no se ha grabado voz ni producido animación.

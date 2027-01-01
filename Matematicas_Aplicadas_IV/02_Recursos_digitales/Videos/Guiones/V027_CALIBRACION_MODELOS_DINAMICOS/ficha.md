@@ -5,9 +5,9 @@
 - **ID curricular:** `VID-MAIV-U3-03`
 - **Resultado de aprendizaje:** RA6
 - **Bloque conceptual:** Calibración de modelos dinámicos: parámetros, sensibilidad y validación
-- **Cuadernos:** Cuaderno 12 (calibración de dos compartimentos, Jacobiano de residuos, identificabilidad, incertidumbre y validación)
+- **Cuadernos:** Cuaderno 12 — Calibración y validación de modelos dinámicos (dos compartimentos, jacobiano de residuos, identificabilidad, validación y diseño del experimento)
 - **Laboratorio:** Laboratorio 3 — Equilibrios no lineales y calibración
-- **Entregas:** Entrega 7 — Calibración, validación e identificabilidad dinámica; proyecto integrado del curso
+- **Entregas:** Entrega 7 — Calibración y validación de modelos dinámicos; proyecto integrado del curso
 - **Simuladores:** `simulador_calibracion_dinamica.html`
 - **Escenas:** 8
 - **Locución estimada:** 613 palabras; 4,23 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
@@ -19,7 +19,7 @@ Si dos parámetros pueden producir trayectorias parecidas, ¿cómo sabemos si lo
 
 ## Propósito
 
-Construir la calibración dinámica como problema inverso y explicar residuos, mínimos cuadrados no lineales, Jacobiano de sensibilidad, identificabilidad, partición de entrenamiento y validación e incertidumbre, sin presentar el optimizador como garantía de verdad.
+Construir la calibración dinámica como problema inverso y explicar residuos, mínimos cuadrados no lineales, Jacobiano de sensibilidad, identificabilidad, partición de entrenamiento y validación y diagnóstico de residuos, sin presentar el optimizador como garantía de verdad.
 
 ## Restricción de alcance
 

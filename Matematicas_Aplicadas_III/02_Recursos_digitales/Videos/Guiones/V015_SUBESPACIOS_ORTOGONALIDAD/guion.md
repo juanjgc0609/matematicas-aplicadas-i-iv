@@ -4,9 +4,9 @@
 **Unidad:** U1  
 **ID curricular:** `VID-MAIII-U1-02`  
 **Resultado de aprendizaje:** RA1; RA2  
-**Cuadernos:** Cuaderno 02 (independencia y subespacios fundamentales); Cuaderno 03 (ortogonalidad, proyecciones y QR)  
-**Laboratorio:** Laboratorio 2 — Proyecciones, ajuste y validación (demanda eléctrica horaria: regresión armónica con QR, validación temporal y residuos)  
-**Entregas:** Entrega 2 — Subespacios, independencia y bases; Entrega 3 — Ortogonalidad, proyecciones y QR  
+**Cuadernos:** Cuaderno 2 — Independencia lineal y subespacios fundamentales; Cuaderno 3 — Ortogonalidad, proyecciones y factorización QR  
+**Laboratorio:** Laboratorio 2 — Proyecciones, ajuste y validación  
+**Entregas:** Entrega 2 — Subespacios, bases y los cuatro subespacios fundamentales; Entrega 3 — Ortogonalidad, proyecciones y factorización QR  
 **Simuladores:** `simulador_subespacios.html`; `simulador_ortogonalizacion.html`  
 **Estado:** guion en revisión de narración; sin voz, animatic ni render  
 **Locución estimada:** 863 palabras; 5,95 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).

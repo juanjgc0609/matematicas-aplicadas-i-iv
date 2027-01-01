@@ -40,20 +40,20 @@ La visualización debe construir la idea, no decorar la narración. Los siguient
 ## S06 — La validación pregunta qué ocurre con datos que no ajustamos
 - **Ancla de voz:** El cuaderno genera cincuenta y un instantes de medición entre cero y diez, añade ruido reproducible a ambos estados y reserva una de cada cinco observaciones para validación.
 - **Entrada de la acción visual:** «reserva una de cada cinco observaciones»
-- **Idea visual:** Reproducir semilla 2026, 51 tiempos en [0,10], ruido normal con σ=0.008 y máscara de validación «índice mod 5 = 0» (11 puntos de validación, incluido t=0; 40 de entrenamiento). Mostrar los puntos de entrenamiento, los de validación con otro marcador y las dos trayectorias ajustadas. Separar los residuos por estado. No llamar a esta validación «extrapolación futura»: los puntos están intercalados en el intervalo.
+- **Idea visual:** Mostrar los 51 tiempos en [0,10] con la máscara de validación «índice múltiplo de 5» (11 puntos de validación, incluido t=0; 40 de entrenamiento). Mostrar los puntos de entrenamiento, los de validación con otro marcador y las dos trayectorias ajustadas. Separar los residuos por estado. No llamar a esta validación «extrapolación futura»: los puntos están intercalados en el intervalo.
 - **Inferencia matemática:** Una partición reservada evalúa el ajuste fuera de los datos usados para calibrar, pero aquí no es una prueba temporal futura.
-- **Datos/fórmulas:** θ_true=(0.45, 0.18); θ̂≈(0.45165, 0.17907); RMSE de entrenamiento≈0.00802; RMSE de validación≈0.00874; σ del ruido=0.008.
+- **Datos/fórmulas:** θ generador=(0,45; 0,18); θ̂≈(0,45165; 0,17907); RMSE de entrenamiento≈0,00802; RMSE de validación≈0,00874; amplitud del error de medición 0,008.
 
-## S07 — Un ajuste pequeño todavía necesita incertidumbre y diagnóstico
-- **Ancla de voz:** El Jacobiano del ajuste tiene dos valores singulares distintos, pero no tan separados como para llamar a este problema mal condicionado.
-- **Entrada de la acción visual:** «el error estándar de cada tasa»
-- **Idea visual:** Mostrar los valores singulares 8.98 y 3.93 y la condición local 2.28. Mostrar los errores estándar aproximados de k12 y k2 como barras alrededor de θ̂. Después dibujar dos patrones de residuos: ruido sin estructura y residuo con tendencia; aclarar en pantalla que el segundo es ilustrativo, no una salida del cuaderno.
-- **Inferencia matemática:** La calibración debe acompañarse de sensibilidad, residuos, hipótesis de ruido e incertidumbre.
-- **Datos/fórmulas:** Valores singulares de J≈(8.98, 3.93); condición local≈2.28; error estándar≈(0.0021, 0.0009) con σ̂≈0.0081 y (JᵀJ)⁻¹; |θ̂−θ_true|≈(0.8, 1.0) errores estándar.
+## S07 — Un ajuste pequeño todavía necesita diagnóstico
+- **Ancla de voz:** El Jacobiano del ajuste tiene dos valores singulares, ocho coma nueve y tres coma nueve.
+- **Entrada de la acción visual:** «el menor caería más de diez veces»
+- **Idea visual:** Dos pares de barras con los valores singulares (8,98 y 3,93 con el horizonte completo; 1,76 y 0,32 hasta t=1,5). Luego, con las mediciones de la sangre, el modelo de dos compartimentos y la alternativa x₂=A·t·e^{−kt} superpuestos, y debajo sus residuos en el tiempo.
+- **Inferencia matemática:** La calibración debe acompañarse de sensibilidad, diagnóstico de residuos y comparación de modelos con datos reservados.
+- **Datos/fórmulas:** condición≈2,28; validación en sangre 0,0073 frente a 0,0093; correlación de residuos consecutivos −0,12 frente a +0,18.
 
 ## S08 — Calibrar es contrastar el modelo con evidencia nueva
 - **Ancla de voz:** En el Cuaderno doce y en la Entrega siete calibrarás modelos dinámicos y reservarás datos para comprobarlos.
 - **Entrada de la acción visual:** «Un optimizador encuentra una solución»
 - **Idea visual:** Cerrar con la secuencia modelo → parámetros → simulación → residuos → Jacobiano → validación. La última imagen muestra la curva predicha y los puntos reservados, con la pregunta «¿qué evidencia faltaría para confiar?». Si se muestra el simulador de calibración, rotularlo como otro modelo (logístico) validado por extrapolación.
-- **Inferencia matemática:** La confianza en un modelo requiere estructura, identificabilidad, validación e interpretación de incertidumbre.
+- **Inferencia matemática:** La confianza en un modelo requiere estructura, identificabilidad, validación y diagnóstico de residuos.
 - **Datos/fórmulas:** RA6; Cuaderno 12; Entrega 7; simulador_calibracion_dinamica.html (modelo logístico).

@@ -1,6 +1,6 @@
 # Verificación de estabilidad — V024
 
-Cálculos reproducibles en `verificacion_numerica/verificar_guiones_IV.py` (en la carpeta de guiones del curso) (SciPy 1.18.1, NumPy 2.5.3, SymPy 1.14.0). Cuaderno de origen: `03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_08_metodos_numericos_sistemas_estabilidad_rigidez.ipynb`.
+Cálculos reproducibles en `verificacion_numerica/verificar_guiones_IV.py` (en la carpeta de guiones del curso) (SciPy 1.18.1, NumPy 2.5.3, SymPy 1.14.0). Cuaderno de origen: `03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_08_estabilidad_numerica_y_rigidez.ipynb`.
 
 ## Problema rígido (Escenas 1 y 2)
 

@@ -4,12 +4,12 @@
 **Unidad:** U1  
 **ID curricular:** `VID-MAI-U1-01`  
 **Resultado de aprendizaje:** RA1  
-**Cuadernos:** Cuaderno 02 — Sucesiones, series y convergencia; Cuaderno 04 — Error, convergencia y estabilidad  
-**Laboratorio:** Laboratorio 1 — Calibración de un sensor e incertidumbre de medición (conexión conceptual)  
-**Entregas:** Entrega 1 — Sucesiones, series y convergencia de aproximaciones  
+**Cuadernos:** Cuaderno 2 — Sucesiones, series y convergencia; Cuaderno 4 — Error, convergencia y estabilidad  
+**Laboratorio:** Laboratorio 1 — Un termómetro digital: de la resistencia a la temperatura (fuentes de error, escena 7)  
+**Entregas:** Entrega 1 — Sucesiones, series y convergencia; Entrega 2 — Funciones, error numérico, raíces e interpolación  
 **Simuladores:** `simulador_sucesiones_series.html`; `simulador_convergencia_error.html`  
 **Estado:** guion de trabajo v1.6; pendiente de aprobación editorial; sin voz ni animación producidas.  
-**Locución estimada:** 794 palabras; 5,48 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+**Locución estimada:** 803 palabras; 5,54 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).  
 
 > Solo los párrafos bajo **Narración** se pronuncian. Todo lo demás son instrucciones de producción.
 
@@ -157,27 +157,27 @@ Errores `4.14×10⁻¹`, `8.58×10⁻²`, `2.45×10⁻³`, `2.12×10⁻⁶`, `1.
 
 El orden cuadrático es local y corresponde a esta iteración aplicada a √2. No presentar la velocidad como garantía global para cualquier semilla o función.
 
-## Escena 7 — Detenerse no convierte los datos en exactos
+## Escena 7 — Detenerse no elimina los demás errores
 
 **Narración**
 
 Entonces, ¿cuándo podemos detener la máquina? Cuando el criterio de error que necesitamos está respaldado por una garantía apropiada, no simplemente cuando la pantalla muestra muchos decimales.
 
-Y hay una última distinción. En el Laboratorio uno, la calibración utiliza mediciones con dispersión. El cálculo puede converger con gran precisión y, aun así, los datos pueden variar. Mejorar la aproximación numérica no elimina el ruido de una medición ni convierte un modelo en una descripción perfecta del fenómeno.
+Y hay una última distinción. En el Laboratorio uno, un termómetro digital acumula errores de tres orígenes: la tabla con la que interpola, el conversor que solo entrega números enteros y la tolerancia de fábrica del sensor. Un cálculo que converge con gran precisión no reduce los otros dos. Antes de pedir más decimales, conviene saber qué error domina.
 
 La confianza depende del cálculo, de los datos y de las hipótesis que conectan ambos.
 
 **Dirección visual**
 
-Volver a la pantalla inicial: la sucesión se detiene al cumplir la tolerancia. Al lado, mostrar una nube sintética de mediciones de calibración alrededor de la recta ajustada. Mantenerlos como dos objetos distintos: banda de error numérico para √2 y dispersión de mediciones para calibración.
+Volver a la pantalla inicial: la sucesión se detiene al cumplir la tolerancia. Al lado, tres barras rotuladas comparan, a 25 °C, el error de la tabla, el salto de temperatura de una unidad del conversor y el efecto de un 1 % de tolerancia en la resistencia. Mantener separados el error de la iteración y los errores del instrumento.
 
 **Formulación y datos en pantalla**
 
-Tolerancia de iteración `ε=10⁻⁵` frente a dispersión de mediciones de calibración (nube sintética rotulada). Rótulo: «error numérico ≠ variabilidad de datos».
+Tolerancia de iteración `ε=10⁻⁵`. Termistor del Laboratorio 1 (Steinhart–Hart, divisor con R₀=10 kΩ, conversor de 10 bits): una unidad del conversor equivale a ≈0,10 °C a 25 °C y ≈0,49 °C a 100 °C; un 1 % en la resistencia equivale a ≈0,26 °C a 25 °C. Rótulo: «error numérico ≠ error del instrumento».
 
 **Fidelidad**
 
-No mezclar residuo y error verdadero con variabilidad de datos. La dispersión de calibración es sintética; no introducir aquí desarrollos extensos de condicionamiento o estabilidad que pertenecen al Cuaderno 04.
+No mezclar residuo y error verdadero con los errores del instrumento. Las cifras del termistor se calculan con los coeficientes del Laboratorio 1; el error de la tabla depende del diseño de cada equipo y no se da como cifra. No introducir aquí desarrollos extensos de condicionamiento o estabilidad, que pertenecen al Cuaderno 4.
 
 ## Notas de fidelidad y límites
 

@@ -87,18 +87,18 @@ La visualización debe demostrar una relación matemática, no decorar una expli
 - **Qué debe inferirse:** El Jacobiano convierte un problema no lineal local en una corrección lineal; el residuo indica qué tan satisfecha está la ecuación.
 - **Fidelidad:** Cuaderno 8. Para x0=(0.8,0.4), el método converge a la raíz (0.8,0.6) con el sistema del ejemplo. No confundir este algoritmo con Newton de optimización, que usa gradiente y Hessiano.
 
-### Escena 10 — La incertidumbre también se transforma
+### Escena 10 — Los errores de medición también se transforman
 
-- **Estado inicial:** La matriz Jacobiana y la nube de entrada.
-- **Acción:** Una nube elíptica alrededor de la entrada pasa por el mapa local; en el espacio de salida aparece otra elipse rotada y escalada. Los ejes principales se muestran como bandas de incertidumbre, no como límites deterministas.
-- **Cámara y composición:** Dos paneles fijos, entrada y salida; la elipse viaja de uno a otro a través de la matriz J.
-- **Técnica candidata:** Manim 2D (elipses de covarianza y ApplyMatrix)
-- **Qué debe inferirse:** El cambio local conecta derivadas, sensibilidad e incertidumbre.
-- **Fidelidad:** Propagación de primer orden; no asumir normalidad ni equivalencia entre elipse y región de confianza sin hipótesis adicionales.
+- **Estado inicial:** La matriz Jacobiana y una caja de entradas.
+- **Acción:** Una caja de entradas alrededor de (2, 3) pasa por la matriz J y se convierte en un paralelogramo en el plano de salidas. Encima se dibuja el borde exacto, levemente curvo, y un rectángulo punteado con la cota por componentes. Los vértices exactos se marcan con sus valores.
+- **Cámara y composición:** Dos paneles fijos, entrada y salida; la caja viaja de uno a otro a través de la matriz J.
+- **Técnica candidata:** Manim 2D (Polygon y ApplyMatrix, con el borde exacto como ParametricFunction)
+- **Qué debe inferirse:** El Jacobiano conecta derivadas, sensibilidad y errores de medición, y señala qué medición conviene mejorar.
+- **Fidelidad:** Propagación de primer orden de errores acotados, sin supuestos probabilísticos; la cota por componentes es más pesimista que el paralelogramo.
 
 ### Escena 11 — De la pendiente local a una decisión
 
-- **Estado inicial:** La nube transformada de incertidumbre permanece tenue.
+- **Estado inicial:** El paralelogramo de salidas permanece tenue.
 - **Acción:** Se reúnen en una sola superficie la curva de nivel, el gradiente, el plano tangente y el Hessiano en paneles sincronizados. La flecha de descenso se mantiene como puente a V011.
 - **Cámara y composición:** Cuatro paneles fijos sincronizados; al final la cámara se acerca a la flecha de descenso.
 - **Técnica candidata:** Manim 3D y 2D en paneles sincronizados
@@ -109,5 +109,4 @@ La visualización debe demostrar una relación matemática, no decorar una expli
 - Mantener ejes, unidades, escalas y dominio consistentes entre comparaciones.
 - No deformar visualmente objetos ni usar perspectiva para esconder singularidades o errores.
 - Las fórmulas se muestran cuando la voz ha creado la necesidad de ellas.
-- Los ejemplos probabilísticos deben diferenciar aleatoriedad, esperanza y una realización concreta.
 - Los segundos, cámaras y transiciones del storyboard son provisionales (145 palabras/min) hasta aprobar la voz y disponer de marcas de tiempo por palabra; no fijar FPS ni encuadres finales antes de esa aprobación.

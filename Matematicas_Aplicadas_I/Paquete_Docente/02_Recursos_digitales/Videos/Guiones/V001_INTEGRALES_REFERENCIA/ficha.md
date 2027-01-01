@@ -1,9 +1,9 @@
 # Ficha de producción — V001
 
-- **Cuadernos:** Cuaderno 10 — La integral definida y el teorema fundamental del cálculo; Cuaderno 11 — Cuadratura numérica.
-- **Laboratorio:** Laboratorio 3 — Un tanque de agua lluvia que no se desborde.
-- **Entregas:** Entrega 6 — Cuadratura, calibración y problemas de valor inicial; Entrega 7 — Integración y modelos con condición inicial.
-- **Simuladores:** `simulador_sumas_riemann.html`; `simulador_cuadratura_comparada.html`; `simulador_integral_definida.html`.
+- **Cuadernos:** Cuaderno 10 — La integral definida y el teorema fundamental del cálculo; Cuaderno 11 — Cuadratura numérica
+- **Laboratorio:** Laboratorio 3 — Un tanque de agua lluvia que no se desborde
+- **Entregas:** Entrega 6 — La integral definida y la cuadratura numérica
+- **Simuladores:** `simulador_sumas_riemann.html`; `simulador_integral_definida.html`; `simulador_cuadratura_comparada.html`
 - **Duración estimada:** 803 palabras habladas en 9 escenas; 5:32 de locución a 145 ppm y aproximadamente 5:59 con una reserva editorial del 8 % para pausas. Es estimación de lectura, no timestamp ni duración de montaje.
 
 - **Título:** La integral: sumar lo que cambia

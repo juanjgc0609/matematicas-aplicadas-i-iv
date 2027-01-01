@@ -6,10 +6,10 @@
 **Resultado de aprendizaje:** RA3  
 **Cuadernos:** Cuaderno 9 — Optimización en una variable  
 **Laboratorio:** Laboratorio 2 — ¿Cuándo cosechar un bosque? (aplica la misma condición de primer orden; el episodio usa un caso propio de bombeo)  
-**Entregas:** Entrega 4 — Diferenciación numérica y optimización en una variable; Entrega 5 — Derivadas, aproximación y optimización  
+**Entregas:** Entrega 5 — Optimización en una variable  
 **Simuladores:** `simulador_optimizacion_1d.html`; `simulador_seccion_dorada.html`  
 **Estado:** guion de trabajo v1.6; pendiente de aprobación editorial; sin voz ni animación producidas.  
-**Locución estimada:** 857 palabras; 5,91 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
+**Locución estimada:** 855 palabras; 5,90 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).  
 
 > Solo los párrafos bajo **Narración** se pronuncian. Todo lo demás son instrucciones de producción.
 

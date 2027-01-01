@@ -4,13 +4,13 @@ Los episodios se organizan por bloques conceptuales y apoyan laboratorios. Los g
 
 | Producción | ID curricular | Unidad | Bloque conceptual | Laboratorio relacionado | Estado |
 |---|---|---|---|---|---|
-| `V007` | `VID-MAII-U1-01` | U1 | Vectores, matrices y transformaciones lineales | No aplica | Guion y storyboard listos; revisión de narración pendiente |
-| `V008` | `VID-MAII-U1-02` | U1 | Covarianza, correlación y cadenas de Markov | Lab1 | Guion y storyboard listos; revisión de narración pendiente |
-| `V009` | `VID-MAII-U1-03` | U1 | Funciones multivariables, superficies y curvas de nivel | Lab2 | Guion y storyboard listos; revisión de narración pendiente |
-| `V010` | `VID-MAII-U2-01` | U2 | Derivadas parciales, diferenciabilidad, gradiente, Jacobiano y Hessiano | Lab2 | Guion y storyboard listos; revisión de narración pendiente |
-| `V011` | `VID-MAII-U2-02` | U2 | Optimización multivariable | Lab2 | Guion y storyboard listos; revisión de narración pendiente |
-| `V012` | `VID-MAII-U3-01` | U3 | Integrales dobles y triples, Fubini y Jacobiano | Lab3 | Guion y storyboard listos; revisión de narración pendiente |
-| `V013` | `VID-MAII-U3-02` | U3 | Monte Carlo y cuasi-Monte Carlo | Lab3 | Guion y storyboard listos; revisión de narración pendiente |
+| `V007` | `VID-MAII-U1-01` | U1 | El espacio obedece una regla: vectores, matrices y transformaciones lineales | No aplica | Guion y storyboard listos; revisión de narración pendiente |
+| `V008` | `VID-MAII-U1-02` | U1 | Datos, covarianza y sistemas lineales | Lab1 | Guion y storyboard listos; revisión de narración pendiente |
+| `V009` | `VID-MAII-U1-03` | U1 | Leer una superficie: funciones de varias variables y curvas de nivel | Lab2 | Guion y storyboard listos; revisión de narración pendiente |
+| `V010` | `VID-MAII-U2-01` | U2 | El cambio visto de cerca: parciales, gradiente, Jacobiano y Hessiano | Lab2 | Guion y storyboard listos; revisión de narración pendiente |
+| `V011` | `VID-MAII-U2-02` | U2 | Encontrar el mejor punto: descenso de gradiente, curvatura y restricciones | Lab2 | Guion y storyboard listos; revisión de narración pendiente |
+| `V012` | `VID-MAII-U3-01` | U3 | Sumar una región, no una línea: integrales dobles, triples y Jacobianos | Lab3 | Guion y storyboard listos; revisión de narración pendiente |
+| `V013` | `VID-MAII-U3-02` | U3 | Área de superficies e integración numérica en varias dimensiones | Lab3 | Guion y storyboard listos; revisión de narración pendiente |
 
 ## Cortes finales disponibles
 

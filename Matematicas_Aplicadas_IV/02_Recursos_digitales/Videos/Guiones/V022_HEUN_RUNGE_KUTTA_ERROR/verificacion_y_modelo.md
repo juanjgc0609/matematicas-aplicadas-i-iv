@@ -1,6 +1,6 @@
 # Verificación numérica — V022
 
-Problema de referencia del Cuaderno 4 (`03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_04_metodos_de_un_paso_euler_heun_runge_kutta.ipynb`, sección 3): `y′=−10y`, `y(0)=1`, `0≤t≤0.5`; solución exacta `e^(−5)=0.006737946999`. Reproducción en `verificacion_numerica/verificar_guiones_IV.py` (en la carpeta de guiones del curso) (NumPy 2.5.3, SciPy 1.18.1).
+Problema de referencia del Cuaderno 4 (`03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_04_metodos_numericos_ecuaciones_y_sistemas.ipynb`, sección 3): `y′=−10y`, `y(0)=1`, `0≤t≤0.5`; solución exacta `e^(−5)=0.006737946999`. Reproducción en `verificacion_numerica/verificar_guiones_IV.py` (en la carpeta de guiones del curso) (NumPy 2.5.3, SciPy 1.18.1).
 
 | n | Heun | Error Heun | RK4 | Error RK4 |
 |---:|---:|---:|---:|---:|

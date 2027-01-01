@@ -4,7 +4,7 @@
 **Unidad:** U1  
 **ID curricular:** `VID-MAII-U1-03`  
 **Resultado de aprendizaje:** RA3  
-**Cuadernos:** Cuaderno 04 — Funciones de varias variables: dominio, geometría, límites y continuidad  
+**Cuadernos:** Cuaderno 4 — Funciones de varias variables: dominio, geometría, límites y continuidad  
 **Laboratorio:** Laboratorio 2 — Ajuste de caudal y temperatura de un proceso (lectura del mapa de niveles de costo)  
 **Entregas:** Entrega 3 — Funciones de varias variables y geometría de nivel  
 **Simuladores:** `simulador_funciones_varias_variables.html`  

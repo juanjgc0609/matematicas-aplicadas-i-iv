@@ -4,9 +4,9 @@
 - **Curso y unidad:** Matemáticas Aplicadas III, U3
 - **ID curricular:** `VID-MAIII-U3-03`
 - **Resultado de aprendizaje:** RA5
-- **Cuadernos:** Cuaderno 11 (Análisis de componentes principales, covarianza y validación)
-- **Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA (monitoreo de seis sensores con PCA, estadísticos T² y SPE y contribuciones)
-- **Entregas:** Entrega 7 — PCA, análisis de datos y cálculo vectorial aplicado
+- **Cuadernos:** Cuaderno 11 — Análisis de componentes principales, covarianza y validación
+- **Laboratorio:** Laboratorio 3 — Problemas inversos, regularización y PCA (monitoreo de sensores con PCA)
+- **Entregas:** Entrega 7 — Componentes principales y mínimos cuadrados con restricciones
 - **Simuladores:** `simulador_pca.html`
 - **Locución estimada:** 907 palabras; 6,26 min a 145 palabras/min (sin pausas ni retenciones; no es la duración final del video).
 - **Bloque conceptual:** Covarianza, correlación, PCA, SVD, varianza explicada, validación y Mahalanobis
