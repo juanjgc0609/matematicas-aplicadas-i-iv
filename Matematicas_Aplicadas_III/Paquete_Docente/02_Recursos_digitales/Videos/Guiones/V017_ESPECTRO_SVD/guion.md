@@ -215,7 +215,7 @@ Tercer acto: una iteración inversa con desplazamiento muestra el sistema (A−�
 
 **Formulación y datos en pantalla**
 
-Iteración inversa: μ=2.2, x₀=(1,0.5,1) normalizado; factores 1/|λ−μ| = 1.073, 1.25, 0.395 (convergencia lenta porque μ casi equidista de 1.268 y 3); converge a λ=3 en 161 iteraciones. QR sin desplazamiento: tras 12 pasos diag(Aₖ)≈(4.732044, 3.000007, 1.267949), diferencia espectral 9.4×10⁻⁶. Verificación: ‖Av−λv‖.
+Iteración inversa: μ=2.2, x₀=(1,0.5,1) normalizado; factores 1/|λ−μ| = 1.073, 1.25, 0.395 (convergencia lenta porque μ casi equidista de 1.268 y 3); converge a λ=3 en 161 iteraciones. QR sin desplazamiento: tras 12 pasos diag(Aₖ)≈(4.732034, 3.000016, 1.267949), diferencia espectral 1.6×10⁻⁵. Verificación: ‖Av−λv‖.
 
 **Qué debe comprenderse**
 
@@ -257,7 +257,7 @@ No se adelanta la regularización de Tikhonov.
 - El teorema espectral citado corresponde a matrices reales simétricas; sus vectores propios pueden elegirse ortonormales.
 - La SVD se aplica a matrices rectangulares y no debe confundirse con la diagonalización de una matriz cuadrada simétrica. Los semiejes de la imagen de la esfera unitaria miden σᵢ; si la matriz tiene más columnas que filas o rango deficiente, el elipsoide imagen es sólido o aplanado.
 - Cuaderno 07: matriz sintética M de 36×28 (semilla 21) para la aproximación de bajo rango; la imagen real de 200×171 del cuaderno no se usa en el video. La matriz de calificaciones usa imputación cero tras centrar por fila, decisión didáctica del cuaderno.
-- Cuaderno 08: `T=[[4,1,0],[1,3,1],[0,1,2]]`, valores propios ≈1.267949, 3 y 4.732051; discos de centros 4, 3, 2 y radios 1, 2, 1. Potencias desde (1,1,1)/√3: 50 iteraciones hasta residuo ≤10⁻¹⁰. Iteración inversa con μ=2.2 desde (1,0.5,1): 161 iteraciones hasta λ=3. QR sin desplazamiento, 12 pasos: diferencia espectral 9.4×10⁻⁶.
+- Cuaderno 08: `T=[[4,1,0],[1,3,1],[0,1,2]]`, valores propios ≈1.267949, 3 y 4.732051; discos de centros 4, 3, 2 y radios 1, 2, 1. Potencias desde (1,1,1)/√3: 50 iteraciones hasta residuo ≤10⁻¹⁰. Iteración inversa con μ=2.2 desde (1,0.5,1): 161 iteraciones hasta λ=3. QR sin desplazamiento, 12 pasos: diferencia espectral 1.6×10⁻⁵.
 - Para matrices reales generales, QR se relaciona con la forma de Schur real, no con una diagonalización garantizada.
 - La escena 7 original se dividió en dos (escenas 7 y 8) para equilibrar la duración de la voz; el episodio tiene nueve escenas.
 

@@ -87,7 +87,7 @@ Un mismo objeto guía la primera mitad: el círculo unitario y su imagen bajo A=
 - **Ejes y rangos:** plano complejo como en la escena 7; gráfica semilogarítmica de la norma fuera de la diagonal de 10⁰ a 10⁻⁶ frente a 0–12 pasos.
 - **Colores y roles:** μ en naranja; iteración inversa en verde; Aₖ en gris con diagonal azul; tarjeta de Schur con borde morado.
 - **Texto en pantalla, en orden:** 1) «(T − μI)y = x, μ = 2.2»; 2) «1/|λ − μ| = 1.073, 1.25, 0.395»; 3) «QR: 12 pasos»; 4) «simétrica → diagonal · general → Schur real»; 5) «‖Av − λv‖».
-- **Datos verificados:** Iteración inversa: μ=2.2, x₀=(1,0.5,1) normalizado; factores 1/|λ−μ| = 1.073, 1.25, 0.395 (convergencia lenta porque μ casi equidista de 1.268 y 3); converge a λ=3 en 161 iteraciones. QR sin desplazamiento: tras 12 pasos diag(Aₖ)≈(4.732044, 3.000007, 1.267949), diferencia espectral 9.4×10⁻⁶. Verificación: ‖Av−λv‖.
+- **Datos verificados:** Iteración inversa: μ=2.2, x₀=(1,0.5,1) normalizado; factores 1/|λ−μ| = 1.073, 1.25, 0.395 (convergencia lenta porque μ casi equidista de 1.268 y 3); converge a λ=3 en 161 iteraciones. QR sin desplazamiento: tras 12 pasos diag(Aₖ)≈(4.732034, 3.000016, 1.267949), diferencia espectral 1.6×10⁻⁵. Verificación: ‖Av−λv‖.
 - **Estado final:** Aₖ casi diagonal, tarjeta de Schur real y la expresión ‖Av − λv‖.
 
 ## Escena 9 — De la estructura a la aplicación
