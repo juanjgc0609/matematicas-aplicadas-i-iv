@@ -4,6 +4,8 @@
 
 El guion de producción conserva la narración vigente aprobada y las nueve escenas implementadas en `escenas/v001_revision.py`. La fuente matemática y visual se cotejó con el guion de referencia de V001; el código ya contempla la regla del punto medio, los modelos de potencia y caudal, la condición inicial y la tasa poblacional no monótona.
 
+La escena 9 de `v001_revision.py` (`CierreAplicacionesLaboratorio`) describe un laboratorio anterior y ya no se usa: la escena 9 vigente, sobre el Laboratorio 3 del tanque de agua lluvia, está en `escenas/v001_cierre.py` (`E09Laboratorio`, enero de 2027) y se renderiza con `tools/render_animatic.py V001 --solo E09Laboratorio`. Las escenas 1 a 8 de `v001_revision.py` coinciden palabra por palabra con el guion canónico y conservan su voz.
+
 El MP4 que estaba marcado como final corresponde a un corte previo a los ajustes editoriales actuales. Se conserva como archivo histórico; no se presenta en el índice estudiantil como corte vigente. La actualización de escenas/cues que haga falta y la preparación de un corte de revisión siguen pendientes. No se ha producido ni aprobado un nuevo corte o máster.
 
 ## Archivos

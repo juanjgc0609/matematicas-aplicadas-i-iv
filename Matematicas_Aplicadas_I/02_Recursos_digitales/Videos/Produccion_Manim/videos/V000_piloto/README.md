@@ -4,9 +4,9 @@
 
 La fuente canónica de contenido es el guion v1.5 y su storyboard en esta carpeta, alineados con la ficha curricular VID-MAI-U2-01 y el RA3 de Matemáticas Aplicadas I. El guion y el storyboard sustituyen la estructura previa de ocho escenas.
 
-Las escenas Manim existentes en `escenas/` pertenecen a una versión anterior. Se conservan como referencia visual y **no deben ensamblarse como V000 vigente**: su orden y sus escenas (incluida la secuencia de aplicaciones/COVID) no corresponden al guion actual. La parte final de la escena 8 se actualizó para representar el Laboratorio 2 real: objetivo de costo, caudal admisible, punto estacionario, búsqueda acotada y sensibilidad de parámetros. El audio/timing existente todavía pertenece a la versión anterior. La animación/animatic de la versión vigente, su voz y sincronía quedan pendientes; las otras escenas se conservan.
+Las escenas Manim de `escenas/` pertenecen a una versión anterior (incluida la secuencia de aplicaciones y COVID) y se conservan solo como referencia visual; no deben ensamblarse. El animatic vigente de las nueve escenas está en `../V000_derivadas/escenas/v000.py` (enero de 2027), escrito con el estudio común y la narración del guion canónico `Guiones/V000_DERIVADAS_REFERENCIA/guion.md`, que prevalece sobre la copia `guion.md` de esta carpeta. La curva de frecuencia es esquemática y sigue las fases que reportan Ofgem y ESO; la escena 9 muestra el Laboratorio 2 vigente, la edad de cosecha de un bosque.
 
-El MP4 histórico `Videos/Finales/V000_final_1080p30.mp4` no representa la versión v1.5 y no debe ofrecerse como corte vigente. No se ha generado ni aprobado un nuevo corte.
+El MP4 histórico `Videos/Finales/V000_final_1080p30.mp4` no representa la versión vigente y no debe ofrecerse como corte actual. Falta grabar la voz completa de las nueve escenas, volver a renderizar con ella y producir el máster.
 
 ## Secuencia vigente
 

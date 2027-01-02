@@ -1,6 +1,6 @@
 # Animatics producidos en la nube (diciembre de 2026 y enero de 2027)
 
-Este documento registra qué se construyó fuera del portátil de producción y qué falta unir con los materiales locales (voz, cortinilla, máster). Los episodios V000 y V001 no se tocaron.
+Este documento registra qué se construyó fuera del portátil de producción y qué falta unir con los materiales locales (voz, cortinilla, máster). V000 se rehízo completo en enero de 2027 (`videos/V000_derivadas/`), porque sus escenas anteriores correspondían a una versión vieja del guion; de V001 solo se rehízo la escena 9 (`videos/V001_integrales/escenas/v001_cierre.py`), porque las escenas 1 a 8 y su voz siguen vigentes.
 
 ## Qué hay en el repositorio
 
@@ -32,6 +32,8 @@ En la nube se usó Manim Community 0.22.1, TeX Live con `dvisvgm` y la fuente La
 
 | Episodio | Escenas | Duración estimada | Estado |
 |---|---|---|---|
+| V000 Derivadas: cuando la frecuencia cambia demasiado rápido | 9 | 7 min 1 s | animatic rehecho completo con el guion vigente (enero de 2027), revisado por cuadros; falta toda la voz |
+| V001 Integrales: sumar lo que cambia | 9 | escena 9: 43 s | escenas 1 a 8 con voz aprobada; escena 9 rehecha para el Laboratorio 3 (enero de 2027), revisada por cuadros; falta la voz de la escena 9 |
 | V002 Sucesiones y aproximaciones | 7 | 5 min 33 s | animatic completo, revisado por cuadros |
 | V003 Búsqueda de raíces | 9 | 6 min 36 s | animatic completo, revisado por cuadros |
 | V004 Interpolación | 10 | 6 min 46 s | animatic completo, revisado por cuadros |
